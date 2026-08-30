@@ -1,0 +1,14 @@
+## CyberManager Wiki
+
+### [Home](Home)
+
+- [Process Management](Process-Management)
+- [Features](Features)
+- [Settings](Settings)
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
+- [Installation & Setup](Installation-&-Setup)
+- [FAQ](FAQ)
+
+---
+
+[Changelog](https://github.com/CyberGems/CyberManager/releases) · [Donate](https://github.com/CyberGems/CyberManager#-donate) · [GitHub](https://github.com/CyberGems/CyberManager)
