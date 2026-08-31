@@ -10,7 +10,7 @@ General questions about CyberManager features, configuration, and troubleshootin
 CyberManager is an ultra-lightweight, virtualized task manager for Windows. It handles 3000+ processes at 144fps with zero lag, using native NT API calls.
 
 ### Is CyberManager free?
-Yes. CyberManager is free and open source under the GPLv3 license. You can help keep it free [here](https://github.com/CyberGems/CyberManager#-donate).
+Yes. CyberManager is free and open source under the GPLv3 license. You can help keep it free [here](https://github.com/CyberGems/CyberManager#%EF%B8%8F-donate).
 
 ### Does it replace Windows Task Manager?
 No. CyberManager runs alongside Task Manager. Press `Ctrl+Shift+Esc` for Task Manager, `Ctrl+Alt+M` for CyberManager.
@@ -130,4 +130,4 @@ Open an issue on [GitHub Issues](https://github.com/CyberGems/CyberManager/issue
 UI strings are in `src/CyberManager.Common/I18n/`. Submit a PR with your translation.
 
 ### How can I donate?
-See the [Donate section](https://github.com/CyberGems/CyberManager#-donate) on the main README.
+See the [Donate section](https://github.com/CyberGems/CyberManager#%EF%B8%8F-donate) on the main README.
