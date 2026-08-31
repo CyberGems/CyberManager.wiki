@@ -11,4 +11,4 @@
 
 ---
 
-[Changelog](https://github.com/CyberGems/CyberManager/releases) · [Donate](https://github.com/CyberGems/CyberManager#-donate) · [GitHub](https://github.com/CyberGems/CyberManager)
+[Changelog](https://github.com/CyberGems/CyberManager/releases) · [Donate](https://github.com/CyberGems/CyberManager#%EF%B8%8F-donate) · [GitHub](https://github.com/CyberGems/CyberManager)
