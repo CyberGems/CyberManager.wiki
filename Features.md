@@ -1,6 +1,65 @@
 # Features
 
-CyberManager includes resource heatmaps, theming, system tray integration, and global hotkeys.
+CyberManager includes resource heatmaps, real-time sparklines, theming, system tray integration, and global hotkeys.
+
+---
+
+## Live Sparklines
+
+The main window footer displays **real-time CPU and RAM sparkline graphs** alongside the process count and totals.
+
+### CPU Sparkline
+- Shows total CPU usage history (60-sample rolling window)
+- Overlays kernel time in a secondary color
+- Displays current CPU percentage as text label
+
+### RAM Sparkline
+- Shows memory load percentage history (60-sample rolling window)
+- Displays current used RAM in GB as text label
+
+### Performance
+- Sparklines update at the configured refresh interval
+- Zero additional overhead — metrics are collected alongside process data
+- 60-sample history provides ~48 seconds of visible trend at default 800ms interval
+
+---
+
+## System Information Window
+
+A dedicated **System Information** window provides deep hardware and performance metrics across four tabs.
+
+### Opening
+Click the **System Information** button in the main window toolbar.
+
+### Summary Tab
+- CPU and RAM sparkline graphs (large view)
+- System totals: handles, threads, process count
+- CPU breakdown: total, kernel, user
+- Memory: in-use, available, total (GB)
+- Hardware topology: cores, sockets, logical processors
+- CPU model name and RAM capacity subtitle
+
+### CPU Tab
+- Full-width CPU history sparkline
+- CPU model name, core count, logical processor count
+- Real-time total, kernel, and user percentages
+
+### Memory Tab
+- Full-width memory history sparkline
+- Detailed memory breakdown:
+  - Total, in-use, available (GB)
+  - Commit charge: current, limit, peak (GB)
+  - Kernel memory: paged pool, non-paged pool (MB)
+  - Handle count
+
+### I/O History Tab
+- Process count, thread count, handle count
+- Paged and non-paged kernel pool (MB)
+
+### Features
+- Real-time updates at the configured refresh interval
+- Bilingual (English / Spanish)
+- Modal dialog with frameless cyberpunk styling
 
 ---
 

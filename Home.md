@@ -13,6 +13,8 @@ Here you can learn about the functions and detailed usage of CyberManager.
 | **Virtualized Grid** | 3000+ processes at 144fps with zero lag |
 | **NT-Native Engine** | Direct NT API calls for instant refresh |
 | **Real-Time CPU%** | Delta-based per-process calculation |
+| **Live Sparklines** | Real-time CPU and RAM history graphs |
+| **System Information** | Detailed hardware topology, memory, and I/O metrics |
 | **Process Control** | End, suspend, resume, set priority |
 | **Resource Heatmap** | Adaptive CPU/RAM thermal tinting |
 | **Bilingual** | English and Spanish UI |
@@ -31,8 +33,9 @@ Here you can learn about the functions and detailed usage of CyberManager.
 ## Document Index
 
 ### Core Features
-- [Process Management](Process-Management) — Grid, search, grouping, control
-- [Features](Features) — Heatmap, themes, tray, hotkey
+- [Process Management](Process-Management) — Grid, search, grouping, NT-native engine
+- [Features](Features) — Heatmap, sparklines, themes, tray, hotkey
+- [System Information](System-Information) — Hardware topology, memory, I/O metrics
 - [Settings](Settings) — All configurable options
 
 ### Reference

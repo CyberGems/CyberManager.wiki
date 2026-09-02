@@ -63,6 +63,12 @@ Heatmap shows resource usage with color tinting:
 - **Yellow/Orange** — Medium usage
 - **Red** — High usage
 
+### What are the sparklines at the bottom?
+The CPU and RAM sparklines show real-time resource usage history (60-sample rolling window). The CPU graph shows total and kernel time; the RAM graph shows memory load percentage. They update at the configured refresh interval.
+
+### What is the System Information window?
+A dedicated window showing detailed hardware topology, memory metrics (including commit charge and kernel pools), and I/O statistics across four tabs: Summary, CPU, Memory, and I/O History. See [System Information](System-Information) for details.
+
 ### Can I change the theme?
 Yes. Go to Settings → General → Theme. Choose from CyberManager, Dark, or Light.
 

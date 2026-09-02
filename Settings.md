@@ -23,7 +23,7 @@ CyberManager provides extensive configuration options accessible through the Set
 ### Display
 | Setting | Description |
 |---|---|
-| **Refresh interval** | Process refresh rate (ms) |
+| **Refresh interval** | Process refresh rate (ms) — also controls sparkline and system metrics update rate |
 | **Group processes** | Group by application |
 | **Show suspended** | Display suspended processes |
 | **Row font size** | Grid font size |

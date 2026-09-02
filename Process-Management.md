@@ -96,16 +96,25 @@ Processes are grouped by application:
 ## NT-Native Engine
 
 ### How It Works
-CyberManager uses direct NT API calls:
+CyberManager uses direct NT API calls for all process operations:
+
 | API | Purpose |
 |---|---|
-| `NtQueryInformationProcess` | Parent PID resolution |
+| `NtQuerySystemInformation` | Fast process enumeration (all PIDs in one call) |
+| `NtQueryInformationProcess` | Parent PID resolution, thread count |
 | `QueryFullProcessImageName` | Executable path extraction |
 | `NtSuspendProcess` | Process suspension |
 | `NtResumeProcess` | Process resumption |
+| `GetProcessMemoryInfo` | Working set and page fault counts |
 
 ### Performance
 - Async process collection on thread pool
 - `HashSet<int>` for O(1) dead PID cleanup
 - `StringComparison.OrdinalIgnoreCase` to reduce allocations
 - Differential snapshots minimize CPU overhead
+- Zero WMI or Performance Counter dependency
+
+### Icon Extraction
+- `SHGetFileInfo` for high-quality file icons
+- `QueryFullProcessImageName` fallback for path-based icons
+- Deduplicated icon cache per executable path

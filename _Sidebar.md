@@ -4,6 +4,7 @@
 
 - [Process Management](Process-Management)
 - [Features](Features)
+- [System Information](System-Information)
 - [Settings](Settings)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Installation & Setup](Installation-&-Setup)
