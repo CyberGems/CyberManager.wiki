@@ -35,6 +35,15 @@ This guide covers installing CyberManager, building from source, and running the
 2. Extract to any folder
 3. Run `CyberManager.UI.exe`
 
+### Windows SmartScreen
+
+Windows may show a SmartScreen warning the first time you run the CyberManager installer — this is expected until Windows builds enough reputation for the file. The same can appear when launching the portable build.
+
+To continue:
+
+1. Click **More info**.
+2. Click **Run anyway**.
+
 ---
 
 ## Building from Source
