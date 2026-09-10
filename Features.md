@@ -59,7 +59,7 @@ Click the **System Information** button in the main window toolbar.
 ### Features
 - Real-time updates at the configured refresh interval
 - Bilingual (English / Spanish)
-- Modal dialog with frameless cyberpunk styling
+- Modal dialog with frameless modern styling and neon accents
 
 ---
 
