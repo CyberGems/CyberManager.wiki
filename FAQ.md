@@ -7,7 +7,7 @@ General questions about CyberManager features, configuration, and troubleshootin
 ## General
 
 ### What is CyberManager?
-CyberManager is an ultra-lightweight, virtualized task manager for Windows. It handles 3000+ processes at 144fps with zero lag, using native NT API calls.
+CyberManager is a lightweight, high-capacity virtualized task manager. Powered by the native NT engine, it offers instant search and a compact mode. The ultimate alternative to Windows Task Manager.
 
 ### Is CyberManager free?
 Yes. CyberManager is free and open source under the GPLv3 license. You can help keep it free [here](https://github.com/CyberGems/CyberManager#%EF%B8%8F-donate).
