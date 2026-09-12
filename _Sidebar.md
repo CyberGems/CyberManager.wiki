@@ -7,7 +7,7 @@
 - [System Information](System-Information)
 - [Settings](Settings)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
-- [Installation & Setup](Installation-&-Setup)
+- [Installation & Setup](Installation-and-Setup)
 - [FAQ](FAQ)
 
 ---
