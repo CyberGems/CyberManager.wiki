@@ -37,7 +37,7 @@ This guide covers installing CyberManager, building from source, and running the
 
 ### Windows SmartScreen
 
-Windows may show a SmartScreen warning the first time you run the CyberManager installer — this is expected until Windows builds enough reputation for the file. The same can appear when launching the portable build.
+Windows may show a SmartScreen warning the first time you run the CyberManager installer; this is expected until Windows builds enough reputation for the file. The same can appear when launching the portable build.
 
 To continue:
 

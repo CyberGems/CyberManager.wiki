@@ -1,6 +1,6 @@
 # System Information
 
-The **System Information** window provides comprehensive hardware topology, memory metrics, and I/O statistics — all updating in real time.
+The **System Information** window provides comprehensive hardware topology, memory metrics, and I/O statistics, all updating in real time.
 
 ---
 
@@ -86,4 +86,4 @@ The `SystemMetricsCollector` singleton gathers metrics on each process refresh c
 - **CPU topology** via `GetProcessorInformation` and registry
 - **History** stored in 60-sample circular buffers
 
-All metrics are collected with zero additional overhead — they run alongside the existing process refresh cycle.
+All metrics are collected with zero additional overhead; they run alongside the existing process refresh cycle.

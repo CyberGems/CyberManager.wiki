@@ -19,7 +19,7 @@ The main window footer displays **real-time CPU and RAM sparkline graphs** along
 
 ### Performance
 - Sparklines update at the configured refresh interval
-- Zero additional overhead — metrics are collected alongside process data
+- Zero additional overhead; metrics are collected alongside process data
 - 60-sample history provides ~48 seconds of visible trend at default 800ms interval
 
 ---

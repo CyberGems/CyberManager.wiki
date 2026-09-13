@@ -96,7 +96,7 @@ Yes. Go to Settings → Display → Refresh interval (default: 800ms).
 ## Troubleshooting
 
 ### Windows shows a SmartScreen warning on install
-Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
+Expected for new releases until Windows builds enough reputation for the file; see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
 
 ### CyberManager doesn't start
 - Ensure .NET 10 runtime is installed
