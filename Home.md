@@ -1,4 +1,8 @@
-# Welcome to the CyberManager Wiki!
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CyberGems/CyberManager/main/src/CyberManager.UI/Assets/CyberManager.png" width="120" alt="CyberManager logo" />
+</p>
+
+<h1 align="center">Welcome to the CyberManager Wiki!</h1>
 
 CyberManager is a lightweight, high-capacity virtualized task manager. Powered by the native NT engine, it offers instant search and a compact mode. The ultimate alternative to Windows Task Manager.
 
