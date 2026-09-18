@@ -10,7 +10,7 @@ These work from any application:
 
 | Shortcut | Action | Configurable |
 |---|---|---|
-| **Ctrl+Alt+M** | Toggle CyberManager | Yes |
+| **Alt+Shift+M** | Toggle CyberManager | Yes |
 
 ---
 
@@ -58,4 +58,4 @@ Navigate the process grid:
 1. Go to Settings → General
 2. Click the hotkey field
 3. Press your desired key combination
-4. Save
+4. The shortcut updates immediately. Use the reset control to restore `Alt+Shift+M`, or clear it to disable the global shortcut.

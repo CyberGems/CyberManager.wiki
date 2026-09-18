@@ -16,7 +16,7 @@ The process grid uses UI virtualization:
 ### Columns
 | Column | Description |
 |---|---|
-| **Name** | Process name |
+| **Name** | Friendly process name when metadata is available |
 | **PID** | Process identifier |
 | **CPU** | CPU usage percentage |
 | **RAM** | Memory usage |
@@ -44,6 +44,12 @@ Type to filter processes:
 - Zero blocking with debounced input (150ms)
 - Case-insensitive matching
 - Instant results as you type
+- Persistent history of the 10 most recent non-empty searches
+
+### Heavy Process Filter
+- Shows the 10 processes with the highest combined normalized CPU and RAM usage
+- Works in Full and Compact modes
+- Respects process grouping and updates as live metrics change
 
 ---
 
@@ -75,6 +81,7 @@ Processes are grouped by application:
 | **Suspend** | Pause process execution |
 | **Resume** | Resume suspended process |
 | **Set priority** | Change process priority |
+| **Properties** | View friendly name, file metadata, runtime state, and resource usage |
 
 ### Priority Levels
 | Level | Description |

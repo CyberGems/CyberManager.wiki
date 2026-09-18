@@ -11,12 +11,14 @@ CyberManager provides extensive configuration options accessible through the Set
 |---|---|
 | **Language** | English / Spanish |
 | **Theme** | CyberManager / Dark / Light |
-| **Global hotkey** | Toggle shortcut (default: Ctrl+Alt+M) |
+| **Global hotkey** | Editable toggle shortcut (default: Alt+Shift+M) |
 | **Always on top** | Pin window above others |
-| **Minimize to tray** | Close button minimizes |
+| **Send to tray when minimizing** | Hide from the taskbar when minimizing, disabled by default |
+| **Send to tray when closing** | Send the app to the tray when closing, enabled by default |
 | **Start with Windows** | Auto-launch at sign-in |
 | **Start minimized** | Start in system tray |
 | **Auto-check updates** | Check for updates on startup |
+| **Restore factory settings** | Reset all configurable preferences |
 
 ---
 
@@ -57,8 +59,10 @@ CyberManager provides extensive configuration options accessible through the Set
 ## Reset Settings
 
 ### Reset to Defaults
-1. Go to Settings → General
+1. Go to Settings
 2. Click **Reset to Defaults**
-3. Confirm the reset
+3. Confirm the reset if prompted
+
+The reset restores themes, window state, tray behavior, search history, confirmation choices, and the global hotkey.
 
 > ⚠️ This clears all settings. Export first if needed.

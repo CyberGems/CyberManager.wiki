@@ -1,6 +1,17 @@
 # Features
 
-CyberManager includes resource heatmaps, real-time sparklines, theming, system tray integration, and global hotkeys.
+CyberManager includes resource heatmaps, real-time sparklines, theming, system tray integration, global hotkeys, search history, and a heavy-process filter.
+
+---
+
+## Compact Mode
+
+Compact mode provides a dense live process monitor for keeping an eye on resource usage while working in other applications.
+
+- Shows friendly process names, CPU, RAM, PID, and process badges
+- Includes CPU/RAM tooltips and resource heatmaps
+- Supports pinning, context actions, search, recent-search history, and column resizing
+- Shares the heavy-process filter and process selection behavior with Full mode
 
 ---
 
@@ -90,7 +101,7 @@ Adaptive thermal tinting shows resource usage at a glance:
 ### Available Themes
 | Theme | Description |
 |---|---|
-| **CyberManager** | Obsidian & Neon Cyan (default) |
+| **CyberManager** | Obsidian & Soft Cyan (default) |
 | **Dark** | Charcoal & Indigo |
 | **Light** | Slate & Royal Blue |
 
@@ -120,22 +131,23 @@ The system tray icon shows:
 | **Exit** | Close CyberManager |
 
 ### Minimize to Tray
-- Minimize sends to system tray
-- Close button can minimize instead of exit
-- Access via tray icon or hotkey
+- **Send to tray when minimizing** is disabled by default, so minimizing keeps a taskbar button unless enabled
+- **Send to tray when closing** is enabled by default, so closing hides the app in the tray instead of exiting
+- The two behaviors can be configured independently in Settings
+- Access the hidden window through the tray icon or global hotkey
 
 ---
 
 ## Global Hotkey
 
 ### Default Hotkey
-Press `Ctrl+Alt+M` to toggle CyberManager from any application.
+Press `Alt+Shift+M` to toggle CyberManager from any application.
 
 ### Customizing
 1. Go to Settings → General
 2. Click the hotkey field
 3. Press your desired key combination
-4. Save
+4. The shortcut updates immediately, or use the reset and clear controls
 
 ### Requirements
 - Must include at least one modifier

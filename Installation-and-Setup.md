@@ -33,7 +33,7 @@ This guide covers installing CyberManager, building from source, and running the
 ### Portable ZIP
 1. Download the portable ZIP from releases
 2. Extract to any folder
-3. Run `CyberManager.UI.exe`
+3. Run `CyberManager.exe`
 
 ### Windows SmartScreen
 
@@ -85,6 +85,8 @@ CyberManager can launch automatically when you sign in:
 ### Enable/Disable
 - **Settings** → General → **Start with Windows**
 - Or: Windows Settings → Apps → Startup → Toggle CyberManager
+
+CyberManager uses a per-user scheduled task for reliable startup and falls back to the per-user registry startup entry when needed. Elevation is requested only when required to create or repair the scheduled task.
 
 ### Start Minimized
 - **Settings** → General → **Start Minimized**
