@@ -8,6 +8,8 @@ CyberManager is a lightweight, high-capacity virtualized task manager. Powered b
 
 Here you can learn about the functions and detailed usage of CyberManager.
 
+> New here? Start with [How do you use CyberManager?](How-Do-You-Use) for simple everyday examples.
+
 ---
 
 ## Key Features at a Glance
@@ -35,6 +37,9 @@ Here you can learn about the functions and detailed usage of CyberManager.
 ---
 
 ## Document Index
+
+### Start Here
+- [How Do You Use CyberManager?](How-Do-You-Use) — Simple everyday examples for new users
 
 ### Core Features
 - [Process Management](Process-Management) — Grid, search, grouping, NT-native engine
