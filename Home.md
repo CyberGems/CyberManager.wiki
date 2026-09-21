@@ -31,7 +31,7 @@ Here you can learn about the functions and detailed usage of CyberManager.
 
 1. Download from [Releases](https://github.com/CyberGems/CyberManager/releases/latest)
 2. Run the installer or portable version
-3. Press `Ctrl+Alt+M` to toggle the window
+3. Press `Alt+Shift+M` to toggle the window
 4. View and manage running processes
 
 ---

@@ -10,7 +10,7 @@ Pick the situation that sounds like you, follow two or three steps, and you are 
 
 Everything lags and you want a quick answer, not a maze of tabs.
 
-1. Open CyberManager with `Ctrl+Alt+M`.
+1. Open CyberManager with `Alt+Shift+M`.
 2. Click the CPU column to sort by usage. The culprit jumps to the top.
 3. Check the heatmap colors and the sparkline at the bottom to see if it is a spike or a constant drain.
 
@@ -66,7 +66,7 @@ Learn more: [Features](Features), [System Information](System-Information)
 
 You open the task manager ten times a day and hate digging for it.
 
-1. Keep the default `Ctrl+Alt+M` toggle, or set your own hotkey in Settings, General.
+1. Keep the default `Alt+Shift+M` toggle, or set your own hotkey in Settings, General.
 2. Minimize to tray instead of closing, so it stays ready.
 3. Pin it on top while gaming or working to watch resources live.
 

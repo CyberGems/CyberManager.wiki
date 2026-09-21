@@ -13,7 +13,7 @@ CyberManager is a lightweight, high-capacity virtualized task manager. Powered b
 Yes. CyberManager is free and open source under the GPLv3 license. You can help keep it free [here](https://github.com/CyberGems/CyberManager#%EF%B8%8F-donate).
 
 ### Does it replace Windows Task Manager?
-No. CyberManager runs alongside Task Manager. Press `Ctrl+Shift+Esc` for Task Manager, `Ctrl+Alt+M` for CyberManager.
+No. CyberManager runs alongside Task Manager. Press `Ctrl+Shift+Esc` for Task Manager, `Alt+Shift+M` for CyberManager.
 
 ### Why is CyberManager faster than Task Manager?
 CyberManager uses UI virtualization (only renders visible rows) and direct NT API calls, avoiding the overhead of WMI or Performance Counters.
@@ -76,7 +76,7 @@ Yes. Go to Settings → General → Theme. Choose from CyberManager, Dark, or Li
 Enable **Minimize to tray** in Settings → General. The close button sends to system tray.
 
 ### What is the global hotkey?
-Default is `Ctrl+Alt+M`. Customize in Settings → General.
+Default is `Alt+Shift+M`. Customize in Settings → General.
 
 ---
 
