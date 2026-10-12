@@ -32,6 +32,15 @@ CyberManager provides extensive configuration options accessible through the Set
 
 ---
 
+### Process list
+| Setting | Description |
+|---|---|
+| **Hide system processes** | Filter out Windows system processes while keeping the desktop shell visible |
+
+The same toggle is available in the main window footer, and the two stay in sync.
+
+---
+
 ### Window
 | Setting | Description |
 |---|---|
@@ -40,19 +49,42 @@ CyberManager provides extensive configuration options accessible through the Set
 | **Maximized** | Window maximized state |
 | **Monitor** | Target display |
 
+A window whose saved position no longer falls on any monitor is recentered instead of opening off-screen.
+
+---
+
+### Remembered state
+
+CyberManager stores more than the options above, so the grid comes back the way you left it:
+
+| State | Description |
+|---|---|
+| **Sort column and direction** | The last sorted column and order are restored on startup |
+| **Hidden columns** | Columns hidden from the header menu stay hidden |
+| **Search history** | The 10 most recent non-empty searches |
+| **Suppressed confirmations** | Choices you asked the app to remember, such as the close action |
+
 ---
 
 ## Configuration File
 
 ### Location
 ```
-%ProgramData%\CyberManager\settings.json
+%LOCALAPPDATA%\CyberManager\settings.json
 ```
+
+An older per-machine file at `%ProgramData%\CyberManager\settings.json` is still read as a fallback when the per-user file does not exist yet.
 
 ### Manual Editing
 1. Close CyberManager
 2. Edit the JSON file
 3. Restart CyberManager
+
+---
+
+## Closing the Window
+
+Closing the window (the X button, `Alt+F4`, or the compact close button) asks whether to minimize to the notification area or exit completely. Both options can remember the decision, and a remembered choice skips the dialog on later closes. Press `Enter` for minimize to tray, `Space` to exit, or `Escape` to cancel.
 
 ---
 
@@ -63,6 +95,6 @@ CyberManager provides extensive configuration options accessible through the Set
 2. Click **Reset to Defaults**
 3. Confirm the reset if prompted
 
-The reset restores themes, window state, tray behavior, search history, confirmation choices, and the global hotkey.
+The reset restores themes, window state, tray behavior, search history, confirmation choices, hidden columns, sorting, and the global hotkey.
 
 > ⚠️ This clears all settings. Export first if needed.

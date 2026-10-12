@@ -20,10 +20,24 @@ Navigate the process grid:
 
 | Shortcut | Action |
 |---|---|
-| **↑ / ↓** | Navigate processes |
+| **↑ / ↓** | Move the selection one row |
+| **Shift+↑ / Shift+↓** | Extend the selection from the anchor |
+| **→** | Expand the selected application group |
+| **←** | Collapse the group, or jump to the parent |
 | **PageUp / PageDown** | Scroll by page |
 | **Home / End** | Jump to first / last process |
 | **Tab** | Switch between controls |
+
+### Selecting several processes
+
+| Gesture | Action |
+|---|---|
+| **Ctrl+click** | Add or remove one row from the selection |
+| **Shift+click** | Select the range between the anchor and the clicked row |
+| **Drag over rows** | Rubber-band selection, like Windows Explorer |
+| **Right-click inside the selection** | Keep the batch and open its context menu |
+
+The action bar shows the selection count, and **End selected** terminates the whole batch from a single confirmation. Actions that only make sense for one process (Properties, restart, suspend, resume, priority, copy path, open folder, search online) are disabled while a batch is selected.
 
 ---
 
@@ -31,9 +45,27 @@ Navigate the process grid:
 
 | Shortcut | Action |
 |---|---|
-| **Delete** | End selected process |
-| **Ctrl+F** | Focus search box |
-| **Escape** | Clear search / close window |
+| **Delete** | End the selected process, or the whole selection |
+| **Shift+Delete** | End the selected process tree |
+| **Ctrl+C** | Copy the selected process path |
+| **Ctrl+F** / **Ctrl+E** | Focus the search box |
+| **F5** / **Ctrl+R** | Refresh the process list |
+| **Ctrl+P** | Pause or resume process detection |
+| **Ctrl+G** | Toggle process grouping |
+| **Ctrl+I** | Open System Information |
+| **Apps** / **Shift+F10** | Open the context menu |
+| **Escape** | Clear search / focus the grid |
+
+---
+
+## Window and Tabs
+
+| Shortcut | Action |
+|---|---|
+| **Ctrl+Shift+M** | Toggle compact mode |
+| **Ctrl+1** | Go to the Processes tab |
+| **Ctrl+2** | Go to the Performance tab |
+| **Ctrl+3** | Go to the Settings tab |
 
 ---
 
@@ -41,8 +73,9 @@ Navigate the process grid:
 
 | Shortcut | Action |
 |---|---|
-| **Ctrl+F** | Focus search input |
+| **Ctrl+F** / **Ctrl+E** | Focus search input |
 | **Any typing** | Start searching |
+| **Enter** | Commit the search to history |
 | **Escape** | Clear search query |
 
 ---

@@ -21,7 +21,10 @@ Here you can learn about the functions and detailed usage of CyberManager.
 | **Real-Time CPU%** | Delta-based per-process calculation |
 | **Live Sparklines** | Real-time CPU and RAM history graphs |
 | **System Information** | Detailed hardware topology, memory, and I/O metrics |
-| **Process Control** | End, suspend, resume, set priority |
+| **Process Control** | End, end tree, restart, suspend, resume, set priority |
+| **Batch Control** | Multi-select and end several processes at once |
+| **Pause Detection** | Freeze the process list while gauges keep updating |
+| **Column Menu** | Show or hide columns; sorting and layout are remembered |
 | **Resource Heatmap** | Adaptive CPU/RAM thermal tinting |
 | **Bilingual** | English and Spanish UI |
 

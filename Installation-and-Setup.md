@@ -106,6 +106,6 @@ CyberManager uses a per-user scheduled task for reliable startup and falls back 
 - Auto-start entry
 
 ### What Is Kept
-- Settings (in `%ProgramData%\CyberManager`)
+- Settings (in `%LOCALAPPDATA%\CyberManager`)
 
-> ⚠️ To remove all data, manually delete `%ProgramData%\CyberManager` after uninstalling.
+> ⚠️ To remove all data, manually delete `%LOCALAPPDATA%\CyberManager` after uninstalling.

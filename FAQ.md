@@ -25,6 +25,24 @@ CyberManager uses UI virtualization (only renders visible rows) and direct NT AP
 ### How do I end a process?
 Select a process and press **Delete**, or right-click → End task.
 
+### How do I end several processes at once?
+Select them with Ctrl+click, Shift+click, or by dragging over the rows, then press **Delete** or use the **End selected** button in the action bar. A single confirmation reports how many instances will be ended. Selecting a group parent includes every instance of that application.
+
+### Why are some actions greyed out when I select several processes?
+Actions such as Properties, restart, suspend, resume, priority, copy path, open folder, and search online only apply to one process. They are disabled while a batch is selected instead of silently acting on a single row.
+
+### Can I restart a process?
+Yes. Right-click a process → **Restart**, or use the restart button in the toolbar. The replacement is started first and the original is terminated only when the relaunch succeeds. Packaged apps (UWP / Microsoft Store) cannot be restarted this way and are refused with an explanatory message.
+
+### What does "pause detection" do?
+It freezes the process list snapshot while keeping the rest of the interface live: the list stays as it is, but CPU and RAM sampling continues so the gauges, totals, and sparklines keep updating. Toggle it with `Ctrl+P` or the toolbar button.
+
+### How do I hide Windows system processes?
+Enable **Hide system processes** in the footer or in Settings → Process list. Kernel tasks, driver images, and anything running from the Windows directory are filtered out, while the desktop shell stays visible.
+
+### How do I choose which columns are shown?
+Right-click any column header, or the empty strip after the last header, and use the checklist. Hidden columns are remembered across restarts, and the last visible column cannot be hidden.
+
 ### What is "End Tree"?
 End Tree terminates the selected process and all its child processes.
 
@@ -73,7 +91,10 @@ A dedicated window showing detailed hardware topology, memory metrics (including
 Yes. Go to Settings → General → Theme. Choose from CyberManager, Dark, or Light.
 
 ### How do I minimize to tray?
-Enable **Minimize to tray** in Settings → General. The close button sends to system tray.
+Minimizing and closing are configured separately in Settings → General. **Send to tray when minimizing** is off by default, so minimizing keeps a taskbar button, while **Send to tray when closing** is on by default.
+
+### Why does closing the window ask me a question?
+Closing now asks whether to minimize to the notification area or exit completely. Both options can remember your choice, and a remembered choice skips the dialog on later closes. Press `Enter` for minimize to tray, `Space` to exit, or `Escape` to cancel.
 
 ### What is the global hotkey?
 Default is `Alt+Shift+M`. Customize in Settings → General.

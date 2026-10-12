@@ -1,6 +1,40 @@
 # Features
 
-CyberManager includes resource heatmaps, real-time sparklines, theming, system tray integration, global hotkeys, search history, and a heavy-process filter.
+CyberManager includes resource heatmaps, real-time sparklines, theming, system tray integration, global hotkeys, search history, batch process control, and a heavy-process filter.
+
+---
+
+## Batch Process Control
+
+Select several processes and act on them together, the way Windows Explorer handles files.
+
+- **Ctrl+click** adds or removes a single row, **Shift+click** selects a range, and dragging over rows draws a rubber-band selection
+- The action bar shows the selection count and an **End selected** button; `Delete` ends the whole batch
+- Selecting a group parent expands the batch to every instance of that application
+- A single confirmation reports the total number of instances to be ended
+- Right-clicking inside the selection keeps the batch instead of collapsing it to one row
+- Actions that only apply to one process (Properties, restart, suspend, resume, priority, copy path, open folder, search online) are disabled while a batch is selected
+
+---
+
+## Process Restart
+
+Restarting relaunches a process from its executable path:
+
+- The replacement is started first, and the original is terminated only once the relaunch succeeds
+- Packaged apps (UWP / Microsoft Store) are refused with a clear message, because their image cannot be relaunched from the protected WindowsApps folder
+- Available from the context menu and the toolbars in both full and compact modes
+
+---
+
+## Pause Detection
+
+Pause detection freezes the process list snapshot while keeping the rest of the interface live:
+
+- The list keeps its last snapshot, so you can inspect rows that would otherwise disappear or reorder
+- CPU and RAM sampling continues, so the gauges, totals, and sparklines keep updating
+- The toolbar button shows a play icon and an accent highlight while paused, and the footer reports that detection is paused
+- Toggle it with `Ctrl+P`
 
 ---
 
@@ -11,7 +45,8 @@ Compact mode provides a dense live process monitor for keeping an eye on resourc
 - Shows friendly process names, CPU, RAM, PID, and process badges
 - Includes CPU/RAM tooltips and resource heatmaps
 - Supports pinning, context actions, search, recent-search history, and column resizing
-- Shares the heavy-process filter and process selection behavior with Full mode
+- Includes the pause detection control, the More menu, and the column visibility menu
+- Shares the heavy-process filter, batch selection, and remembered sorting with Full mode
 
 ---
 

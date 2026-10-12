@@ -90,6 +90,34 @@ Learn more: [Features](Features), [Settings](Settings)
 
 ---
 
+## 7. Clear a pile of stray processes at once
+
+Background apps have piled up and you want them all gone, not one by one.
+
+1. Drag over the rows, or Ctrl+click the ones you want, to build a selection.
+2. Check the count in the action bar, then press `Delete`.
+3. Confirm once and the whole batch closes together.
+
+Tip: selecting an application group includes every instance of that app, so you do not have to hunt for each one.
+
+Learn more: [Process Management](Process-Management), [Features](Features)
+
+---
+
+## 8. Restart an app that stopped responding
+
+A tool is misbehaving but you would rather restart it than close it and hunt for the shortcut again.
+
+1. Right-click the process and choose **Restart**.
+2. CyberManager launches a fresh copy first, then closes the old one.
+3. If the app is a Store app, you get a clear message instead of a cryptic access error.
+
+Tip: use pause detection (`Ctrl+P`) if you need to inspect a row that keeps reordering while you look at it.
+
+Learn more: [Process Management](Process-Management)
+
+---
+
 ## What next?
 
 Once one of these feels natural, explore the rest at your own pace:

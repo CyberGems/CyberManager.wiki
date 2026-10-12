@@ -16,17 +16,32 @@ The process grid uses UI virtualization:
 ### Columns
 | Column | Description |
 |---|---|
-| **Name** | Friendly process name when metadata is available |
+| **Process** | Friendly process name when metadata is available |
+| **CPU %** | CPU usage percentage |
+| **Memory** | Memory usage |
 | **PID** | Process identifier |
-| **CPU** | CPU usage percentage |
-| **RAM** | Memory usage |
+| **Threads** | Thread count |
+| **Priority** | Current process priority |
 | **Path** | Executable file path |
-| **Status** | Running / Suspended |
+
+Suspended processes appear with reduced opacity instead of a separate status column.
+
+### Column Visibility
+- Right-click any column header to open a checklist of columns
+- Right-clicking the empty strip after the last header opens the same menu
+- Hidden columns are remembered across restarts
+- The last visible column cannot be hidden, so the grid never ends up empty
+
+### Sorting
+- Click a column header to sort; click again to reverse the direction
+- The Process column sorts by the friendly name shown, case-insensitively
+- The sorted column and direction are remembered across restarts
 
 ### Real-Time Refresh
 - Configurable refresh interval (default: 800ms)
 - Delta-based CPU calculation
 - Differential snapshots for instant updates
+- **Pause detection** (`Ctrl+P`) freezes the process list snapshot while system gauges, totals, and sparklines keep updating
 
 ---
 
@@ -50,6 +65,24 @@ Type to filter processes:
 - Shows the 10 processes with the highest combined normalized CPU and RAM usage
 - Works in Full and Compact modes
 - Respects process grouping and updates as live metrics change
+
+### Hide System Processes
+- A toggle in the footer and in Settings filters out Windows system processes
+- System processes are kernel tasks, driver images with no executable path, and anything running from the Windows directory
+- The desktop shell (`explorer.exe`) stays visible, because it is also a usable window
+- Disabled by default
+
+### Selecting Several Processes
+The grid supports Windows Explorer style selection:
+
+| Gesture | Result |
+|---|---|
+| **Ctrl+click** | Add or remove one row |
+| **Shift+click** | Select a range from the anchor |
+| **Drag over rows** | Rubber-band selection |
+| **Shift+↑ / Shift+↓** | Extend the selection with the keyboard |
+
+The action bar shows the selection count and an **End selected** button, and `Delete` ends the whole batch after a single confirmation. When a group parent is selected, the batch expands to all of its instances. Actions that only apply to one process are disabled while a batch is selected.
 
 ---
 
@@ -76,12 +109,20 @@ Processes are grouped by application:
 ### Actions
 | Action | Description |
 |---|---|
-| **End task** | Terminate the process |
+| **End task** | Terminate the process, or the whole selection |
 | **End tree** | Terminate process and all children |
+| **Restart** | Relaunch the process from its executable path |
 | **Suspend** | Pause process execution |
 | **Resume** | Resume suspended process |
 | **Set priority** | Change process priority |
+| **Copy path** | Copy the executable path to the clipboard |
+| **Open folder** | Open the containing folder in Explorer |
+| **Search online** | Search the process name on the web |
 | **Properties** | View friendly name, file metadata, runtime state, and resource usage |
+
+### Restart
+
+Restarting starts the replacement process first and terminates the original only once the relaunch succeeds, so a failed relaunch never leaves you without the app. Packaged apps (UWP / Microsoft Store) are refused with a clear message, because they cannot be relaunched by executing their image from the protected WindowsApps folder.
 
 ### Priority Levels
 | Level | Description |
@@ -95,6 +136,8 @@ Processes are grouped by application:
 
 ### Confirmation
 - Confirmation dialogs for dangerous operations
+- A batch end asks once and reports the total number of instances
+- Closing the window asks whether to minimize to the notification area or exit, with an option to remember the decision
 - Elevation check before priority changes
 - Clear warnings for system processes
 
