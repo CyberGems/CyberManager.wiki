@@ -49,7 +49,8 @@ The action bar shows the selection count, and **End selected** terminates the wh
 | **Shift+Delete** | End the selected process tree |
 | **Ctrl+C** | Copy the selected process path |
 | **Ctrl+F** / **Ctrl+E** | Focus the search box |
-| **F5** / **Ctrl+R** | Refresh the process list |
+| **F5** | Refresh the process list |
+| **Ctrl+R** | Restart the selected process |
 | **Ctrl+P** | Pause or resume process detection |
 | **Ctrl+G** | Toggle process grouping |
 | **Ctrl+I** | Open System Information |

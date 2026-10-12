@@ -111,7 +111,7 @@ Processes are grouped by application:
 |---|---|
 | **End task** | Terminate the process, or the whole selection |
 | **End tree** | Terminate process and all children |
-| **Restart** | Relaunch the process from its executable path |
+| **Restart** | Relaunch the process from its executable path (`Ctrl+R`) |
 | **Suspend** | Pause process execution |
 | **Resume** | Resume suspended process |
 | **Set priority** | Change process priority |
