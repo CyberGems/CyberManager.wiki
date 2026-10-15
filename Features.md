@@ -50,6 +50,24 @@ Compact mode provides a dense live process monitor for keeping an eye on resourc
 
 ---
 
+## Floating Metrics Widget
+
+Keep CPU and RAM visible in a separate window while the main process list is minimized or behind other applications.
+
+- Open or close the widget with the floating-widget control in the main toolbar
+- Drag it by its body to position it, or enable **Always on top** to keep it above other windows
+- The widget shows live CPU and RAM readings with history graphs; CPU history separates user and kernel time
+- Hover over a metric for details: CPU model and user/kernel percentages, or RAM in-use, available, and total values
+- The window position is remembered and kept within an available monitor after display changes
+
+---
+
+## Persistent Update Notices
+
+When a newer release is available, the update notice remains accessible from the title bar in Full or Compact mode and from the notification-area menu. Use the notice to open the update information and continue to the About window for update actions.
+
+---
+
 ## Live Sparklines
 
 The main window footer displays **real-time CPU and RAM sparkline graphs** alongside the process count and totals.

@@ -20,6 +20,8 @@ Here you can learn about the functions and detailed usage of CyberManager.
 | **NT-Native Engine** | Direct NT API calls for instant refresh |
 | **Real-Time CPU%** | Delta-based per-process calculation |
 | **Live Sparklines** | Real-time CPU and RAM history graphs |
+| **Floating Metrics Widget** | Movable, pinnable CPU/RAM readings and history with detailed tooltips |
+| **Persistent Update Notices** | Available updates stay visible from the title bar or tray |
 | **System Information** | Detailed hardware topology, memory, and I/O metrics |
 | **Process Control** | End, end tree, restart, suspend, resume, set priority |
 | **Batch Control** | Multi-select and end several processes at once |
