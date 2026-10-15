@@ -9,8 +9,8 @@ CyberManager provides a high-performance virtualized process grid with search, g
 ### Virtualization
 The process grid uses UI virtualization:
 - Only visible rows are rendered
-- Handles 3000+ processes at 144fps
-- Zero lag scrolling and refreshing
+- Icons load through a bounded background cache and update individual images without refreshing the entire grid
+- Scrollbar arrows animate pixel movement to reduce row flicker in Full and Compact modes; wheel, keyboard, and thumb input interrupt that animation immediately
 - Recycling mode for memory efficiency
 
 ### Columns

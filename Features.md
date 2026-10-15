@@ -82,18 +82,18 @@ The main window footer displays **real-time CPU and RAM sparkline graphs** along
 - Displays current used RAM in GB as text label
 
 ### Performance
-- Sparklines update at the configured refresh interval
-- Zero additional overhead; metrics are collected alongside process data
+- Metrics are sampled at the configured refresh interval; graphs move smoothly between those real samples without collecting extra data
+- Cached graph drawings share an animation clock; animation pauses when graphs are hidden or their host windows are minimized, and respects Windows animation settings
 - 60-sample history provides ~48 seconds of visible trend at default 800ms interval
 
 ---
 
-## System Information Window
+## Performance View
 
-A dedicated **System Information** window provides deep hardware and performance metrics across four tabs.
+The **Performance** view provides hardware and performance metrics across Summary, CPU, Memory, and System Activity tabs, with histories that move smoothly between samples.
 
 ### Opening
-Click the **System Information** button in the main window toolbar.
+Select **Performance** in the main navigation, or use `Ctrl+2`. The System Information command (`Ctrl+I`) also opens this view.
 
 ### Summary Tab
 - CPU and RAM sparkline graphs (large view)
@@ -116,14 +116,14 @@ Click the **System Information** button in the main window toolbar.
   - Kernel memory: paged pool, non-paged pool (MB)
   - Handle count
 
-### I/O History Tab
+### System Activity Tab
 - Process count, thread count, handle count
 - Paged and non-paged kernel pool (MB)
 
 ### Features
 - Real-time updates at the configured refresh interval
 - Bilingual (English / Spanish)
-- Modal dialog with frameless modern styling and neon accents
+- Integrated into the main window with frameless styling and theme colors
 
 ---
 

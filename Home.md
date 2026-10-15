@@ -16,10 +16,10 @@ Here you can learn about the functions and detailed usage of CyberManager.
 
 | Feature | Description |
 |---|---|
-| **Virtualized Grid** | 3000+ processes at 144fps with zero lag |
+| **Virtualized Grid** | Visible rows, background icon loading, and smooth scrollbar arrows |
 | **NT-Native Engine** | Direct NT API calls for instant refresh |
 | **Real-Time CPU%** | Delta-based per-process calculation |
-| **Live Sparklines** | Real-time CPU and RAM history graphs |
+| **Live Sparklines** | CPU and RAM history that moves smoothly between real samples |
 | **Floating Metrics Widget** | Movable, pinnable CPU/RAM readings and history with detailed tooltips |
 | **Persistent Update Notices** | Available updates stay visible from the title bar or tray |
 | **System Information** | Detailed hardware topology, memory, and I/O metrics |
@@ -28,6 +28,7 @@ Here you can learn about the functions and detailed usage of CyberManager.
 | **Pause Detection** | Freeze the process list while gauges keep updating |
 | **Column Menu** | Show or hide columns; sorting and layout are remembered |
 | **Resource Heatmap** | Adaptive CPU/RAM thermal tinting |
+| **Single Instance** | Launching again restores the existing window in the same session |
 | **Bilingual** | English and Spanish UI |
 
 ---

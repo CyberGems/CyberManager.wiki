@@ -1,12 +1,12 @@
 # System Information
 
-The **System Information** window provides comprehensive hardware topology, memory metrics, and I/O statistics, all updating in real time.
+The **Performance** view provides hardware topology, memory metrics, and system activity statistics. History graphs move smoothly between real samples while the sampling interval remains unchanged.
 
 ---
 
 ## Opening
 
-Click the **System Information** button in the main window toolbar, or access it from the window menu.
+Select **Performance** in the main navigation or press `Ctrl+2`. The System Information command (`Ctrl+I`) also opens this view.
 
 ---
 
@@ -62,7 +62,7 @@ Comprehensive memory breakdown:
 
 ---
 
-## I/O History Tab
+## System Activity Tab
 
 System-wide I/O and kernel metrics:
 
@@ -86,4 +86,4 @@ The `SystemMetricsCollector` singleton gathers metrics on each process refresh c
 - **CPU topology** via `GetProcessorInformation` and registry
 - **History** stored in 60-sample circular buffers
 
-All metrics are collected with zero additional overhead; they run alongside the existing process refresh cycle.
+Metrics are collected alongside the process refresh cycle. Cached drawings animate between samples without extra polling. Animation pauses when a graph is hidden or its host window is minimized, and respects Windows animation settings.

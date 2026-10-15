@@ -22,13 +22,13 @@ This guide covers installing CyberManager, building from source, and running the
 1. Download the latest installer from [Releases](https://github.com/CyberGems/CyberManager/releases/latest)
 2. Run the `.exe` installer
 3. Follow the setup wizard
-4. Launch CyberManager
+4. Launch CyberManager. Opening it again restores the existing window within the same Windows session.
 
 ### What the Installer Does
 - Installs the application
 - Creates Start Menu shortcuts
 - Creates Desktop shortcut (optional)
-- Adds auto-start entry (optional)
+- Creates an elevated sign-in task when the startup option is selected; the installed app starts minimized
 
 ### Portable ZIP
 1. Download the portable ZIP from releases
@@ -84,12 +84,12 @@ CyberManager can launch automatically when you sign in:
 
 ### Enable/Disable
 - **Settings** → General → **Start with Windows**
-- Or: Windows Settings → Apps → Startup → Toggle CyberManager
+- The scheduled task is named **CyberManager** in Windows Task Scheduler; it uses the highest available privileges
 
-CyberManager uses a per-user scheduled task for reliable startup and falls back to the per-user registry startup entry when needed. Elevation is requested only when required to create or repair the scheduled task.
+CyberManager uses an elevated scheduled task for startup. If creating the task fails or UAC is declined, the app can fall back to a per-user registry startup entry; that fallback does not guarantee elevation. Enable startup from the installed app and accept UAC when requested to configure the elevated task.
 
 ### Start Minimized
-- **Settings** → General → **Start Minimized**
+- Startup registration passes `--minimized` automatically
 - App starts in system tray
 
 ---
