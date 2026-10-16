@@ -2,6 +2,13 @@
 
 CyberManager includes resource heatmaps, real-time sparklines, theming, system tray integration, global hotkeys, search history, batch process control, and a heavy-process filter.
 
+## Process Categories, Lifecycle Tracking and Modern Context Menu
+
+- **Category Filters**: Filter processes instantly by role using chip buttons in Full mode (**All**, **Apps**, **Background**, **Windows**) or via the dedicated dropdown filter in Compact mode.
+- **User Name Inspection**: Display the user account owning each process with the optional User name column, supported by user-based search and filtering.
+- **Status & Lifecycle Animations**: Track process state with the dedicated Status column ("Running", "Exiting", "Exited"), accompanied by smooth animated crimson fade highlights on process termination and emerald fade highlights on new process arrival.
+- **Glassmorphic Context Menu**: Right-click context menu features native Windows Acrylic blur, refined translucency, centered hairline dividers, and an ergonomic hierarchy with **End Task** directly under the cursor and **Process Properties** at the bottom.
+
 ## Run New Task and disk monitoring
 
 - Open **Run New Task** from the plus button in either process toolbar or with `Ctrl+N`. Programs, arguments, folders, documents, URLs, a file picker, and optional administrator privileges are supported. The latest 20 accepted commands can be reused or removed. See [Run New Task](Run-New-Task).

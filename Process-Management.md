@@ -17,6 +17,8 @@ The process grid uses UI virtualization:
 | Column | Description |
 |---|---|
 | **Process** | Friendly process name when metadata is available |
+| **Status** | Process lifecycle state ("Running", "Exiting", "Exited") with animated crimson exit fade |
+| **User name** | User account owning the process, extracted securely via process token |
 | **CPU %** | CPU usage percentage |
 | **Memory** | Memory usage |
 | **PID** | Process identifier |
@@ -24,7 +26,7 @@ The process grid uses UI virtualization:
 | **Priority** | Current process priority |
 | **Path** | Executable file path |
 
-Suspended processes appear with reduced opacity instead of a separate status column.
+Newly spawned processes appear with a soft animated emerald fade highlight, while terminating processes announce their exit state with a crimson fade highlight. Suspended processes appear with reduced opacity.
 
 ### Column Visibility
 - Right-click any column header to open a checklist of columns
@@ -53,7 +55,17 @@ Type to filter processes:
 |---|---|
 | **Name** | Filter by process name |
 | **PID** | Filter by process ID |
+| **User** | Filter by process owner user name |
 | **Path** | Filter by executable path |
+
+### Category Filter
+Filter the list by process role:
+- **All** — Full process overview
+- **Apps** — User-interactive desktop applications
+- **Background** — Background services and helper processes
+- **Windows** — Core Windows operating system processes
+
+Available via chip buttons in Full mode and through a dedicated dropdown in Compact mode.
 
 ### Search Features
 - Zero blocking with debounced input (150ms)
