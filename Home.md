@@ -20,7 +20,10 @@ Here you can learn about the functions and detailed usage of CyberManager.
 | **NT-Native Engine** | Direct NT API calls for instant refresh |
 | **Real-Time CPU%** | Delta-based per-process calculation |
 | **Live Sparklines** | CPU and RAM history that moves smoothly between real samples |
-| **Floating Metrics Widget** | Movable, pinnable CPU/RAM readings and history with detailed tooltips |
+| **Floating Metrics Widget** | Movable, pinnable CPU/RAM readings and history, plus a disk activity LED |
+| **Disk Performance** | Combined or per-disk activity, read/write graphs, transfer rates, and session totals |
+| **Run New Task** | Programs, arguments, folders, documents, and URLs, with a 20-entry history and optional elevation |
+| **Keyboard Navigation** | Title-bar shortcuts, shortcut badges, and arrow-key navigation in More |
 | **Persistent Update Notices** | Available updates stay visible from the title bar or tray |
 | **System Information** | Detailed hardware topology, memory, and I/O metrics |
 | **Process Control** | End, end tree, restart, suspend, resume, set priority |
@@ -49,6 +52,7 @@ Here you can learn about the functions and detailed usage of CyberManager.
 
 ### Core Features
 - [Process Management](Process-Management) — Grid, search, grouping, NT-native engine
+- [Run New Task](Run-New-Task): Open programs and resources, reuse recent commands
 - [Features](Features) — Heatmap, sparklines, themes, tray, hotkey
 - [System Information](System-Information) — Hardware topology, memory, I/O metrics
 - [Settings](Settings) — All configurable options

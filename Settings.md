@@ -2,6 +2,8 @@
 
 CyberManager provides extensive configuration options accessible through the Settings window.
 
+Open **Configuration** from the main tabs, `Ctrl+3`, or `Ctrl+,`. Its content uses the available width and larger text at the default window size. About is available through branding or `F1`, with update controls and links in a compact dialog.
+
 ---
 
 ## Settings Categories
@@ -29,6 +31,8 @@ CyberManager provides extensive configuration options accessible through the Set
 | **Group processes** | Group by application |
 | **Show suspended** | Display suspended processes |
 | **Row font size** | Grid font size |
+
+Disk monitoring has its own fixed 500 ms interval and does not change with this setting.
 
 ---
 
@@ -62,6 +66,7 @@ CyberManager stores more than the options above, so the grid comes back the way 
 | **Sort column and direction** | The last sorted column and order are restored on startup |
 | **Hidden columns** | Columns hidden from the header menu stay hidden |
 | **Search history** | The 10 most recent non-empty searches |
+| **Task history** | The last 20 successful open requests, removable individually or together from Run New Task |
 | **Suppressed confirmations** | Choices you asked the app to remember, such as the close action |
 
 ---
@@ -95,6 +100,6 @@ Closing the window (the X button, `Alt+F4`, or the compact close button) asks wh
 2. Click **Reset to Defaults**
 3. Confirm the reset if prompted
 
-The reset restores themes, window state, tray behavior, search history, confirmation choices, hidden columns, sorting, and the global hotkey.
+The reset restores themes, window state, tray behavior, search and task histories, confirmation choices, hidden columns, sorting, and global hotkeys.
 
 > ⚠️ This clears all settings. Export first if needed.

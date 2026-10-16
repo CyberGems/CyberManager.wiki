@@ -2,6 +2,13 @@
 
 CyberManager includes resource heatmaps, real-time sparklines, theming, system tray integration, global hotkeys, search history, batch process control, and a heavy-process filter.
 
+## Run New Task and disk monitoring
+
+- Open **Run New Task** from the plus button in either process toolbar or with `Ctrl+N`. Programs, arguments, folders, documents, URLs, a file picker, and optional administrator privileges are supported. The latest 20 accepted commands can be reused or removed. See [Run New Task](Run-New-Task).
+- Open **Performance, Disks** with `Ctrl+4` or an activity LED. Choose all physical disks combined or one disk, with 500 ms read/write and utilization histories, latency, queues, and session totals. See [System Information](System-Information#disks-tab).
+- Title-bar controls and branding expose shortcuts in badges. `Alt+M` opens More on its first item for arrow-key navigation.
+- Settings uses more of the default window width and larger text. About has a compact layout with update actions and links; update prompts show installed and available versions separately.
+
 ---
 
 ## Batch Process Control
@@ -57,6 +64,7 @@ Keep CPU and RAM visible in a separate window while the main process list is min
 - Open or close the widget with the floating-widget control in the main toolbar
 - Drag it by its body to position it, or enable **Always on top** to keep it above other windows
 - The widget shows live CPU and RAM readings with history graphs; CPU history separates user and kernel time
+- Its disk LED shows reads in green, writes in red, and both in amber. Click it or press `Ctrl+4` to restore the main window and open disk performance
 - Hover over a metric for details: CPU model and user/kernel percentages, or RAM in-use, available, and total values
 - The window position is remembered and kept within an available monitor after display changes
 
@@ -90,7 +98,7 @@ The main window footer displays **real-time CPU and RAM sparkline graphs** along
 
 ## Performance View
 
-The **Performance** view provides hardware and performance metrics across Summary, CPU, Memory, and System Activity tabs, with histories that move smoothly between samples.
+The **Performance** view provides hardware and performance metrics across Summary, CPU, Memory, System Activity, and Disks tabs, with histories that move smoothly between samples.
 
 ### Opening
 Select **Performance** in the main navigation, or use `Ctrl+2`. The System Information command (`Ctrl+I`) also opens this view.
@@ -121,7 +129,8 @@ Select **Performance** in the main navigation, or use `Ctrl+2`. The System Infor
 - Paged and non-paged kernel pool (MB)
 
 ### Features
-- Real-time updates at the configured refresh interval
+- **Disks** offers combined or per-physical-disk utilization, read/write histories, transfer rates, latency, queue length, and session byte totals
+- CPU and memory follow the configured refresh interval; disk samples arrive independently every 500 ms
 - Bilingual (English / Spanish)
 - Integrated into the main window with frameless styling and theme colors
 

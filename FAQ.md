@@ -34,6 +34,12 @@ Actions such as Properties, restart, suspend, resume, priority, copy path, open 
 ### Can I restart a process?
 Yes. Right-click a process → **Restart**, or use the restart button in the toolbar. The replacement is started first and the original is terminated only when the relaunch succeeds. Packaged apps (UWP / Microsoft Store) cannot be restarted this way and are refused with an explanatory message.
 
+### Can I run a new task and reuse previous commands?
+Yes. Click the plus button beside the process actions or press `Ctrl+N`. The dialog opens programs, folders, documents, and URLs, supports arguments and environment variables, and keeps 20 successful requests in history. Browse starts in Program Files. Administrator privileges are optional and not remembered. See [Run New Task](Run-New-Task).
+
+### Does typing only explorer.exe work?
+Yes. Windows resolves simple executable names through its executable search locations and registered App Paths. Programs outside those locations need their full path or Browse. Quote paths containing spaces.
+
 ### What does "pause detection" do?
 It freezes the process list snapshot while keeping the rest of the interface live: the list stays as it is, but CPU and RAM sampling continues so the gauges, totals, and sparklines keep updating. Toggle it with `Ctrl+P` or the toolbar button.
 
@@ -84,8 +90,11 @@ Heatmap shows resource usage with color tinting:
 ### What are the sparklines at the bottom?
 The CPU and RAM sparklines show real-time resource usage history (60-sample rolling window). The CPU graph shows total and kernel time; the RAM graph shows memory load percentage. They update at the configured refresh interval.
 
-### What is the System Information window?
-A dedicated window showing detailed hardware topology, memory metrics (including commit charge and kernel pools), and I/O statistics across four tabs: Summary, CPU, Memory, and I/O History. See [System Information](System-Information) for details.
+### What is the System Information view?
+The integrated Performance view has five tabs: Summary, CPU, Memory, System Activity, and Disks. It includes hardware topology, memory and kernel pools, and physical-disk activity. See [System Information](System-Information) for details.
+
+### What do the disk LED colors mean?
+Green indicates reads, red indicates writes, and amber indicates both during the latest 500 ms sample. Click an LED in either window layout or the floating widget, or press `Ctrl+4`, to open Disks. Choose combined metrics or one physical disk in its selector.
 
 ### Can I change the theme?
 Yes. Go to Settings → General → Theme. Choose from CyberManager, Dark, or Light.

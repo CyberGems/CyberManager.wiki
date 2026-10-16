@@ -109,6 +109,7 @@ Processes are grouped by application:
 ### Actions
 | Action | Description |
 |---|---|
+| **Run new task** | Open a program or resource from the plus button or `Ctrl+N`, with recent-task history |
 | **End task** | Terminate the process, or the whole selection |
 | **End tree** | Terminate process and all children |
 | **Restart** | Relaunch the process from its executable path (`Ctrl+R`) |
@@ -119,6 +120,10 @@ Processes are grouped by application:
 | **Open folder** | Open the containing folder in Explorer |
 | **Search online** | Search the process name on the web |
 | **Properties** | View friendly name, file metadata, runtime state, and resource usage |
+
+### Run New Task
+
+To open a separate program or resource, use [Run New Task](Run-New-Task). This action is independent of the process selection, supports arguments and optional administrator privileges, and keeps the last 20 successful open requests.
 
 ### Restart
 

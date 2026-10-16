@@ -1,12 +1,14 @@
 # System Information
 
-The **Performance** view provides hardware topology, memory metrics, and system activity statistics. History graphs move smoothly between real samples while the sampling interval remains unchanged.
+The **Performance** view has five tabs: Summary, CPU, Memory, System Activity, and Disks. History graphs move smoothly between real samples. CPU and memory follow the configured refresh interval; disks use a separate 500 ms interval.
 
 ---
 
 ## Opening
 
 Select **Performance** in the main navigation or press `Ctrl+2`. The System Information command (`Ctrl+I`) also opens this view.
+
+Press `Ctrl+4`, or click a disk activity LED in the main window or floating widget, to go directly to **Disks**. Opening it from the widget restores the main window and leaves Compact mode when necessary.
 
 ---
 
@@ -76,7 +78,32 @@ System-wide I/O and kernel metrics:
 
 ---
 
+## Disks Tab
+
+Choose **All disks combined** or a physical disk from the selector. Drive letters identify the volumes belonging to each disk; one physical disk may have several volumes.
+
+| Metric | Description |
+|---|---|
+| **Active time** | Disk utilization and its percentage history |
+| **Transfer rate** | Separate read and write histories, with an adaptive graph scale |
+| **Read / Write** | Current transfer rates |
+| **Average response time** | Request latency; combined latency is weighted by transfer count |
+| **Current disk queue** | Outstanding requests, summed in combined mode |
+| **Total read / written** | Bytes accumulated since monitoring started |
+| **Transfers per second** | Read and write operations per second |
+| **Physical disks** | Number of available disks included in the current view |
+
+Combined active time is the average across available disks. Transfer rates, operations, queues, and session byte totals are sums. A missing value is shown as unavailable rather than as zero.
+
+Disk history keeps **120 samples at 500 ms**, approximately 60 seconds, independently of process-list refresh and pause detection. The disk LED is green for reads, red for writes, amber for both, and dim when idle or unavailable. Its tooltip shows the current state, transfer rates, and the `Ctrl+4` shortcut badge.
+
+Disk counters come directly from Windows disk drivers. No PDH/PerfDisk category registration is needed. Initial sampling and device errors have explicit states; reconnecting devices are rediscovered. Sampling pauses when neither the main window nor the floating widget is visible.
+
+---
+
 ## How It Works
+
+### CPU and memory collection
 
 The `SystemMetricsCollector` singleton gathers metrics on each process refresh cycle:
 

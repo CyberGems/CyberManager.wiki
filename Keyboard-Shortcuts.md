@@ -11,6 +11,7 @@ These work from any application:
 | Shortcut | Action | Configurable |
 |---|---|---|
 | **Alt+Shift+M** | Toggle CyberManager | Yes |
+| **Alt+Shift+W** | Show/hide the floating metrics widget | Yes |
 
 ---
 
@@ -52,6 +53,7 @@ The action bar shows the selection count, and **End selected** terminates the wh
 | **F5** | Refresh the process list |
 | **Ctrl+R** | Restart the selected process |
 | **Ctrl+P** | Pause or resume process detection |
+| **Ctrl+N** | Open Run New Task, including recent commands |
 | **Ctrl+G** | Toggle process grouping |
 | **Ctrl+I** | Open System Information |
 | **Apps** / **Shift+F10** | Open the context menu |
@@ -67,6 +69,17 @@ The action bar shows the selection count, and **End selected** terminates the wh
 | **Ctrl+1** | Go to the Processes tab |
 | **Ctrl+2** | Go to the Performance tab |
 | **Ctrl+3** | Go to the Settings tab |
+| **Ctrl+4** | Open Performance, Disks (also works in the floating widget) |
+| **Ctrl+,** | Open Configuration |
+| **F1** | Open About, also available from branding |
+| **Alt+M** | Open More with the first item focused; continue with arrow keys |
+| **Ctrl+Shift+U** | Check for updates or open an available update |
+| **Ctrl+Shift+P** | Toggle always on top |
+| **Ctrl+Alt+Down** | Minimize the main window |
+| **Ctrl+Alt+Up** | Toggle maximize/restore |
+| **Alt+F4** | Close according to the configured tray/exit behavior |
+
+Title-bar controls expose their shortcuts in tooltip badges in both layouts. The Run New Task dialog uses **Enter** to run, **Esc** to cancel, and **Down** from the command field to enter its recent-task list.
 
 ---
 

@@ -6,6 +6,7 @@
 - [How Do You Use CyberManager?](How-Do-You-Use)
 
 - [Process Management](Process-Management)
+- [Run New Task](Run-New-Task)
 - [Features](Features)
 - [System Information](System-Information)
 - [Settings](Settings)

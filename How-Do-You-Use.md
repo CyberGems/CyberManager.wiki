@@ -118,6 +118,30 @@ Learn more: [Process Management](Process-Management)
 
 ---
 
+## 9. See whether the disks are busy
+
+1. Click a disk activity LED or press `Ctrl+4`.
+2. Leave **All disks combined** selected for the overview, or choose one physical disk.
+3. Compare active time with read/write histories, current speeds, response time, and queue length.
+
+The disk LED also appears in the floating widget. Green means reads, red means writes, and amber means both. Disk sampling uses its own 500 ms interval.
+
+Learn more: [System Information](System-Information#disks-tab)
+
+---
+
+## 10. Open a task and reuse it later
+
+1. Click the plus button beside the process actions, or press `Ctrl+N`.
+2. Type a program such as `explorer.exe`, a folder, document, or URL. Use Browse to choose a file, starting in Program Files.
+3. Choose administrator privileges only when needed, then press Enter. Successful open requests appear in the 20-entry recent-task history.
+
+Select a recent command to reuse it, remove an entry with its X button, or clear the history. Esc cancels the dialog.
+
+Learn more: [Run New Task](Run-New-Task)
+
+---
+
 ## What next?
 
 Once one of these feels natural, explore the rest at your own pace:
