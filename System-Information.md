@@ -1,3 +1,5 @@
+**English** · [Español](System-Information-es)
+
 # System Information
 
 The **Performance** view has five tabs: Summary, CPU, Memory, System Activity, and Disks. History graphs move smoothly between real samples. CPU and memory follow the configured refresh interval; disks use a separate 500 ms interval.

@@ -1,3 +1,5 @@
+**English** · [Español](Features-es)
+
 # Features
 
 CyberManager includes resource heatmaps, real-time sparklines, theming, system tray integration, global hotkeys, search history, batch process control, and a heavy-process filter.

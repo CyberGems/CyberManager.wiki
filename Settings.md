@@ -1,3 +1,5 @@
+**English** · [Español](Settings-es)
+
 # Settings
 
 CyberManager provides extensive configuration options accessible through the Settings window.

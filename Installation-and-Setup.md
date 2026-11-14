@@ -1,3 +1,5 @@
+**English** · [Español](Installation-and-Setup-es)
+
 # Installation & Setup
 
 This guide covers installing CyberManager, building from source, and running the application.

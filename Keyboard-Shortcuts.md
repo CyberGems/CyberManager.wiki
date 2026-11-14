@@ -1,3 +1,5 @@
+**English** · [Español](Keyboard-Shortcuts-es)
+
 # Keyboard Shortcuts
 
 Complete reference for all CyberManager keyboard shortcuts.

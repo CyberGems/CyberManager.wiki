@@ -1,3 +1,5 @@
+**English** · [Español](Process-Management-es)
+
 # Process Management
 
 CyberManager provides a high-performance virtualized process grid with search, grouping, and process control.

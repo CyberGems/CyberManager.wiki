@@ -1,10 +1,24 @@
 ## CyberManager Wiki
 
+<details>
+<summary>Español — índice</summary>
+
+### [Inicio](Home-es)
+
+- [¿Cómo se usa CyberManager?](How-Do-You-Use-es)
+- [Gestión de procesos](Process-Management-es)
+- [Ejecutar nueva tarea](Run-New-Task-es)
+- [Funciones](Features-es)
+- [Información del sistema](System-Information-es)
+- [Configuración](Settings-es)
+- [Atajos de teclado](Keyboard-Shortcuts-es)
+- [Instalación y configuración](Installation-and-Setup-es)
+- [Preguntas frecuentes](FAQ-es)
+</details>
+
 ### [Home](Home)
 
-**Start Here**
 - [How Do You Use CyberManager?](How-Do-You-Use)
-
 - [Process Management](Process-Management)
 - [Run New Task](Run-New-Task)
 - [Features](Features)

@@ -1,1 +1,1 @@
-CyberManager is free and open source software licensed under [GPLv3](https://github.com/CyberGems/CyberManager/blob/main/LICENSE). Made by [CyberGems](https://cybergems.org/).
+CyberManager is free and open source software licensed under [GPLv3](https://github.com/CyberGems/CyberManager/blob/main/LICENSE). Made by [CyberGems](https://cybergems.org/). · CyberManager es software libre y de código abierto con licencia [GPLv3](https://github.com/CyberGems/CyberManager/blob/main/LICENSE), creado por [CyberGems](https://cybergems.org/).

@@ -1,3 +1,5 @@
+**English** · [Español](Run-New-Task-es)
+
 # Run New Task
 
 Open a program, folder, document, or Internet resource directly from CyberManager.
