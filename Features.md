@@ -54,6 +54,16 @@ Pause detection freezes the process list snapshot while keeping the rest of the 
 
 ---
 
+## Startup Tab
+
+The Startup tab lists every sign-in entry from the registry and startup folders in one place, with the selected row highlighted.
+
+- **Enable / Disable**: toggle an entry with a confirmation step. The original registry value is copied to `%LOCALAPPDATA%\CyberManager\startup-approvals-backup.log` before the change; if the backup fails, the change is aborted.
+- **Per-user semantics**: HKLM entries are enabled and disabled by writing the user's own `StartupApproved` key under HKCU, the same approach Task Manager uses.
+- **Out of scope on purpose**: deleting a system entry for all users or clearing its `Run` key is not offered from the tab.
+
+---
+
 ## Compact Mode
 
 Compact mode provides a dense live process monitor for keeping an eye on resource usage while working in other applications.

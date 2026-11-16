@@ -54,6 +54,16 @@ La pausa de detección congela la instantánea de la lista de procesos mientras 
 
 ---
 
+## Pestaña Inicio
+
+La pestaña Inicio lista en un solo lugar todas las entradas de arranque del registro y de las carpetas de inicio, con la fila seleccionada resaltada.
+
+- **Habilitar / Deshabilitar**: activa o desactiva una entrada con un paso de confirmación. El valor original del registro se copia en `%LOCALAPPDATA%\CyberManager\startup-approvals-backup.log` antes del cambio; si el respaldo falla, el cambio se aborta.
+- **Semántica por usuario**: las entradas de HKLM se habilitan y deshabilitan escribiendo en la clave `StartupApproved` del propio usuario bajo HKCU, igual que hace el Administrador de tareas.
+- **Fuera de alcance a propósito**: eliminar una entrada del sistema para todos los usuarios o borrar su clave `Run` no se ofrece desde la pestaña.
+
+---
+
 ## Modo compacto
 
 El modo compacto ofrece un monitor de procesos denso y en vivo para vigilar el consumo de recursos mientras trabajas en otras aplicaciones.
