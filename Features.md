@@ -183,7 +183,7 @@ Adaptive thermal tinting shows resource usage at a glance:
 | Theme | Description |
 |---|---|
 | **CyberManager** | Obsidian & Soft Cyan (default) |
-| **Dark** | Charcoal & Indigo |
+| **Gray** | Charcoal & Indigo |
 | **Light** | Slate & Royal Blue |
 
 ### Theme Features

@@ -99,7 +99,7 @@ La vista Rendimiento integrada tiene cinco pestañas: Resumen, CPU, Memoria, Act
 El verde indica lecturas, el rojo escrituras y el ámbar ambas durante la última muestra de 500 ms. Haz clic en un LED en cualquiera de los dos diseños de ventana o en el widget flotante, o pulsa `Ctrl+4`, para abrir Discos. Elige métricas combinadas o un disco físico en su selector.
 
 ### ¿Puedo cambiar el tema?
-Sí. Ve a Configuración → General → Tema. Elige entre CyberManager, Dark o Light.
+Sí. Ve a Configuración → General → Tema. Elige entre CyberManager, Gris o Claro.
 
 ### ¿Cómo minimizo a la bandeja?
 Minimizar y cerrar se configuran por separado en Configuración → General. **Enviar a la bandeja al minimizar** está desactivado por defecto, así que al minimizar se conserva el botón en la barra de tareas, mientras que **Enviar a la bandeja al cerrar** está activado por defecto.

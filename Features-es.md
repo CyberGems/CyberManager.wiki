@@ -183,8 +183,8 @@ Un tinte térmico adaptable muestra el consumo de recursos de un vistazo:
 | Tema | Descripción |
 |---|---|
 | **CyberManager** | Obsidiana y cian suave (predeterminado) |
-| **Dark** | Carbón e índigo |
-| **Light** | Pizarra y azul real |
+| **Gris** | Carbón e índigo |
+| **Claro** | Pizarra y azul real |
 
 ### Funciones de los temas
 - Tematización dinámica de recursos
