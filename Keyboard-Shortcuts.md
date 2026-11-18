@@ -51,6 +51,7 @@ The action bar shows the selection count, and **End selected** terminates the wh
 | **Delete** | End the selected process, or the whole selection |
 | **Shift+Delete** | End the selected process tree |
 | **Ctrl+C** | Copy the selected process path |
+| **Ctrl+Shift+C** | Copy the selected process information |
 | **Ctrl+F** / **Ctrl+E** | Focus the search box |
 | **F5** | Refresh the process list |
 | **Ctrl+R** | Restart the selected process |

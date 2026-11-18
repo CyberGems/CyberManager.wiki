@@ -40,7 +40,7 @@ Recorre la cuadrícula de procesos:
 | **Arrastrar sobre las filas** | Selección rectangular, como en el Explorador de Windows |
 | **Clic derecho dentro de la selección** | Conserva el lote y abre su menú contextual |
 
-La barra de acciones muestra el recuento de la selección y **Finalizar seleccionados** termina todo el lote con una sola confirmación. Las acciones que solo tienen sentido para un proceso (Propiedades, reiniciar, suspender, reanudar, prioridad, copiar ruta, abrir carpeta, buscar en internet) se desactivan mientras hay un lote seleccionado.
+La barra de acciones muestra el recuento de la selección y **Finalizar seleccionados** termina todo el lote con una sola confirmación. Las acciones que solo tienen sentido para un proceso (Propiedades, reiniciar, suspender, reanudar, prioridad, copiar ruta, copiar información, abrir carpeta, buscar en internet) se desactivan mientras hay un lote seleccionado.
 
 ---
 
@@ -51,6 +51,7 @@ La barra de acciones muestra el recuento de la selección y **Finalizar seleccio
 | **Supr** | Finaliza el proceso seleccionado o toda la selección |
 | **Shift+Supr** | Finaliza el árbol del proceso seleccionado |
 | **Ctrl+C** | Copia la ruta del proceso seleccionado |
+| **Ctrl+Shift+C** | Copia la información del proceso seleccionado |
 | **Ctrl+F** / **Ctrl+E** | Enfoca el cuadro de búsqueda |
 | **F5** | Actualiza la lista de procesos |
 | **Ctrl+R** | Reinicia el proceso seleccionado |
