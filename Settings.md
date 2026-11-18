@@ -14,7 +14,7 @@ Open **Configuration** from the main tabs, `Ctrl+3`, or `Ctrl+,`. Its content us
 | Setting | Description |
 |---|---|
 | **Language** | English / Spanish |
-| **Theme** | CyberManager / Dark / Light |
+| **Application theme** | CyberManager / Gray / Light |
 | **Global hotkey** | Editable toggle shortcut (default: Alt+Shift+M) |
 | **Always on top** | Pin window above others |
 | **Send to tray when minimizing** | Hide from the taskbar when minimizing, disabled by default |

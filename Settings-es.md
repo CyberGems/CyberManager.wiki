@@ -14,7 +14,7 @@ Abre **Configuración** desde las pestañas principales, con `Ctrl+3` o con `Ctr
 | Opción | Descripción |
 |---|---|
 | **Idioma** | Inglés / Español |
-| **Tema** | CyberManager / Dark / Light |
+| **Tema de la aplicación** | CyberManager / Gris / Claro |
 | **Atajo global** | Atajo editable de mostrar/ocultar (por defecto: Alt+Shift+M) |
 | **Siempre encima** | Fija la ventana sobre las demás |
 | **Enviar a la bandeja al minimizar** | Oculta de la barra de tareas al minimizar, desactivado por defecto |
