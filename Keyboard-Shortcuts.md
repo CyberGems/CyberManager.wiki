@@ -58,7 +58,7 @@ The action bar shows the selection count, and **End selected** terminates the wh
 | **Ctrl+P** | Pause or resume process detection |
 | **Ctrl+N** | Open Run New Task, including recent commands |
 | **Ctrl+G** | Toggle process grouping |
-| **Ctrl+I** | Open System Information |
+| **Ctrl+I** | Go to the Performance tab |
 | **Apps** / **Shift+F10** | Open the context menu |
 | **Escape** | Clear search / focus the grid |
 
@@ -73,7 +73,8 @@ The action bar shows the selection count, and **End selected** terminates the wh
 | **Ctrl+2** | Go to the Performance tab |
 | **Ctrl+3** | Go to the Settings tab |
 | **Ctrl+4** | Open Performance, Disks (also works in the floating widget) |
-| **Ctrl+,** | Open Configuration |
+| **Ctrl+5** | Go to the Startup tab |
+| **Ctrl+,** or **Ctrl+.** | Open Configuration |
 | **F1** | Open About, also available from branding |
 | **Alt+M** | Open More with the first item focused; continue with arrow keys |
 | **Ctrl+Shift+U** | Check for updates or open an available update |
@@ -91,6 +92,7 @@ Title-bar controls expose their shortcuts in tooltip badges in both layouts. The
 | Shortcut | Action |
 |---|---|
 | **Ctrl+F** / **Ctrl+E** | Focus search input |
+| **?** or **/** | Focus search input when it is not already focused |
 | **Any typing** | Start searching |
 | **Enter** | Commit the search to history |
 | **Escape** | Clear search query |

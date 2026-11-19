@@ -2,70 +2,64 @@
 
 # Configuración
 
-CyberManager ofrece numerosas opciones de configuración desde la ventana de Configuración.
+Abre **Configuración** desde las pestañas principales, con `Ctrl+3`, `Ctrl+,` o `Ctrl+.`. Acerca de se abre desde la marca o con `F1`.
 
-Abre **Configuración** desde las pestañas principales, con `Ctrl+3` o con `Ctrl+,`. Su contenido aprovecha el ancho disponible y usa texto más grande con el tamaño de ventana por defecto. Acerca de se abre desde la marca o con `F1`, con controles de actualización y enlaces en un diálogo compacto.
+La ventana se organiza en cuatro bloques: **General y Apariencia**, **Lista de Procesos**, **Rendimiento y Motor** y **Sistema e Integración**.
 
 ---
 
-## Categorías de configuración
+## General y Apariencia
 
-### General
 | Opción | Descripción |
 |---|---|
-| **Idioma** | Inglés / Español |
-| **Tema de la aplicación** | CyberManager / Gris / Claro |
-| **Atajo global** | Atajo editable de mostrar/ocultar (por defecto: Alt+Shift+M) |
-| **Siempre encima** | Fija la ventana sobre las demás |
-| **Enviar a la bandeja al minimizar** | Oculta de la barra de tareas al minimizar, desactivado por defecto |
-| **Enviar a la bandeja al cerrar** | Envía la aplicación a la bandeja al cerrar, activado por defecto |
-| **Iniciar con Windows** | Apertura automática al iniciar sesión |
-| **Iniciar minimizado** | Arranca en la bandeja del sistema |
-| **Buscar actualizaciones automáticamente** | Comprueba las actualizaciones al iniciar |
-| **Restablecer ajustes de fábrica** | Reinicia todas las preferencias configurables |
+| **Idioma de la interfaz** | Español (Spanish) o English |
+| **Tema de la aplicación** | Tarjetas de tema **CyberManager** (predeterminado), **Gris** o **Claro**; se aplica al instante sin reiniciar |
 
 ---
 
-### Pantalla
+## Lista de Procesos
+
 | Opción | Descripción |
 |---|---|
-| **Intervalo de actualización** | Frecuencia de actualización de procesos (ms): también controla la velocidad de los minigráficos y las métricas del sistema |
-| **Agrupar procesos** | Agrupa por aplicación |
-| **Mostrar suspendidos** | Muestra los procesos suspendidos |
-| **Tamaño de letra de las filas** | Tamaño de letra de la cuadrícula |
-
-La monitorización de disco tiene su propio intervalo fijo de 500 ms y no cambia con este ajuste.
+| **Mostrar proceso System Idle (PID 0)** | Muestra el tiempo ocioso del CPU como una fila; desactivado por defecto, como el Administrador de tareas |
+| **Agrupar procesos por aplicación** | Agrupa varias instancias bajo un encabezado expandible; activado por defecto |
+| **Atenuar procesos suspendidos** | Dibuja con menor opacidad los procesos suspendidos o en ahorro de energía; activado por defecto |
+| **Resaltar procesos nuevos** | Destella brevemente los procesos que entran al sistema; activado por defecto |
+| **Ocultar procesos del sistema** | Oculta tareas del kernel, controladores e imágenes dentro de la carpeta Windows y deja tus aplicaciones; desactivado por defecto. El interruptor del pie de la ventana principal controla la misma preferencia |
 
 ---
 
-### Lista de procesos
+## Rendimiento y Motor
+
 | Opción | Descripción |
 |---|---|
-| **Ocultar procesos del sistema** | Filtra los procesos del sistema de Windows manteniendo visible el shell del escritorio |
+| **Frecuencia de actualización** | **Rápido (500 ms)**, **Normal (800 ms — predeterminado)** o **Lento (2000 ms)**. Controla la cuadrícula de procesos, los minigráficos y las métricas del sistema |
 
-El mismo interruptor está disponible en el pie de la ventana principal y ambos se mantienen sincronizados.
+La monitorización de disco mantiene su propio intervalo fijo de 500 ms y no sigue este ajuste.
 
 ---
 
-### Ventana
+## Sistema e Integración
+
 | Opción | Descripción |
 |---|---|
-| **Posición de la ventana** | Izquierda/arriba guardados |
-| **Tamaño de la ventana** | Ancho/alto guardados |
-| **Maximizada** | Estado de ventana maximizada |
-| **Monitor** | Pantalla de destino |
-
-Si la posición guardada ya no cae dentro de ningún monitor, la ventana se recentra en lugar de abrirse fuera de pantalla.
+| **Iniciar con Windows** | Ejecuta CyberManager al iniciar sesión; activado por defecto |
+| **Enviar a la bandeja al minimizar** | Al minimizar, oculta la ventana de la barra de tareas y la deja en la bandeja; desactivado por defecto |
+| **Enviar a la bandeja al cerrar** | Al cerrar, la aplicación sigue activa en la bandeja; activado por defecto |
+| **Siempre visible** | Mantiene la ventana de CyberManager sobre otras aplicaciones; desactivado por defecto |
+| **Mostrar recomendaciones de apps de CyberGems** | Muestra la suite de CyberGems en Acerca de y en el menú de la bandeja; activado por defecto |
+| **Atajo de teclado global** | Haz clic en el campo y pulsa una combinación; **Alt+Shift+M** por defecto. El control de restablecer lo recupera y borrarlo lo desactiva |
+| **Atajo del widget flotante** | Muestra u oculta el widget de métricas; **Alt+Shift+W** por defecto |
 
 ---
 
-### Estado recordado
+## Estado recordado
 
-CyberManager guarda más cosas aparte de las opciones anteriores, para que la cuadrícula vuelva tal como la dejaste:
+Estos valores no tienen control en Configuración, pero se guardan para que la cuadrícula vuelva tal como la dejaste:
 
 | Estado | Descripción |
 |---|---|
-| **Columna y dirección de ordenación** | La última columna ordenada y su orden se restauran al arrancar |
+| **Columna y dirección de ordenación** | La última columna ordenada y su orden se restauran al arrancar; el valor predeterminado es CPU descendente |
 | **Columnas ocultas** | Las columnas ocultadas desde el menú de cabecera siguen ocultas |
 | **Historial de búsqueda** | Las 10 búsquedas no vacías más recientes |
 | **Historial de tareas** | Las últimas 20 peticiones de apertura correctas, eliminables una a una o todas desde Ejecutar nueva tarea |
@@ -75,17 +69,13 @@ CyberManager guarda más cosas aparte de las opciones anteriores, para que la cu
 
 ## Archivo de configuración
 
-### Ubicación
 ```
 %LOCALAPPDATA%\CyberManager\settings.json
 ```
 
-Un archivo por equipo más antiguo, en `%ProgramData%\CyberManager\settings.json`, se sigue leyendo como alternativa cuando todavía no existe el archivo por usuario.
+Un archivo por equipo más antiguo, en `%ProgramData%\CyberManager\settings.json`, se lee como alternativa mientras no exista el archivo por usuario.
 
-### Edición manual
-1. Cierra CyberManager
-2. Edita el archivo JSON
-3. Vuelve a abrir CyberManager
+Para editarlo a mano, cierra CyberManager, cambia el JSON y vuelve a abrir la aplicación.
 
 ---
 
@@ -95,13 +85,8 @@ Al cerrar la ventana (botón X, `Alt+F4` o el botón de cierre compacto) se preg
 
 ---
 
-## Reiniciar la configuración
+## Restablecer la configuración
 
-### Restablecer valores por defecto
-1. Ve a Configuración
-2. Haz clic en **Restablecer valores por defecto**
-3. Confirma el restablecimiento si se te pide
+**Restaurar ajustes de fábrica**, al pie de la ventana, recupera el idioma, el tema, la frecuencia de actualización, los interruptores de la lista de procesos, la ordenación, los historiales de búsqueda y tareas, las confirmaciones suprimidas, el comportamiento de la bandeja, la geometría de las ventanas y ambos atajos globales. Las columnas ocultas guardadas no se tocan.
 
-El restablecimiento devuelve a su estado inicial los temas, la posición de la ventana, el comportamiento de la bandeja, los historiales de búsqueda y tareas, las decisiones de confirmación, las columnas ocultas, la ordenación y los atajos globales.
-
-> ⚠️ Esto borra todos los ajustes. Exporta antes si lo necesitas.
+> ⚠️ Esto borra las preferencias configurables. Exporta antes si las necesitas.

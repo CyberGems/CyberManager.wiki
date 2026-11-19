@@ -58,7 +58,7 @@ La barra de acciones muestra el recuento de la selección y **Finalizar seleccio
 | **Ctrl+P** | Pausa o reanuda la detección de procesos |
 | **Ctrl+N** | Abre Ejecutar nueva tarea, con los comandos recientes |
 | **Ctrl+G** | Activa o desactiva la agrupación de procesos |
-| **Ctrl+I** | Abre Información del sistema |
+| **Ctrl+I** | Va a la pestaña Rendimiento |
 | **Apps** / **Shift+F10** | Abre el menú contextual |
 | **Escape** | Borra la búsqueda / enfoca la cuadrícula |
 
@@ -73,7 +73,8 @@ La barra de acciones muestra el recuento de la selección y **Finalizar seleccio
 | **Ctrl+2** | Va a la pestaña Rendimiento |
 | **Ctrl+3** | Va a la pestaña Configuración |
 | **Ctrl+4** | Abre Rendimiento, Discos (también funciona en el widget flotante) |
-| **Ctrl+,** | Abre Configuración |
+| **Ctrl+5** | Va a la pestaña Inicio |
+| **Ctrl+,** o **Ctrl+.** | Abre Configuración |
 | **F1** | Abre Acerca de, también disponible desde la marca |
 | **Alt+M** | Abre Más con el primer elemento enfocado; sigue con las flechas |
 | **Ctrl+Shift+U** | Busca actualizaciones o abre una disponible |
@@ -91,6 +92,7 @@ Los controles de la barra de título muestran sus atajos en insignias de informa
 | Atajo | Acción |
 |---|---|
 | **Ctrl+F** / **Ctrl+E** | Enfoca el cuadro de búsqueda |
+| **?** o **/** | Enfoca el cuadro de búsqueda cuando aún no lo está |
 | **Cualquier tecla** | Empieza a buscar |
 | **Intro** | Guarda la búsqueda en el historial |
 | **Escape** | Borra la consulta de búsqueda |

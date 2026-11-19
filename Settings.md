@@ -2,106 +2,91 @@
 
 # Settings
 
-CyberManager provides extensive configuration options accessible through the Settings window.
+Open **Configuration** from the main tabs, `Ctrl+3`, `Ctrl+,` or `Ctrl+.`. About opens from the branding or `F1`.
 
-Open **Configuration** from the main tabs, `Ctrl+3`, or `Ctrl+,`. Its content uses the available width and larger text at the default window size. About is available through branding or `F1`, with update controls and links in a compact dialog.
+The window is organized into four blocks: **General & Appearance**, **Process List**, **Performance & Engine**, and **System & Integration**.
 
 ---
 
-## Settings Categories
+## General & Appearance
 
-### General
 | Setting | Description |
 |---|---|
-| **Language** | English / Spanish |
-| **Application theme** | CyberManager / Gray / Light |
-| **Global hotkey** | Editable toggle shortcut (default: Alt+Shift+M) |
-| **Always on top** | Pin window above others |
-| **Send to tray when minimizing** | Hide from the taskbar when minimizing, disabled by default |
-| **Send to tray when closing** | Send the app to the tray when closing, enabled by default |
-| **Start with Windows** | Auto-launch at sign-in |
-| **Start minimized** | Start in system tray |
-| **Auto-check updates** | Check for updates on startup |
-| **Restore factory settings** | Reset all configurable preferences |
+| **Interface Language** | Español (Spanish) or English |
+| **Application Theme** | **CyberManager** (default), **Gray** or **Light** theme cards; applied instantly without restarting |
 
 ---
 
-### Display
+## Process List
+
 | Setting | Description |
 |---|---|
-| **Refresh interval** | Process refresh rate (ms) — also controls sparkline and system metrics update rate |
-| **Group processes** | Group by application |
-| **Show suspended** | Display suspended processes |
-| **Row font size** | Grid font size |
-
-Disk monitoring has its own fixed 500 ms interval and does not change with this setting.
+| **Show System Idle process (PID 0)** | Shows CPU idle time as a row; off by default, like Task Manager |
+| **Group processes by application** | Groups multiple instances under an expandable header; on by default |
+| **Dim suspended processes** | Draws suspended or power-throttled processes with lower opacity; on by default |
+| **Highlight new processes** | Briefly flashes processes that enter the system; on by default |
+| **Hide system processes** | Hides Windows kernel tasks, drivers and images inside the Windows folder, leaving your own applications; off by default. The main-window footer toggle controls the same preference |
 
 ---
 
-### Process list
+## Performance & Engine
+
 | Setting | Description |
 |---|---|
-| **Hide system processes** | Filter out Windows system processes while keeping the desktop shell visible |
+| **Refresh rate** | **Fast (500 ms)**, **Normal (800 ms — default)** or **Slow (2000 ms)**. It drives the process grid, sparklines and system metrics |
 
-The same toggle is available in the main window footer, and the two stay in sync.
+Disk monitoring keeps its own fixed 500 ms interval and does not follow this setting.
 
 ---
 
-### Window
+## System & Integration
+
 | Setting | Description |
 |---|---|
-| **Window position** | Saved left/top |
-| **Window size** | Saved width/height |
-| **Maximized** | Window maximized state |
-| **Monitor** | Target display |
-
-A window whose saved position no longer falls on any monitor is recentered instead of opening off-screen.
+| **Start with Windows** | Launch CyberManager when you sign in; on by default |
+| **Send to tray when minimizing** | Minimizing hides the window from the taskbar and leaves it in the tray; off by default |
+| **Send to tray when closing** | Closing keeps the application running in the tray; on by default |
+| **Always visible** | Keeps the CyberManager window above other applications; off by default |
+| **Show CyberGems app recommendations** | Shows the CyberGems suite in About and the tray menu; on by default |
+| **Global keyboard shortcut** | Click the field and press a combination; **Alt+Shift+M** by default. The reset control restores it and clearing disables it |
+| **Floating widget shortcut** | Shows or hides the metrics widget; **Alt+Shift+W** by default |
 
 ---
 
-### Remembered state
+## Remembered state
 
-CyberManager stores more than the options above, so the grid comes back the way you left it:
+These values have no control in Settings, but they are saved so the grid returns as you left it:
 
 | State | Description |
 |---|---|
-| **Sort column and direction** | The last sorted column and order are restored on startup |
+| **Sort column and direction** | The last sorted column and order are restored on startup; the default is CPU descending |
 | **Hidden columns** | Columns hidden from the header menu stay hidden |
 | **Search history** | The 10 most recent non-empty searches |
-| **Task history** | The last 20 successful open requests, removable individually or together from Run New Task |
+| **Task history** | The last 20 successful open requests, removable one by one or all at once from Run New Task |
 | **Suppressed confirmations** | Choices you asked the app to remember, such as the close action |
 
 ---
 
-## Configuration File
+## Configuration file
 
-### Location
 ```
 %LOCALAPPDATA%\CyberManager\settings.json
 ```
 
-An older per-machine file at `%ProgramData%\CyberManager\settings.json` is still read as a fallback when the per-user file does not exist yet.
+An older per-machine file at `%ProgramData%\CyberManager\settings.json` is read as a fallback while the per-user file does not exist.
 
-### Manual Editing
-1. Close CyberManager
-2. Edit the JSON file
-3. Restart CyberManager
+To edit it by hand, close CyberManager, change the JSON and start the app again.
 
 ---
 
-## Closing the Window
+## Closing the window
 
-Closing the window (the X button, `Alt+F4`, or the compact close button) asks whether to minimize to the notification area or exit completely. Both options can remember the decision, and a remembered choice skips the dialog on later closes. Press `Enter` for minimize to tray, `Space` to exit, or `Escape` to cancel.
+Closing the window (the X button, `Alt+F4` or the compact close button) asks whether to minimize to the notification area or exit completely. Both options can remember the decision, and a remembered choice skips the dialog on later closes. Press `Enter` for minimize to tray, `Space` to exit, or `Escape` to cancel.
 
 ---
 
-## Reset Settings
+## Reset settings
 
-### Reset to Defaults
-1. Go to Settings
-2. Click **Reset to Defaults**
-3. Confirm the reset if prompted
+**Reset to factory settings** at the bottom of the window restores the language, theme, refresh rate, process-list toggles, sorting, search and task histories, suppressed confirmations, tray behaviour, window geometry and both global shortcuts. Saved hidden columns are left untouched.
 
-The reset restores themes, window state, tray behavior, search and task histories, confirmation choices, hidden columns, sorting, and global hotkeys.
-
-> ⚠️ This clears all settings. Export first if needed.
+> ⚠️ This clears the configurable preferences. Export first if you need them.
