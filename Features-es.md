@@ -197,25 +197,9 @@ Un tinte térmico adaptable muestra el consumo de recursos de un vistazo:
 
 ## Bandeja del sistema
 
-### Icono de la bandeja
-El icono del área de notificaciones muestra:
-- El icono de la aplicación
-- Un menú contextual al hacer clic derecho
-- Minimizar o restaurar con un clic
+Consulta [Bandeja del sistema](System-Tray-es) para el icono de la bandeja, el menú completo y el submenú de ayuda.
 
-### Menú contextual
-| Acción | Descripción |
-|---|---|
-| **Mostrar/ocultar** | Muestra u oculta la ventana principal |
-| **Configuración** | Abre la configuración |
-| **Acerca de** | Muestra el diálogo Acerca de |
-| **Salir** | Cierra CyberManager |
-
-### Minimizar a la bandeja
-- **Enviar a la bandeja al minimizar** está desactivado por defecto, así que al minimizar se conserva el botón en la barra de tareas salvo que lo actives
-- **Enviar a la bandeja al cerrar** está activado por defecto, así que al cerrar la aplicación se oculta en la bandeja en lugar de salir
-- Ambos comportamientos se configuran por separado en Configuración
-- Accede a la ventana oculta desde el icono de la bandeja o con el atajo global
+Los comportamientos al minimizar y al cerrar se describen en [Configuración](Settings-es).
 
 ---
 

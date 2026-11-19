@@ -197,25 +197,9 @@ Adaptive thermal tinting shows resource usage at a glance:
 
 ## System Tray
 
-### Tray Icon
-The system tray icon shows:
-- Application icon
-- Context menu on right-click
-- Minimize/restore on click
+See [System Tray](System-Tray) for the tray icon, the full menu and the help submenu.
 
-### Context Menu
-| Action | Description |
-|---|---|
-| **Show/Hide** | Toggle main window |
-| **Settings** | Open settings |
-| **About** | Show about dialog |
-| **Exit** | Close CyberManager |
-
-### Minimize to Tray
-- **Send to tray when minimizing** is disabled by default, so minimizing keeps a taskbar button unless enabled
-- **Send to tray when closing** is enabled by default, so closing hides the app in the tray instead of exiting
-- The two behaviors can be configured independently in Settings
-- Access the hidden window through the tray icon or global hotkey
+Minimizing and closing behaviours are described in [Settings](Settings).
 
 ---
 
