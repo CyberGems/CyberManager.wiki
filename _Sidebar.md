@@ -5,29 +5,43 @@
 
 ### [Inicio](Home-es)
 
+**Primeros pasos**
 - [¿Cómo se usa CyberManager?](How-Do-You-Use-es)
+
+**Funciones principales**
 - [Gestión de procesos](Process-Management-es)
 - [Ejecutar nueva tarea](Run-New-Task-es)
 - [Funciones](Features-es)
 - [Información del sistema](System-Information-es)
+
+**Configuración**
 - [Configuración](Settings-es)
 - [Bandeja del sistema](System-Tray-es)
 - [Atajos de teclado](Keyboard-Shortcuts-es)
 - [Instalación y configuración](Installation-and-Setup-es)
+
+**Referencia**
 - [Preguntas frecuentes](FAQ-es)
 </details>
 
 ### [Home](Home)
 
+**Getting Started**
 - [How Do You Use CyberManager?](How-Do-You-Use)
+
+**Core Features**
 - [Process Management](Process-Management)
 - [Run New Task](Run-New-Task)
 - [Features](Features)
 - [System Information](System-Information)
+
+**Configuration**
 - [Settings](Settings)
 - [System Tray](System-Tray)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Installation & Setup](Installation-and-Setup)
+
+**Reference**
 - [FAQ](FAQ)
 
 ---
