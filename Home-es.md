@@ -36,6 +36,10 @@ Aquí puedes consultar las funciones y el uso detallado de CyberManager.
 | **Instancia única** | Al abrirlo de nuevo se restaura la ventana existente en la misma sesión |
 | **Bilingüe** | Interfaz en inglés y español |
 
+### Política de privacidad
+
+La declaración completa de la app, con la lista de conexiones automáticas y cómo desactivarlas, está en [PRIVACY.es.md](https://github.com/CyberGems/CyberManager/blob/main/PRIVACY.es.md). La declaración general de la suite está en [cybergems.org/es/privacy](https://cybergems.org/es/privacy).
+
 ---
 
 ## Primeros pasos
@@ -80,3 +84,4 @@ Si CyberManager te resulta útil, ayuda a otras personas a descubrirlo:
   &nbsp;<a href="https://t.me/share/url?url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcybermanager%2F&text=CyberManager%20%E2%80%94%20free%20%26%20open-source%20desktop%20tool%20for%20Windows"><img src="https://img.shields.io/badge/Share_on_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Compartir en Telegram" /></a>
   &nbsp;<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcybermanager%2F"><img src="https://img.shields.io/badge/Share_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Compartir en LinkedIn" /></a>
 </p>
+
