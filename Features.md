@@ -80,7 +80,7 @@ Compact mode provides a dense live process monitor for keeping an eye on resourc
 
 Keep CPU and RAM visible in a separate window while the main process list is minimized or behind other applications.
 
-- Open or close the widget with the floating-widget control in the main toolbar
+- Open or close the widget with the global **Alt+Shift+F1** shortcut or the floating-widget control in the main toolbar
 - Drag it by its body to position it, or enable **Always on top** to keep it above other windows
 - The widget shows live CPU and RAM readings with history graphs; CPU history separates user and kernel time
 - Its disk LED shows reads in green, writes in red, and both in amber. Click it or press `Ctrl+4` to restore the main window and open disk performance

@@ -80,7 +80,7 @@ El modo compacto ofrece un monitor de procesos denso y en vivo para vigilar el c
 
 Mantén CPU y RAM visibles en una ventana aparte mientras la lista principal está minimizada o detrás de otras aplicaciones.
 
-- Abre o cierra el widget con el control de widget flotante de la barra principal
+- Abre o cierra el widget con el atajo global **Alt+Mayús+F1** o con el control de widget flotante de la barra principal
 - Arrástralo por su cuerpo para colocarlo o activa **Siempre encima** para mantenerlo sobre las demás ventanas
 - Muestra lecturas en vivo de CPU y RAM con gráficos de historial; el historial de CPU separa tiempo de usuario y de kernel
 - Su LED de disco muestra lecturas en verde, escrituras en rojo y ambas en ámbar. Haz clic en él o pulsa `Ctrl+4` para restaurar la ventana principal y abrir el rendimiento de disco
