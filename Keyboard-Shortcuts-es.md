@@ -68,20 +68,20 @@ La barra de acciones muestra el recuento de la selección y **Finalizar seleccio
 
 | Atajo | Acción |
 |---|---|
-| **Ctrl+Shift+M** | Activa o desactiva el modo compacto |
+| **Alt+C** | Activa o desactiva el modo compacto |
 | **Ctrl+1** | Va a la pestaña Procesos |
 | **Ctrl+2** | Va a la pestaña Rendimiento |
 | **Ctrl+3** | Va a la pestaña Configuración |
 | **Ctrl+4** | Abre Rendimiento, Discos (también funciona en el widget flotante) |
 | **Ctrl+5** | Va a la pestaña Inicio |
-| **Ctrl+,** o **Ctrl+.** | Abre Configuración |
+| **Ctrl+3** o **Ctrl+,** | Abre Configuración |
 | **F1** | Abre Acerca de, también disponible desde la marca |
 | **Alt+M** | Abre Más con el primer elemento enfocado; sigue con las flechas |
-| **Ctrl+Shift+U** | Busca actualizaciones o abre una disponible |
-| **Ctrl+Shift+P** | Activa o desactiva «Siempre encima» |
-| **Ctrl+Alt+Abajo** | Minimiza la ventana principal |
-| **Ctrl+Alt+Arriba** | Maximiza o restaura |
-| **Alt+F4** | Cierra según el comportamiento configurado de bandeja/salida |
+| **Alt+U** | Busca actualizaciones o abre una disponible |
+| **Alt+P** | Activa o desactiva «Siempre encima» |
+| **Win+Abajo** | Minimiza la ventana principal (gesto de Windows) |
+| **Win+Arriba** | Maximiza o restaura (gesto de Windows) |
+| **Alt+F4** | Cierra la app, incluso si la X está configurada para minimizar a la bandeja |
 
 Los controles de la barra de título muestran sus atajos en insignias de información emergente en ambos diseños. El diálogo Ejecutar nueva tarea usa **Intro** para ejecutar, **Esc** para cancelar y **Abajo** desde el campo de comando para entrar en su lista de tareas recientes.
 

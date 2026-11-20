@@ -2,7 +2,7 @@
 
 # Configuración
 
-Abre **Configuración** desde las pestañas principales, con `Ctrl+3`, `Ctrl+,` o `Ctrl+.`. Acerca de se abre desde la marca o con `F1`.
+Abre **Configuración** desde las pestañas principales, con `Ctrl+3` o `Ctrl+,`. Acerca de se abre desde la marca o con `F1`.
 
 La ventana se organiza en cuatro bloques: **General y Apariencia**, **Lista de Procesos**, **Rendimiento y Motor** y **Sistema e Integración**.
 

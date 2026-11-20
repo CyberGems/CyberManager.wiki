@@ -68,20 +68,20 @@ The action bar shows the selection count, and **End selected** terminates the wh
 
 | Shortcut | Action |
 |---|---|
-| **Ctrl+Shift+M** | Toggle compact mode |
+| **Alt+C** | Toggle compact mode |
 | **Ctrl+1** | Go to the Processes tab |
 | **Ctrl+2** | Go to the Performance tab |
 | **Ctrl+3** | Go to the Settings tab |
 | **Ctrl+4** | Open Performance, Disks (also works in the floating widget) |
 | **Ctrl+5** | Go to the Startup tab |
-| **Ctrl+,** or **Ctrl+.** | Open Configuration |
+| **Ctrl+3** or **Ctrl+,** | Open Configuration |
 | **F1** | Open About, also available from branding |
 | **Alt+M** | Open More with the first item focused; continue with arrow keys |
-| **Ctrl+Shift+U** | Check for updates or open an available update |
-| **Ctrl+Shift+P** | Toggle always on top |
-| **Ctrl+Alt+Down** | Minimize the main window |
-| **Ctrl+Alt+Up** | Toggle maximize/restore |
-| **Alt+F4** | Close according to the configured tray/exit behavior |
+| **Alt+U** | Check for updates or open an available update |
+| **Alt+P** | Toggle always on top |
+| **Win+Down** | Minimize the main window (Windows gesture) |
+| **Win+Up** | Maximize or restore (Windows gesture) |
+| **Alt+F4** | Close the app, even when the X is set to minimize to the tray |
 
 Title-bar controls expose their shortcuts in tooltip badges in both layouts. The Run New Task dialog uses **Enter** to run, **Esc** to cancel, and **Down** from the command field to enter its recent-task list.
 

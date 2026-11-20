@@ -2,7 +2,7 @@
 
 # Settings
 
-Open **Configuration** from the main tabs, `Ctrl+3`, `Ctrl+,` or `Ctrl+.`. About opens from the branding or `F1`.
+Open **Configuration** from the main tabs, `Ctrl+3` or `Ctrl+,`. About opens from the branding or `F1`.
 
 The window is organized into four blocks: **General & Appearance**, **Process List**, **Performance & Engine**, and **System & Integration**.
 
