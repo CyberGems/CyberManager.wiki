@@ -15,6 +15,8 @@ CyberManager keeps monitoring from the notification area, and its tray menu is a
 
 The icon is registered with the Windows notification area and is restored automatically if Explorer restarts.
 
+The icon tooltip follows the suite format: it shows `CyberManager · Alt+Shift+M` with the global hotkey, or just `CyberManager` when no hotkey is set. While an update is available, the tooltip switches to the localized update notice with the new version instead of the hotkey. The version itself stays in the menu header.
+
 ---
 
 ## Menu

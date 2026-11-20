@@ -15,6 +15,8 @@ CyberManager sigue monitorizando desde el área de notificación, y su menú de 
 
 El icono se registra en el área de notificación de Windows y se restaura solo si el Explorador se reinicia.
 
+La información emergente del icono sigue el formato del suite: muestra `CyberManager · Alt+Shift+M` con el atajo global, o solo `CyberManager` cuando no hay atajo configurado. Mientras hay una actualización disponible, la información emergente pasa al aviso localizado de actualización con la versión nueva en lugar del atajo. La versión en sí se queda en la cabecera del menú.
+
 ---
 
 ## Menú
