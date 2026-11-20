@@ -33,7 +33,7 @@ Here you can learn about the functions and detailed usage of CyberManager.
 | **Pause Detection** | Freeze the process list while gauges keep updating |
 | **Column Menu** | Show or hide columns; sorting and layout are remembered |
 | **Resource Heatmap** | Adaptive CPU/RAM thermal tinting |
-| **Single Instance** | Launching again restores the existing window in the same session |
+| **Single Instance** | Launching again restores the existing window in the same session |
 | **Bilingual** | English and Spanish UI |
 
 ### Privacy policy
