@@ -13,7 +13,7 @@ Funcionan desde cualquier aplicación:
 | Atajo | Acción | Configurable |
 |---|---|---|
 | **Alt+Shift+M** | Muestra u oculta CyberManager | Sí |
-| **Alt+Shift+W** | Muestra u oculta el widget flotante de métricas | Sí |
+| **Alt+Shift+F1** | Muestra u oculta el widget flotante de métricas | Sí |
 
 ---
 

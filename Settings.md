@@ -49,7 +49,7 @@ Disk monitoring keeps its own fixed 500 ms interval and does not follow this set
 | **Always visible** | Keeps the CyberManager window above other applications; off by default |
 | **Show CyberGems app recommendations** | Shows the CyberGems suite in About and the tray menu; on by default |
 | **Global keyboard shortcut** | Click the field and press a combination; **Alt+Shift+M** by default. The reset control restores it and clearing disables it |
-| **Floating widget shortcut** | Shows or hides the metrics widget; **Alt+Shift+W** by default |
+| **Floating widget shortcut** | Shows or hides the metrics widget; **Alt+Shift+F1** by default. Installations upgraded from an earlier version move their previous default here automatically |
 
 ---
 

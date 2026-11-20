@@ -49,7 +49,7 @@ La monitorización de disco mantiene su propio intervalo fijo de 500 ms y no sig
 | **Siempre visible** | Mantiene la ventana de CyberManager sobre otras aplicaciones; desactivado por defecto |
 | **Mostrar recomendaciones de apps de CyberGems** | Muestra la suite de CyberGems en Acerca de y en el menú de la bandeja; activado por defecto |
 | **Atajo de teclado global** | Haz clic en el campo y pulsa una combinación; **Alt+Shift+M** por defecto. El control de restablecer lo recupera y borrarlo lo desactiva |
-| **Atajo del widget flotante** | Muestra u oculta el widget de métricas; **Alt+Shift+W** por defecto |
+| **Atajo del widget flotante** | Muestra u oculta el widget de métricas; **Alt+Shift+F1** por defecto. Las instalaciones actualizadas desde una versión anterior trasladan aquí su valor predeterminado previo de forma automática |
 
 ---
 

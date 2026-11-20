@@ -13,7 +13,7 @@ These work from any application:
 | Shortcut | Action | Configurable |
 |---|---|---|
 | **Alt+Shift+M** | Toggle CyberManager | Yes |
-| **Alt+Shift+W** | Show/hide the floating metrics widget | Yes |
+| **Alt+Shift+F1** | Show/hide the floating metrics widget | Yes |
 
 ---
 
