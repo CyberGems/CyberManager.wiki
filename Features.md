@@ -16,7 +16,7 @@ CyberManager includes resource heatmaps, real-time sparklines, theming, system t
 - Open **Run New Task** from the plus button in either process toolbar or with `Ctrl+N`. Programs, arguments, folders, documents, URLs, a file picker, and optional administrator privileges are supported. The latest 20 accepted commands can be reused or removed. See [Run New Task](Run-New-Task).
 - Open **Performance, Disks** with `Ctrl+4` or an activity LED. Choose all physical disks combined or one disk, with 500 ms read/write and utilization histories, latency, queues, and session totals. See [System Information](System-Information#disks-tab).
 - Title-bar controls and branding expose shortcuts in badges. `Alt+M` opens More on its first item for arrow-key navigation.
-- Settings uses more of the default window width and larger text. About has a compact layout with update actions and links; update prompts show installed and available versions separately.
+- Settings uses more of the default window width and larger text. About shows the result of an update check, and the floating notice lists the installed and available versions.
 
 ---
 
@@ -91,7 +91,7 @@ Keep CPU and RAM visible in a separate window while the main process list is min
 
 ## Persistent Update Notices
 
-When a newer release is available, the update notice remains accessible from the title bar in Full or Compact mode and from the notification-area menu. Use the notice to open the update information and continue to the About window for update actions.
+When a newer release is available, the floating notice remains accessible from the title bar in Full or Compact mode and from the notification-area menu. Reopen it at any time to see download progress or act on the ready package.
 
 ---
 
@@ -233,19 +233,18 @@ Keep CyberManager visible above other windows:
 ## Auto-Update
 
 ### How It Works
-1. CyberManager checks GitHub Releases on startup
-2. When an update is available, a notification appears
-3. Download with progress bar
-4. Installer launches when complete
+1. The floating notice shows the release highlights with **View on GitHub**, **Skip version**, **Later**, and **Update now**. **Update now** starts the download.
+2. The notice shows progress and offers **Cancel download** and **Download in background**.
+3. When the package is ready, choose **Later** or **Restart to update**. If the downloaded package is a ZIP, choose **Open download folder** to find it.
 
 ### Update Settings
 | Setting | Description |
 |---|---|
-| **Auto-check** | Enable/disable update checking |
+| **Update notifications** | Check GitHub Releases on startup when enabled |
 
 ### Manual Update
-1. Go to Settings → About → **Check for Updates**
-2. Or: Download latest installer from releases
+1. In **About**, select **Check now**. About displays the result and opens the floating notice if an update is available.
+2. You can also download an installer from the [latest release](https://github.com/CyberGems/CyberManager/releases/latest).
 
 ---
 

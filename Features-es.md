@@ -16,7 +16,7 @@ CyberManager incluye mapas de calor de recursos, minigráficos en tiempo real, t
 - Abre **Ejecutar nueva tarea** desde el botón + de cualquiera de las barras de procesos o con `Ctrl+N`. Admite programas, argumentos, carpetas, documentos, URL, selector de archivos y privilegios de administrador opcionales. Los últimos 20 comandos aceptados se pueden reutilizar o eliminar. Consulta [Ejecutar nueva tarea](Run-New-Task-es).
 - Abre **Rendimiento, Discos** con `Ctrl+4` o con un LED de actividad. Elige todos los discos físicos combinados o uno solo, con historiales de lectura/escritura y utilización a 500 ms, latencia, colas y totales de sesión. Consulta [Información del sistema](System-Information-es#pestaña-de-discos).
 - Los controles y la marca de la barra de título muestran los atajos en insignias. `Alt+M` abre Más con el primer elemento enfocado para navegar con las flechas.
-- La configuración aprovecha mejor el ancho por defecto de la ventana y usa texto más grande. Acerca de tiene un diseño compacto con acciones de actualización y enlaces; los avisos de actualización muestran por separado la versión instalada y la disponible.
+- La configuración aprovecha mejor el ancho por defecto de la ventana y usa texto más grande. Acerca de muestra el resultado de la búsqueda, y el aviso flotante indica la versión instalada y la disponible.
 
 ---
 
@@ -91,7 +91,7 @@ Mantén CPU y RAM visibles en una ventana aparte mientras la lista principal est
 
 ## Avisos de actualización persistentes
 
-Cuando hay una versión más reciente, el aviso sigue accesible desde la barra de título en modo Completo o Compacto y desde el menú del área de notificaciones. Úsalo para abrir la información de la actualización y pasar a la ventana Acerca de, donde están las acciones de actualización.
+Cuando hay una versión más reciente, el aviso flotante sigue accesible desde la barra de título en modo Completo o Compacto y desde el menú del área de notificaciones. Ábrelo de nuevo en cualquier momento para ver el progreso o acceder al paquete listo.
 
 ---
 
@@ -233,19 +233,18 @@ Mantén CyberManager visible sobre las demás ventanas:
 ## Actualización automática
 
 ### Cómo funciona
-1. CyberManager consulta las versiones de GitHub al iniciar
-2. Si hay una actualización, aparece una notificación
-3. Descarga con barra de progreso
-4. El instalador se abre al terminar
+1. El aviso flotante muestra las novedades junto a **Ver en GitHub**, **Omitir versión**, **Más tarde** y **Actualizar ahora**. **Actualizar ahora** inicia la descarga.
+2. El aviso muestra el progreso y ofrece **Cancelar descarga** y **Descargar en segundo plano**.
+3. Cuando el paquete esté listo, elige **Más tarde** o **Reiniciar para actualizar**. Si el paquete descargado es un ZIP, elige **Abrir carpeta de descarga** para encontrarlo.
 
 ### Opciones de actualización
 | Opción | Descripción |
 |---|---|
-| **Búsqueda automática** | Activa o desactiva la comprobación de actualizaciones |
+| **Avisos de actualización** | Consulta las versiones de GitHub al iniciar cuando está activado |
 
 ### Actualización manual
-1. Ve a Configuración → Acerca de → **Buscar actualizaciones**
-2. O bien: descarga el instalador más reciente desde versiones
+1. En **Acerca de**, pulsa **Comprobar ahora**. Acerca de muestra el resultado y abre el aviso flotante si hay una actualización disponible.
+2. También puedes descargar un instalador desde la [última versión](https://github.com/CyberGems/CyberManager/releases/latest).
 
 ---
 
