@@ -6,6 +6,8 @@ Referencia completa de todos los atajos de teclado de CyberManager.
 
 ---
 
+**Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos globales que funcionan desde cualquier aplicación, salvo las que Windows usa desde siempre para esa acción: dentro de la ventana, **Ctrl+Mayús+C** copia la selección como texto, la misma costumbre que copiar una ruta de archivo.
+
 ## Atajos globales
 
 Funcionan desde cualquier aplicación:

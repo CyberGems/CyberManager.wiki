@@ -6,6 +6,8 @@ Complete reference for all CyberManager keyboard shortcuts.
 
 ---
 
+**Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for the global hotkeys that work from any app, apart from the ones Windows has always used for that action: inside the window, **Ctrl+Shift+C** copies the selection as text, the same habit as copying a file path.
+
 ## Global Shortcuts
 
 These work from any application:
