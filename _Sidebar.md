@@ -7,6 +7,7 @@
 
 **Primeros pasos**
 - [¿Cómo se usa CyberManager?](How-Do-You-Use-es)
+- [Idiomas y localización](Languages-and-Localization-es)
 
 **Funciones principales**
 - [Gestión de procesos](Process-Management-es)
@@ -28,6 +29,7 @@
 
 **Getting Started**
 - [How Do You Use CyberManager?](How-Do-You-Use)
+- [Languages and localization](Languages-and-Localization)
 
 **Core Features**
 - [Process Management](Process-Management)
