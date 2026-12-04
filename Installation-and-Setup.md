@@ -85,7 +85,7 @@ iscc CyberManager.iss
 CyberManager can launch automatically when you sign in:
 
 ### Enable/Disable
-- **Settings** → General → **Start with Windows**
+- **Settings** → General & Appearance → **Start with Windows**
 - The scheduled task is named **CyberManager** in Windows Task Scheduler; it uses the highest available privileges
 
 CyberManager uses an elevated scheduled task for startup. If creating the task fails or UAC is declined, the app can fall back to a per-user registry startup entry; that fallback does not guarantee elevation. Enable startup from the installed app and accept UAC when requested to configure the elevated task.

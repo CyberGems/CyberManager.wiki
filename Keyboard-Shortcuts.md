@@ -42,7 +42,7 @@ Navigate the process grid:
 | **Drag over rows** | Rubber-band selection, like Windows Explorer |
 | **Right-click inside the selection** | Keep the batch and open its context menu |
 
-The action bar shows the selection count, and **End selected** terminates the whole batch from a single confirmation. Actions that only make sense for one process (Properties, restart, suspend, resume, priority, copy path, open folder, search online) are disabled while a batch is selected.
+The action bar shows the selection count, and **End selected ({n})** terminates the whole batch from a single confirmation. Actions that only make sense for one process (Properties, restart, suspend, resume, priority, copy path, open folder, search online) are disabled while a batch is selected.
 
 ---
 
@@ -76,7 +76,7 @@ The action bar shows the selection count, and **End selected** terminates the wh
 | **Ctrl+3** | Go to the Settings tab |
 | **Ctrl+4** | Open Performance, Disks (also works in the floating widget) |
 | **Ctrl+5** | Go to the Startup tab |
-| **Ctrl+3** or **Ctrl+,** | Open Configuration |
+| **Ctrl+3** or **Ctrl+,** | Open Settings |
 | **F1** | Open About, also available from branding |
 | **Alt+M** | Open More with the first item focused; continue with arrow keys |
 | **Alt+U** | Check for updates or open an available update |
@@ -109,7 +109,7 @@ Title-bar controls expose their shortcuts in tooltip badges in both layouts. The
 - Some combinations may be reserved
 
 ### How to Change
-1. Go to Settings → General
+1. Go to Settings → General & Appearance
 2. Click the hotkey field
 3. Press your desired key combination
 4. The shortcut updates immediately. Use the reset control to restore `Alt+Shift+M`, or clear it to disable the global shortcut.

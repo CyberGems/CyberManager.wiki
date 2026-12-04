@@ -58,7 +58,7 @@ Alguien te pregunta cuánta RAM tienes y no tienes ni idea.
 2. Verás el modelo de CPU, los núcleos, la RAM total, la memoria en uso y gráficos en vivo.
 3. Consulta las pestañas Memoria y CPU si necesitas cifras más detalladas.
 
-Consejo: la interfaz es bilingüe, así que cambia a español desde la configuración si te resulta más natural.
+Consejo: la interfaz está en seis idiomas, así que cambia a español desde la configuración si te resulta más natural.
 
 Más información: [Funciones](Features-es), [Información del sistema](System-Information-es)
 

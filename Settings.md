@@ -2,7 +2,7 @@
 
 # Settings
 
-Open **Configuration** from the main tabs, `Ctrl+3` or `Ctrl+,`. About opens from the branding or `F1`.
+Open **Settings** from the main tabs, `Ctrl+3` or `Ctrl+,`. About opens from the branding or `F1`.
 
 The window is organized into four blocks: **General & Appearance**, **Process List**, **Performance & Engine**, and **System & Integration**.
 
@@ -12,8 +12,8 @@ The window is organized into four blocks: **General & Appearance**, **Process Li
 
 | Setting | Description |
 |---|---|
-| **Interface Language** | Español (Spanish) or English |
-| **Application Theme** | **CyberManager** (default), **Gray** or **Light** theme cards; applied instantly without restarting |
+| **Language** | Español (Spanish) or English |
+| **Application Theme** | **CyberManager — Obsidian & Neon Cyan**, **Gray — Charcoal & Indigo** or **Light — Slate & Royal Blue** theme cards; applied instantly without restarting |
 
 ---
 
@@ -21,7 +21,7 @@ The window is organized into four blocks: **General & Appearance**, **Process Li
 
 | Setting | Description |
 |---|---|
-| **Show System Idle process (PID 0)** | Shows CPU idle time as a row; off by default, like Task Manager |
+| **Show System Idle Process (PID 0)** | Shows CPU idle time as a row; off by default, like Task Manager |
 | **Group processes by application** | Groups multiple instances under an expandable header; on by default |
 | **Dim suspended processes** | Draws suspended or power-throttled processes with lower opacity; on by default |
 | **Highlight new processes** | Briefly flashes processes that enter the system; on by default |
@@ -33,7 +33,7 @@ The window is organized into four blocks: **General & Appearance**, **Process Li
 
 | Setting | Description |
 |---|---|
-| **Refresh rate** | **Fast (500 ms)**, **Normal (800 ms — default)** or **Slow (2000 ms)**. It drives the process grid, sparklines and system metrics |
+| **Refresh Rate** | **Fast (500 ms)**, **Normal (800 ms — Default)** or **Slow (2000 ms)**. It drives the process grid, sparklines and system metrics |
 
 Disk monitoring keeps its own fixed 500 ms interval and does not follow this setting.
 
@@ -44,12 +44,12 @@ Disk monitoring keeps its own fixed 500 ms interval and does not follow this set
 | Setting | Description |
 |---|---|
 | **Start with Windows** | Launch CyberManager when you sign in; on by default |
-| **Send to tray when minimizing** | Minimizing hides the window from the taskbar and leaves it in the tray; off by default |
-| **Send to tray when closing** | Closing keeps the application running in the tray; on by default |
-| **Always visible** | Keeps the CyberManager window above other applications; off by default |
+| **Send to notification area when minimizing** | Minimizing hides the window from the taskbar and leaves it in the tray; off by default |
+| **Send to notification area when closing** | Closing keeps the application running in the tray; on by default |
+| **Always on top** | Keeps the CyberManager window above other applications; off by default |
 | **Show CyberGems app recommendations** | Shows the CyberGems suite in About and the tray menu; on by default |
-| **Global keyboard shortcut** | Click the field and press a combination; **Alt+Shift+M** by default. The reset control restores it and clearing disables it |
-| **Floating widget shortcut** | Shows or hides the metrics widget; **Alt+Shift+F1** by default. Installations upgraded from an earlier version move their previous default here automatically |
+| **Global Hotkey** | Click the field and press a combination; **Alt+Shift+M** by default. The reset control restores it and clearing disables it |
+| **Floating widget hotkey** | Shows or hides the metrics widget; **Alt+Shift+F1** by default. Installations upgraded from an earlier version move their previous default here automatically |
 
 ---
 
@@ -87,6 +87,6 @@ Closing the window (the X button, `Alt+F4` or the compact close button) asks whe
 
 ## Reset settings
 
-**Reset to factory settings** at the bottom of the window restores the language, theme, refresh rate, process-list toggles, sorting, search and task histories, suppressed confirmations, tray behaviour, window geometry and both global shortcuts. Saved hidden columns are left untouched.
+**Restore factory settings** at the bottom of the window restores the language, theme, refresh rate, process-list toggles, sorting, search and task histories, suppressed confirmations, tray behaviour, window geometry and both global shortcuts. Saved hidden columns are left untouched.
 
 > ⚠️ This clears the configurable preferences. Export first if you need them.

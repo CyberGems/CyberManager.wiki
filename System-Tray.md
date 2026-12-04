@@ -25,13 +25,13 @@ The icon tooltip follows the suite format: it shows `CyberManager · Alt+Shift+M
 |---|---|
 | **Header** | `CyberManager <version>` with the app icon, in the accent colour. Clicking it opens the About view. |
 | **Update notice** | Only appears when the last completed check found a newer release. It uses the accent colour and opens the update check. |
-| **Show / Hide CyberManager** | Toggles the main window. The global hotkey is shown next to it. |
+| **Show** / **Hide** | Toggles the main window. The global hotkey is shown next to it. |
 | **System Information...** | Opens the System Information tab. Shortcut: `Ctrl+I`. |
 | **Refresh Processes** | Reloads the process list immediately. Shortcut: `F5`. |
 | **Floating Widget** | Checkable row that shows or hides the floating metrics widget. The widget hotkey is shown next to it. |
 | **Settings...** | Opens settings. |
 | **Help** | Opens the help submenu described below. |
-| **More from CyberGems** | Lists the other suite apps with their icons. Hidden when suite recommendations are turned off. |
+| **More apps from CyberGems** | Lists the other suite apps with their icons. Hidden when suite recommendations are turned off. |
 | **Exit** | Closes CyberManager, in the danger colour. |
 
 ### Help submenu
@@ -39,19 +39,19 @@ The icon tooltip follows the suite format: it shows `CyberManager · Alt+Shift+M
 | Item | Action |
 |---|---|
 | **Help** | Opens the CyberManager wiki. |
-| **FAQ** | Opens the wiki FAQ. |
+| **Frequently Asked Questions** | Opens the wiki FAQ. |
 | **Changelog** | Opens the release list. |
 | **Website** | Opens cybergems.org. |
 | **Donate** | Opens the donation section of the repository. |
-| **About** | Opens the About view (it is a tab, not a dialog). |
-| **Check for Updates** | Looks for a new release on demand. |
+| **About CyberManager...** | Opens the About view (it is a tab, not a dialog). |
+| **Check for Update...** | Looks for a new release on demand. |
 
 ---
 
 ## Minimize to Tray
 
-- **Send to tray when minimizing** is off by default, so minimizing keeps a taskbar button.
-- **Send to tray when closing** is on by default, so closing hides the app in the tray instead of exiting.
+- **Send to notification area when minimizing** is off by default, so minimizing keeps a taskbar button.
+- **Send to notification area when closing** is on by default, so closing hides the app in the tray instead of exiting.
 - The two behaviours are configured independently in Settings.
 - Closing asks whether to minimize or exit; the answer can be remembered, and then later closes follow it without asking.
 - Startup registration with `--minimized` starts the app directly in the tray.

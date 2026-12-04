@@ -27,7 +27,7 @@ Learn more: [Process Management](Process-Management), [Features](Features)
 A program hangs and you just want it gone.
 
 1. Type part of its name in the search box to filter instantly.
-2. Right click it and choose **End task**. Use **End tree** if it spawned helpers.
+2. Right click it and choose **End Task**. Use **End Process Tree** if it spawned helpers.
 3. It closes immediately, no waiting for Windows to ask you twice.
 
 Tip: confirmation dialogs protect you on system processes, so feel free to explore.
@@ -54,11 +54,11 @@ Learn more: [Process Management](Process-Management)
 
 Someone asks "how much RAM do you have?" and you have no idea.
 
-1. Click **System Information** in the toolbar.
+1. Click **Performance** in the main navigation.
 2. See CPU model, cores, total RAM, in-use memory, and live graphs.
 3. Check the Memory and CPU tabs for deeper numbers when you need them.
 
-Tip: bilingual UI, so switch to Spanish from settings if that feels more natural.
+Tip: the UI ships in six languages, so switch to Spanish from settings if that feels more natural.
 
 Learn more: [Features](Features), [System Information](System-Information)
 
@@ -68,7 +68,7 @@ Learn more: [Features](Features), [System Information](System-Information)
 
 You open the task manager ten times a day and hate digging for it.
 
-1. Keep the default `Alt+Shift+M` toggle, or set your own hotkey in Settings, General.
+1. Keep the default `Alt+Shift+M` toggle, or set your own hotkey in Settings, General & Appearance.
 2. Minimize to tray instead of closing, so it stays ready.
 3. Pin it on top while gaming or working to watch resources live.
 
@@ -110,7 +110,7 @@ Learn more: [Process Management](Process-Management), [Features](Features)
 
 A tool is misbehaving but you would rather restart it than close it and hunt for the shortcut again.
 
-1. Right-click the process and choose **Restart**.
+1. Right-click the process and choose **Restart Process**.
 2. CyberManager launches a fresh copy first, then closes the old one.
 3. If the app is a Store app, you get a clear message instead of a cryptic access error.
 

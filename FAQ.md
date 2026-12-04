@@ -25,16 +25,16 @@ CyberManager uses UI virtualization (only renders visible rows) and direct NT AP
 ## Process Management
 
 ### How do I end a process?
-Select a process and press **Delete**, or right-click → End task.
+Select a process and press **Delete**, or right-click → **End Task**.
 
 ### How do I end several processes at once?
-Select them with Ctrl+click, Shift+click, or by dragging over the rows, then press **Delete** or use the **End selected** button in the action bar. A single confirmation reports how many instances will be ended. Selecting a group parent includes every instance of that application.
+Select them with Ctrl+click, Shift+click, or by dragging over the rows, then press **Delete** or use the end-task button in the action bar. A single confirmation reports how many instances will be ended. Selecting a group parent includes every instance of that application.
 
 ### Why are some actions greyed out when I select several processes?
 Actions such as Properties, restart, suspend, resume, priority, copy path, open folder, and search online only apply to one process. They are disabled while a batch is selected instead of silently acting on a single row.
 
 ### Can I restart a process?
-Yes. Right-click a process → **Restart**, or use the restart button in the toolbar. The replacement is started first and the original is terminated only when the relaunch succeeds. Packaged apps (UWP / Microsoft Store) cannot be restarted this way and are refused with an explanatory message.
+Yes. Right-click a process → **Restart Process**, or use the restart button in the toolbar. The replacement is started first and the original is terminated only when the relaunch succeeds. Packaged apps (UWP / Microsoft Store) cannot be restarted this way and are refused with an explanatory message.
 
 ### Can I run a new task and reuse previous commands?
 Yes. Click the plus button beside the process actions or press `Ctrl+N`. The dialog opens programs, folders, documents, and URLs, supports arguments and environment variables, and keeps 20 successful requests in history. Browse starts in Program Files. Administrator privileges are optional and not remembered. See [Run New Task](Run-New-Task).
@@ -46,13 +46,13 @@ Yes. Windows resolves simple executable names through its executable search loca
 It freezes the process list snapshot while keeping the rest of the interface live: the list stays as it is, but CPU and RAM sampling continues so the gauges, totals, and sparklines keep updating. Toggle it with `Ctrl+P` or the toolbar button.
 
 ### How do I hide Windows system processes?
-Enable **Hide system processes** in the footer or in Settings → Process list. Kernel tasks, driver images, and anything running from the Windows directory are filtered out, while the desktop shell stays visible.
+Enable **Hide system processes** in the footer or in Settings → Process List. Kernel tasks, driver images, and anything running from the Windows directory are filtered out, while the desktop shell stays visible.
 
 ### How do I choose which columns are shown?
 Right-click any column header, or the empty strip after the last header, and use the checklist. Hidden columns are remembered across restarts, and the last visible column cannot be hidden.
 
-### What is "End Tree"?
-End Tree terminates the selected process and all its child processes.
+### What is "End Process Tree"?
+End Process Tree terminates the selected process and all its child processes.
 
 ### Can I suspend processes?
 Yes. Right-click a process → Suspend. Resume later with right-click → Resume.
@@ -64,7 +64,7 @@ Suspending pauses a process without terminating it:
 - Resume when needed
 
 ### How do I change process priority?
-Right-click a process → Set priority → Choose level. Requires elevation for some priorities.
+Right-click a process → Set Priority → Choose level. Requires elevation for some priorities.
 
 ---
 
@@ -77,7 +77,7 @@ Click the search box or press `Ctrl+F`, then type to filter by name, PID, or pat
 Yes. Type the PID number in the search box to find a specific process.
 
 ### How do I group processes by application?
-Enable **Group processes** in Settings → Display. Processes are grouped under their parent application.
+Enable **Group processes by application** in Settings → Process List. Processes are grouped under their parent application.
 
 ---
 
@@ -99,16 +99,16 @@ The integrated Performance view has five tabs: Summary, CPU, Memory, System Acti
 Green indicates reads, red indicates writes, and amber indicates both during the latest 500 ms sample. Click an LED in either window layout or the floating widget, or press `Ctrl+4`, to open Disks. Choose combined metrics or one physical disk in its selector.
 
 ### Can I change the theme?
-Yes. Go to Settings → General → Theme. Choose from CyberManager, Gray, or Light.
+Yes. Go to Settings → General & Appearance → Application Theme. Choose from CyberManager, Gray, or Light.
 
 ### How do I minimize to tray?
-Minimizing and closing are configured separately in Settings → General. **Send to tray when minimizing** is off by default, so minimizing keeps a taskbar button, while **Send to tray when closing** is on by default.
+Minimizing and closing are configured separately in Settings → General & Appearance. **Send to notification area when minimizing** is off by default, so minimizing keeps a taskbar button, while **Send to notification area when closing** is on by default.
 
 ### Why does closing the window ask me a question?
 Closing now asks whether to minimize to the notification area or exit completely. Both options can remember your choice, and a remembered choice skips the dialog on later closes. Press `Enter` for minimize to tray, `Space` to exit, or `Escape` to cancel.
 
 ### What is the global hotkey?
-Default is `Alt+Shift+M`. Customize in Settings → General.
+Default is `Alt+Shift+M`. Customize in Settings → General & Appearance.
 
 ---
 
@@ -121,7 +121,7 @@ Default is `Alt+Shift+M`. Customize in Settings → General.
 No. CyberManager uses delta-based calculations and async collection for minimal overhead.
 
 ### Can I adjust the refresh rate?
-Yes. Go to Settings → Display → Refresh interval (default: 800ms).
+Yes. Go to Settings → Performance & Engine → Refresh Rate (default: 800 ms).
 
 ---
 
@@ -137,12 +137,12 @@ Expected for new releases until Windows builds enough reputation for the file; s
 
 ### The global hotkey doesn't work
 - Check for conflicts with other apps
-- Verify the hotkey in Settings → General
+- Verify the hotkey in Settings → General & Appearance
 - Try a different key combination
 
 ### Processes are not showing
 - Check if filters are active in search
-- Verify "Show suspended" setting
+- Check the category filter and the **Hide system processes** toggle
 - Try refreshing (F5)
 
 ### Can't end a system process

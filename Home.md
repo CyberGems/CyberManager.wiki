@@ -34,7 +34,7 @@ Here you can learn about the functions and detailed usage of CyberManager.
 | **Column Menu** | Show or hide columns; sorting and layout are remembered |
 | **Resource Heatmap** | Adaptive CPU/RAM thermal tinting |
 | **Single Instance** | Launching again restores the existing window in the same session |
-| **Bilingual** | English and Spanish UI |
+| **Languages** | English, Spanish, German, French, Italian, and Brazilian Portuguese UI |
 
 ### Privacy policy
 

@@ -11,7 +11,7 @@ The suite target is English, Spanish, German, French, Italian and Portuguese (Br
 ## Change the interface language
 
 1. Open **Settings** in CyberManager.
-2. Select **Interface language** and choose the language you want.
+2. Select **Language** and choose the language you want.
 3. Apply the change. If the app asks for a restart, accept it.
 
 The chosen language is stored in the app settings and stays active after the app closes.

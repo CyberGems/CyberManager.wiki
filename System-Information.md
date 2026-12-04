@@ -57,9 +57,9 @@ Comprehensive memory breakdown:
 | **Total** | Total physical RAM (GB) |
 | **In Use** | Currently used RAM (GB + %) |
 | **Available** | Free physical RAM (GB) |
-| **Commit Total** | Current commit charge (GB) |
-| **Commit Limit** | Maximum commit limit (GB) |
-| **Commit Peak** | Highest commit since boot (GB) |
+| **Commit Charge** | Current commit charge (GB) |
+| **Limit** | Maximum commit limit (GB) |
+| **Peak** | Highest commit since boot (GB) |
 | **Paged Pool** | Kernel paged pool (MB) |
 | **Non-Paged Pool** | Kernel non-paged pool (MB) |
 | **Handles** | Total system handle count |
@@ -91,7 +91,7 @@ Choose **All disks combined** or a physical disk from the selector. Drive letter
 | **Read / Write** | Current transfer rates |
 | **Average response time** | Request latency; combined latency is weighted by transfer count |
 | **Current disk queue** | Outstanding requests, summed in combined mode |
-| **Total read / written** | Bytes accumulated since monitoring started |
+| **Total read (session)** / **Total written (session)** | Bytes accumulated since monitoring started |
 | **Transfers per second** | Read and write operations per second |
 | **Physical disks** | Number of available disks included in the current view |
 

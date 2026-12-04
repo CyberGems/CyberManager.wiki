@@ -6,10 +6,10 @@ CyberManager includes resource heatmaps, real-time sparklines, theming, system t
 
 ## Process Categories, Lifecycle Tracking and Modern Context Menu
 
-- **Category Filters**: Filter processes instantly by role using chip buttons in Full mode (**All**, **Apps**, **Background**, **Windows**) or via the dedicated dropdown filter in Compact mode.
+- **Category Filters**: Filter processes instantly by role using chip buttons in Full mode (**All**, **Applications**, **Background**) or via the dedicated dropdown filter in Compact mode.
 - **User Name Inspection**: Display the user account owning each process with the optional User name column, supported by user-based search and filtering.
-- **Status & Lifecycle Animations**: Track process state with the dedicated Status column ("Running", "Exiting", "Exited"), accompanied by smooth animated crimson fade highlights on process termination and emerald fade highlights on new process arrival.
-- **Glassmorphic Context Menu**: Right-click context menu features native Windows Acrylic blur, refined translucency, centered hairline dividers, and an ergonomic hierarchy with **End Task** directly under the cursor and **Process Properties** at the bottom.
+- **Status & Lifecycle Animations**: Track process state with the dedicated Status column ("Running", "Suspended", "Exited"), accompanied by smooth animated crimson fade highlights on process termination and emerald fade highlights on new process arrival.
+- **Glassmorphic Context Menu**: Right-click context menu features native Windows Acrylic blur, refined translucency, centered hairline dividers, and an ergonomic hierarchy with **End Task** directly under the cursor and **Process properties** at the bottom.
 
 ## Run New Task and disk monitoring
 
@@ -25,7 +25,7 @@ CyberManager includes resource heatmaps, real-time sparklines, theming, system t
 Select several processes and act on them together, the way Windows Explorer handles files.
 
 - **Ctrl+click** adds or removes a single row, **Shift+click** selects a range, and dragging over rows draws a rubber-band selection
-- The action bar shows the selection count and an **End selected** button; `Delete` ends the whole batch
+- The action bar shows the selection count and an **End selected ({n})** button; `Delete` ends the whole batch
 - Selecting a group parent expands the batch to every instance of that application
 - A single confirmation reports the total number of instances to be ended
 - Right-clicking inside the selection keeps the batch instead of collapsing it to one row
@@ -150,7 +150,7 @@ Select **Performance** in the main navigation, or use `Ctrl+2`. The System Infor
 ### Features
 - **Disks** offers combined or per-physical-disk utilization, read/write histories, transfer rates, latency, queue length, and session byte totals
 - CPU and memory follow the configured refresh interval; disk samples arrive independently every 500 ms
-- Bilingual (English / Spanish)
+- Ships in six languages: English, Spanish, German, French, Italian and Brazilian Portuguese
 - Integrated into the main window with frameless styling and theme colors
 
 ---
@@ -182,7 +182,7 @@ Adaptive thermal tinting shows resource usage at a glance:
 ### Available Themes
 | Theme | Description |
 |---|---|
-| **CyberManager** | Obsidian & Soft Cyan (default) |
+| **CyberManager** | Obsidian & Neon Cyan (default) |
 | **Gray** | Charcoal & Indigo |
 | **Light** | Slate & Royal Blue |
 
@@ -209,7 +209,7 @@ Minimizing and closing behaviours are described in [Settings](Settings).
 Press `Alt+Shift+M` to toggle CyberManager from any application.
 
 ### Customizing
-1. Go to Settings → General
+1. Go to Settings → General & Appearance
 2. Click the hotkey field
 3. Press your desired key combination
 4. The shortcut updates immediately, or use the reset and clear controls
@@ -224,7 +224,7 @@ Press `Alt+Shift+M` to toggle CyberManager from any application.
 
 ### Pin Window
 Keep CyberManager visible above other windows:
-- Toggle in Settings → General
+- Toggle in Settings → General & Appearance
 - Useful for monitoring while working
 - Toggle off for normal window behavior
 

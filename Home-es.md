@@ -34,7 +34,7 @@ Aquí puedes consultar las funciones y el uso detallado de CyberManager.
 | **Menú de columnas** | Muestra u oculta columnas; se recuerdan el orden y la disposición |
 | **Mapa de calor de recursos** | Tinte térmico adaptable de CPU/RAM |
 | **Instancia única** | Al abrirlo de nuevo se restaura la ventana existente en la misma sesión |
-| **Bilingüe** | Interfaz en inglés y español |
+| **Idiomas** | Interfaz en inglés, español, alemán, francés, italiano y portugués (Brasil) |
 
 ### Política de privacidad
 

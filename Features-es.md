@@ -150,7 +150,7 @@ Selecciona **Rendimiento** en la navegación principal o usa `Ctrl+2`. El comand
 ### Funciones
 - **Discos** ofrece utilización combinada o por disco físico, historiales de lectura/escritura, tasas de transferencia, latencia, longitud de cola y totales de bytes de sesión
 - CPU y memoria siguen el intervalo de actualización configurado; las muestras de disco llegan aparte cada 500 ms
-- Bilingüe (inglés / español)
+- Interfaz en seis idiomas: inglés, español, alemán, francés, italiano y portugués (Brasil)
 - Integrado en la ventana principal con estilo sin marco y colores del tema
 
 ---
@@ -182,7 +182,7 @@ Un tinte térmico adaptable muestra el consumo de recursos de un vistazo:
 ### Temas disponibles
 | Tema | Descripción |
 |---|---|
-| **CyberManager** | Obsidiana y cian suave (predeterminado) |
+| **CyberManager** | Obsidiana y Cyan Neón (predeterminado) |
 | **Gris** | Carbón e índigo |
 | **Claro** | Pizarra y azul real |
 

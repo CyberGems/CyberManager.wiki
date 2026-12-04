@@ -19,7 +19,7 @@ The process grid uses UI virtualization:
 | Column | Description |
 |---|---|
 | **Process** | Friendly process name when metadata is available |
-| **Status** | Process lifecycle state ("Running", "Exiting", "Exited") with animated crimson exit fade |
+| **Status** | Process lifecycle state ("Running", "Suspended", "Exited") with animated crimson exit fade |
 | **User name** | User account owning the process, extracted securely via process token |
 | **CPU %** | CPU usage percentage |
 | **Memory** | Memory usage |
@@ -63,9 +63,8 @@ Type to filter processes:
 ### Category Filter
 Filter the list by process role:
 - **All** — Full process overview
-- **Apps** — User-interactive desktop applications
+- **Applications** — User-interactive desktop applications
 - **Background** — Background services and helper processes
-- **Windows** — Core Windows operating system processes
 
 Available via chip buttons in Full mode and through a dedicated dropdown in Compact mode.
 
@@ -96,7 +95,7 @@ The grid supports Windows Explorer style selection:
 | **Drag over rows** | Rubber-band selection |
 | **Shift+↑ / Shift+↓** | Extend the selection with the keyboard |
 
-The action bar shows the selection count and an **End selected** button, and `Delete` ends the whole batch after a single confirmation. When a group parent is selected, the batch expands to all of its instances. Actions that only apply to one process are disabled while a batch is selected.
+The action bar shows the selection count and an **End selected ({n})** button, and `Delete` ends the whole batch after a single confirmation. When a group parent is selected, the batch expands to all of its instances. Actions that only apply to one process are disabled while a batch is selected.
 
 ---
 
@@ -124,16 +123,16 @@ Processes are grouped by application:
 | Action | Description |
 |---|---|
 | **Run new task** | Open a program or resource from the plus button or `Ctrl+N`, with recent-task history |
-| **End task** | Terminate the process, or the whole selection |
-| **End tree** | Terminate process and all children |
-| **Restart** | Relaunch the process from its executable path (`Ctrl+R`) |
+| **End Task** | Terminate the process, or the whole selection |
+| **End Process Tree** | Terminate process and all children |
+| **Restart Process** | Relaunch the process from its executable path (`Ctrl+R`) |
 | **Suspend** | Pause process execution |
 | **Resume** | Resume suspended process |
-| **Set priority** | Change process priority |
+| **Set Priority** | Change process priority |
 | **Copy path** | Copy the executable path to the clipboard |
 | **Open folder** | Open the containing folder in Explorer |
 | **Search online** | Search the process name on the web |
-| **Properties** | View friendly name, file metadata, runtime state, and resource usage |
+| **Process properties** | View friendly name, file metadata, runtime state, and resource usage |
 
 ### Run New Task
 
@@ -151,7 +150,7 @@ Restarting starts the replacement process first and terminates the original only
 | **Above Normal** | Slightly elevated |
 | **Normal** | Default priority |
 | **Below Normal** | Slightly reduced |
-| **Idle** | Only when system is idle |
+| **Idle / Low** | Only when system is idle |
 
 ### Confirmation
 - Confirmation dialogs for dangerous operations
