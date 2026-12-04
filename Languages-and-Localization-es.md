@@ -10,7 +10,7 @@ La meta de la suite es inglés, español, alemán, francés, italiano y portugu�
 
 ## Cambiar el idioma de la interfaz
 
-1. Abre **Ajustes** en CyberManager.
+1. Abre **Configuración** en CyberManager.
 2. Selecciona **Idioma de la interfaz** y elige el idioma que quieras.
 3. Aplica el cambio. Si la app pide reiniciarse, acéptalo.
 
