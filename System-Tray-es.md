@@ -25,13 +25,13 @@ La información emergente del icono sigue el formato del suite: muestra `CyberMa
 |---|---|
 | **Cabecera** | `CyberManager <versión>` con el icono de la app, en el color de acento. Al hacer clic se abre la vista Acerca de. |
 | **Aviso de actualización** | Solo aparece cuando la última comprobación encontró una versión nueva. Usa el color de acento y abre la comprobación de actualizaciones. |
-| **Mostrar / Ocultar CyberManager** | Alterna la ventana principal. Junto al elemento se muestra el atajo global. |
+| **Mostrar** / **Ocultar** | Alterna la ventana principal. Junto al elemento se muestra el atajo global. |
 | **Información del sistema...** | Abre la pestaña Información del sistema. Atajo: `Ctrl+I`. |
 | **Actualizar procesos** | Recarga la lista de procesos al momento. Atajo: `F5`. |
 | **Widget flotante** | Fila marcable que muestra u oculta el widget flotante de métricas. Junto a ella se muestra el atajo del widget. |
 | **Configuración...** | Abre la configuración. |
 | **Ayuda** | Abre el submenú de ayuda descrito abajo. |
-| **Más de CyberGems** | Enumera las demás apps del suite con sus iconos. Se oculta cuando las recomendaciones del suite están desactivadas. |
+| **Más aplicaciones de CyberGems** | Enumera las demás apps del suite con sus iconos. Se oculta cuando las recomendaciones del suite están desactivadas. |
 | **Salir** | Cierra CyberManager, en color de peligro. |
 
 ### Submenú Ayuda
@@ -40,10 +40,10 @@ La información emergente del icono sigue el formato del suite: muestra `CyberMa
 |---|---|
 | **Ayuda** | Abre el wiki de CyberManager. |
 | **Preguntas frecuentes** | Abre las FAQ del wiki. |
-| **Registro de cambios** | Abre la lista de versiones. |
+| **Historial de cambios** | Abre la lista de versiones. |
 | **Sitio web** | Abre cybergems.org. |
 | **Donar** | Abre la sección de donaciones del repositorio. |
-| **Acerca de** | Abre la vista Acerca de (es una pestaña, no un diálogo). |
+| **Acerca de CyberManager...** | Abre la vista Acerca de (es una pestaña, no un diálogo). |
 | **Buscar actualizaciones** | Busca una versión nueva a petición. |
 
 ---

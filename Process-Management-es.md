@@ -19,12 +19,12 @@ La cuadrícula de procesos usa virtualización de interfaz:
 | Columna | Descripción |
 |---|---|
 | **Proceso** | Nombre descriptivo del proceso cuando hay metadatos disponibles |
-| **Estado** | Estado del ciclo de vida («En ejecución», «Saliendo», «Finalizado») con fundido carmesí animado al salir |
+| **Estado** | Estado del ciclo de vida («En ejecución», «Suspendido», «Finalizado») con fundido carmesí animado al salir |
 | **Nombre de usuario** | Cuenta propietaria del proceso, obtenida de forma segura mediante su token |
 | **CPU %** | Porcentaje de uso de CPU |
 | **Memoria** | Uso de memoria |
 | **PID** | Identificador del proceso |
-| **Subprocesos** | Recuento de subprocesos |
+| **Hilos** | Recuento de hilos |
 | **Prioridad** | Prioridad actual del proceso |
 | **Ruta** | Ruta del archivo ejecutable |
 
@@ -65,7 +65,6 @@ Filtra la lista por la función del proceso:
 - **Todos** — Vista completa de procesos
 - **Aplicaciones** — Aplicaciones de escritorio interactivas
 - **Segundo plano** — Servicios y procesos auxiliares en segundo plano
-- **Windows** — Procesos centrales del sistema operativo Windows
 
 Disponible con botones de chip en modo Completo y mediante un desplegable específico en modo Compacto.
 
@@ -96,7 +95,7 @@ La cuadrícula admite la selección estilo Explorador de Windows:
 | **Arrastrar sobre las filas** | Selección rectangular |
 | **Shift+↑ / Shift+↓** | Amplía la selección con el teclado |
 
-La barra de acciones muestra el recuento de la selección y un botón **Finalizar seleccionados**, y `Supr` finaliza todo el lote tras una sola confirmación. Si se selecciona el padre de un grupo, el lote se amplía a todas sus instancias. Las acciones que solo se aplican a un proceso se desactivan mientras hay un lote seleccionado.
+La barra de acciones muestra el recuento de la selección y un botón **Finalizar selección ({n})**, y `Supr` finaliza todo el lote tras una sola confirmación. Si se selecciona el padre de un grupo, el lote se amplía a todas sus instancias. Las acciones que solo se aplican a un proceso se desactivan mientras hay un lote seleccionado.
 
 ---
 
@@ -126,14 +125,14 @@ Los procesos se agrupan por aplicación:
 | **Ejecutar nueva tarea** | Abre un programa o recurso desde el botón + o con `Ctrl+N`, con historial de tareas recientes |
 | **Finalizar tarea** | Termina el proceso o toda la selección |
 | **Finalizar árbol** | Termina el proceso y todos sus hijos |
-| **Reiniciar** | Relanza el proceso desde la ruta de su ejecutable (`Ctrl+R`) |
+| **Reiniciar proceso** | Relanza el proceso desde la ruta de su ejecutable (`Ctrl+R`) |
 | **Suspender** | Pausa la ejecución del proceso |
 | **Reanudar** | Reanuda un proceso suspendido |
 | **Establecer prioridad** | Cambia la prioridad del proceso |
 | **Copiar ruta** | Copia la ruta del ejecutable al portapapeles |
 | **Abrir carpeta** | Abre la carpeta contenedora en el Explorador |
-| **Buscar en internet** | Busca el nombre del proceso en la web |
-| **Propiedades** | Muestra nombre descriptivo, metadatos del archivo, estado en ejecución y consumo de recursos |
+| **Buscar en línea** | Busca el nombre del proceso en la web |
+| **Propiedades del proceso** | Muestra nombre descriptivo, metadatos del archivo, estado en ejecución y consumo de recursos |
 
 ### Ejecutar nueva tarea
 
@@ -148,10 +147,10 @@ Reiniciar abre primero el proceso de reemplazo y solo termina el original si el 
 |---|---|
 | **Tiempo real** | Prioridad máxima (el sistema puede volverse inestable) |
 | **Alta** | Por encima de la prioridad normal |
-| **Por encima de lo normal** | Ligeramente elevada |
+| **Superior normal** | Ligeramente elevada |
 | **Normal** | Prioridad por defecto |
-| **Por debajo de lo normal** | Ligeramente reducida |
-| **Inactiva** | Solo cuando el sistema está inactivo |
+| **Inferior normal** | Ligeramente reducida |
+| **Baja / Inactiva** | Solo cuando el sistema está inactivo |
 
 ### Confirmación
 - Diálogos de confirmación para operaciones peligrosas

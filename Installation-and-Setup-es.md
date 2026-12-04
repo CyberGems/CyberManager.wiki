@@ -85,7 +85,7 @@ iscc CyberManager.iss
 CyberManager puede abrirse automáticamente al iniciar sesión:
 
 ### Activar o desactivar
-- **Configuración** → General → **Iniciar con Windows**
+- **Configuración** → General y Apariencia → **Iniciar con Windows**
 - La tarea programada se llama **CyberManager** en el Programador de tareas de Windows y usa los privilegios más altos disponibles
 
 CyberManager usa una tarea programada elevada para el arranque. Si no se puede crear la tarea o se rechaza UAC, la aplicación puede recurrir a una entrada de inicio por usuario en el registro; esa alternativa no garantiza la elevación. Activa el inicio desde la aplicación instalada y acepta UAC cuando se te pida para configurar la tarea elevada.

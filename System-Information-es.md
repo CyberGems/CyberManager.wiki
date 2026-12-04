@@ -22,7 +22,7 @@ La vista por defecto muestra una visión general del sistema:
 |---|---|
 | **Gráfico de CPU** | Minigráfico de historial total + kernel (60 muestras) |
 | **Gráfico de RAM** | Minigráfico del historial de carga de memoria (60 muestras) |
-| **Totales** | Identificadores, subprocesos y recuento de procesos |
+| **Totales** | Handles, hilos y recuento de procesos |
 | **CPU** | Total %, kernel %, usuario % |
 | **Memoria** | En uso, disponible, total (GB) |
 | **Topología** | Núcleos físicos, zócalos y procesadores lógicos |
@@ -57,12 +57,12 @@ Desglose completo de la memoria:
 | **Total** | RAM física total (GB) |
 | **En uso** | RAM usada en ese momento (GB + %) |
 | **Disponible** | RAM física libre (GB) |
-| **Carga de confirmación** | Confirmación actual (GB) |
-| **Límite de confirmación** | Límite máximo de confirmación (GB) |
-| **Pico de confirmación** | Confirmación más alta desde el arranque (GB) |
-| **Bloque paginado** | Bloque paginado de kernel (MB) |
-| **Bloque no paginado** | Bloque no paginado de kernel (MB) |
-| **Identificadores** | Recuento total de identificadores del sistema |
+| **Carga de Commit** | Confirmación actual (GB) |
+| **Límite** | Límite máximo de la carga de Commit (GB) |
+| **Pico** | Carga de Commit más alta desde el arranque (GB) |
+| **Pool Paginado** | Bloque paginado de kernel (MB) |
+| **Pool No Paginado** | Bloque no paginado de kernel (MB) |
+| **Handles** | Recuento total de handles del sistema |
 
 ---
 
@@ -73,10 +73,10 @@ Métricas de E/S y de kernel de todo el sistema:
 | Métrica | Descripción |
 |---|---|
 | **Procesos** | Recuento total de procesos |
-| **Subprocesos** | Recuento total de subprocesos |
-| **Identificadores** | Recuento total de identificadores |
-| **Bloque paginado** | Bloque paginado de kernel (MB) |
-| **Bloque no paginado** | Bloque no paginado de kernel (MB) |
+| **Hilos** | Recuento total de hilos |
+| **Handles** | Recuento total de handles |
+| **Pool Paginado** | Bloque paginado de kernel (MB) |
+| **Pool No Paginado** | Bloque no paginado de kernel (MB) |
 
 ---
 
@@ -87,11 +87,11 @@ Elige **Todos los discos combinados** o un disco físico en el selector. Las let
 | Métrica | Descripción |
 |---|---|
 | **Tiempo activo** | Utilización del disco y su historial porcentual |
-| **Tasa de transferencia** | Historiales separados de lectura y escritura, con escala de gráfico adaptable |
+| **Velocidad de transferencia** | Historiales separados de lectura y escritura, con escala de gráfico adaptable |
 | **Lectura / Escritura** | Tasas de transferencia actuales |
-| **Tiempo de respuesta medio** | Latencia de las peticiones; la latencia combinada se pondera por el recuento de transferencias |
-| **Cola de disco actual** | Peticiones pendientes, sumadas en modo combinado |
-| **Total leído / escrito** | Bytes acumulados desde que empezó la monitorización |
+| **Tiempo medio de respuesta** | Latencia de las peticiones; la latencia combinada se pondera por el recuento de transferencias |
+| **Cola actual del disco** | Peticiones pendientes, sumadas en modo combinado |
+| **Total leído (sesión)** y **Total escrito (sesión)** | Bytes acumulados desde que empezó la monitorización |
 | **Transferencias por segundo** | Operaciones de lectura y escritura por segundo |
 | **Discos físicos** | Número de discos disponibles incluidos en la vista actual |
 

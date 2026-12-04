@@ -42,7 +42,7 @@ Recorre la cuadrícula de procesos:
 | **Arrastrar sobre las filas** | Selección rectangular, como en el Explorador de Windows |
 | **Clic derecho dentro de la selección** | Conserva el lote y abre su menú contextual |
 
-La barra de acciones muestra el recuento de la selección y **Finalizar seleccionados** termina todo el lote con una sola confirmación. Las acciones que solo tienen sentido para un proceso (Propiedades, reiniciar, suspender, reanudar, prioridad, copiar ruta, copiar información, abrir carpeta, buscar en internet) se desactivan mientras hay un lote seleccionado.
+La barra de acciones muestra el recuento de la selección y **Finalizar selección ({n})** termina todo el lote con una sola confirmación. Las acciones que solo tienen sentido para un proceso (Propiedades, reiniciar, suspender, reanudar, prioridad, copiar ruta, copiar información, abrir carpeta, buscar en línea) se desactivan mientras hay un lote seleccionado.
 
 ---
 
@@ -80,7 +80,7 @@ La barra de acciones muestra el recuento de la selección y **Finalizar seleccio
 | **F1** | Abre Acerca de, también disponible desde la marca |
 | **Alt+M** | Abre Más con el primer elemento enfocado; sigue con las flechas |
 | **Alt+U** | Busca actualizaciones o abre una disponible |
-| **Alt+P** | Activa o desactiva «Siempre encima» |
+| **Alt+P** | Activa o desactiva «Siempre visible» |
 | **Win+Abajo** | Minimiza la ventana principal (gesto de Windows) |
 | **Win+Arriba** | Maximiza o restaura (gesto de Windows) |
 | **Alt+F4** | Cierra la app, incluso si la X está configurada para minimizar a la bandeja |
@@ -109,7 +109,7 @@ Los controles de la barra de título muestran sus atajos en insignias de informa
 - Algunas combinaciones pueden estar reservadas
 
 ### Cómo cambiarlo
-1. Ve a Configuración → General
+1. Ve a Configuración → General y Apariencia
 2. Haz clic en el campo del atajo
 3. Pulsa la combinación de teclas que quieras
 4. El atajo se actualiza al instante. Usa el control de restablecer para volver a `Alt+Shift+M` o bórralo para desactivar el atajo global.

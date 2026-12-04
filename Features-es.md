@@ -6,9 +6,9 @@ CyberManager incluye mapas de calor de recursos, minigráficos en tiempo real, t
 
 ## Categorías de proceso, seguimiento del ciclo de vida y menú contextual moderno
 
-- **Filtros por categoría**: filtra los procesos al instante por función con los botones de chip en modo Completo (**Todos**, **Aplicaciones**, **Segundo plano**, **Windows**) o con el desplegable específico en modo Compacto.
+- **Filtros por categoría**: filtra los procesos al instante por función con los botones de chip en modo Completo (**Todos**, **Aplicaciones**, **Segundo plano**) o con el desplegable específico en modo Compacto.
 - **Inspección del nombre de usuario**: muestra la cuenta propietaria de cada proceso con la columna opcional Nombre de usuario, que también permite buscar y filtrar por usuario.
-- **Estado y animaciones del ciclo de vida**: sigue el estado del proceso con la columna Estado («En ejecución», «Saliendo», «Finalizado»), acompañada de suaves fundidos carmesí al terminar un proceso y fundidos esmeralda al aparecer uno nuevo.
+- **Estado y animaciones del ciclo de vida**: sigue el estado del proceso con la columna Estado («En ejecución», «Suspendido», «Finalizado»), acompañada de suaves fundidos carmesí al terminar un proceso y fundidos esmeralda al aparecer uno nuevo.
 - **Menú contextual de cristal**: el menú de clic derecho usa el desenfoque Acrylic nativo de Windows, translucidez refinada, separadores finos centrados y una jerarquía ergonómica con **Finalizar tarea** justo bajo el cursor y **Propiedades del proceso** al final.
 
 ## Ejecutar nueva tarea y monitorización de disco
@@ -25,11 +25,11 @@ CyberManager incluye mapas de calor de recursos, minigráficos en tiempo real, t
 Selecciona varios procesos y actúa sobre todos a la vez, como con los archivos del Explorador de Windows.
 
 - **Ctrl+clic** añade o quita una fila, **Shift+clic** selecciona un rango y arrastrar sobre las filas dibuja una selección rectangular
-- La barra de acciones muestra el recuento y un botón **Finalizar seleccionados**; `Supr` finaliza todo el lote
+- La barra de acciones muestra el recuento y el botón **Finalizar selección ({n})**; `Supr` finaliza todo el lote
 - Seleccionar el padre de un grupo amplía el lote a todas las instancias de esa aplicación
 - Una única confirmación indica el número total de instancias que se van a finalizar
 - Hacer clic derecho dentro de la selección conserva el lote en lugar de reducirlo a una fila
-- Las acciones que solo aplican a un proceso (Propiedades, reiniciar, suspender, reanudar, prioridad, copiar ruta, abrir carpeta, buscar en internet) se desactivan mientras hay un lote seleccionado
+- Las acciones que solo aplican a un proceso (Propiedades, reiniciar, suspender, reanudar, prioridad, copiar ruta, abrir carpeta, buscar en línea) se desactivan mientras hay un lote seleccionado
 
 ---
 
@@ -80,8 +80,8 @@ El modo compacto ofrece un monitor de procesos denso y en vivo para vigilar el c
 
 Mantén CPU y RAM visibles en una ventana aparte mientras la lista principal está minimizada o detrás de otras aplicaciones.
 
-- Abre o cierra el widget con el atajo global **Alt+Mayús+F1** o con el control de widget flotante de la barra principal
-- Arrástralo por su cuerpo para colocarlo o activa **Siempre encima** para mantenerlo sobre las demás ventanas
+- Abre o cierra el widget con el atajo global **Alt+Shift+F1** o con el control de widget flotante de la barra principal
+- Arrástralo por su cuerpo para colocarlo o activa **Siempre visible** para mantenerlo sobre las demás ventanas
 - Muestra lecturas en vivo de CPU y RAM con gráficos de historial; el historial de CPU separa tiempo de usuario y de kernel
 - Su LED de disco muestra lecturas en verde, escrituras en rojo y ambas en ámbar. Haz clic en él o pulsa `Ctrl+4` para restaurar la ventana principal y abrir el rendimiento de disco
 - Pasa el ratón sobre una métrica para ver detalles: modelo de CPU y porcentajes de usuario/kernel, o RAM en uso, disponible y total
@@ -124,7 +124,7 @@ Selecciona **Rendimiento** en la navegación principal o usa `Ctrl+2`. El comand
 
 ### Pestaña Resumen
 - Minigráficos de CPU y RAM (vista ampliada)
-- Totales del sistema: identificadores, subprocesos y recuento de procesos
+- Totales del sistema: handles, hilos y recuento de procesos
 - Desglose de CPU: total, kernel, usuario
 - Memoria: en uso, disponible, total (GB)
 - Topología de hardware: núcleos, zócalos, procesadores lógicos
@@ -140,12 +140,12 @@ Selecciona **Rendimiento** en la navegación principal o usa `Ctrl+2`. El comand
 - Desglose detallado de la memoria:
   - Total, en uso, disponible (GB)
   - Carga de confirmación: actual, límite, pico (GB)
-  - Memoria de kernel: bloque paginado, bloque no paginado (MB)
-  - Recuento de identificadores
+  - Memoria de kernel: pool paginado y pool no paginado (MB)
+  - Recuento de handles
 
 ### Pestaña Actividad del sistema
-- Recuento de procesos, subprocesos e identificadores
-- Bloque de kernel paginado y no paginado (MB)
+- Recuento de procesos, hilos y handles
+- Pool de kernel paginado y no paginado (MB)
 
 ### Funciones
 - **Discos** ofrece utilización combinada o por disco físico, historiales de lectura/escritura, tasas de transferencia, latencia, longitud de cola y totales de bytes de sesión
@@ -209,7 +209,7 @@ Los comportamientos al minimizar y al cerrar se describen en [Configuración](Se
 Pulsa `Alt+Shift+M` para mostrar u ocultar CyberManager desde cualquier aplicación.
 
 ### Personalización
-1. Ve a Configuración → General
+1. Ve a Configuración → General y Apariencia
 2. Haz clic en el campo del atajo
 3. Pulsa la combinación de teclas que quieras
 4. El atajo se actualiza al instante; también puedes usar los controles de restablecer y borrar
@@ -220,11 +220,11 @@ Pulsa `Alt+Shift+M` para mostrar u ocultar CyberManager desde cualquier aplicaci
 
 ---
 
-## Siempre encima
+## Siempre visible
 
 ### Fijar la ventana
 Mantén CyberManager visible sobre las demás ventanas:
-- Actívalo en Configuración → General
+- Actívalo en Configuración → General y Apariencia
 - Útil para vigilar los recursos mientras trabajas
 - Desactívalo para volver al comportamiento normal
 

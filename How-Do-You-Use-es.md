@@ -54,7 +54,7 @@ Más información: [Gestión de procesos](Process-Management-es)
 
 Alguien te pregunta cuánta RAM tienes y no tienes ni idea.
 
-1. Haz clic en **Información del sistema** en la barra de herramientas.
+1. Haz clic en **Rendimiento** en la navegación principal.
 2. Verás el modelo de CPU, los núcleos, la RAM total, la memoria en uso y gráficos en vivo.
 3. Consulta las pestañas Memoria y CPU si necesitas cifras más detalladas.
 
@@ -68,7 +68,7 @@ Más información: [Funciones](Features-es), [Información del sistema](System-I
 
 Abres el administrador de tareas diez veces al día y te molesta buscarlo.
 
-1. Conserva el atajo `Alt+Shift+M` o pon el tuyo en Configuración, General.
+1. Conserva el atajo `Alt+Shift+M` o pon el tuyo en Configuración, General y Apariencia.
 2. Minimiza a la bandeja en lugar de cerrar, para tenerlo listo.
 3. Fíjalo encima mientras juegas o trabajas para vigilar los recursos en vivo.
 

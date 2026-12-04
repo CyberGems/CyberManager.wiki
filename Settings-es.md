@@ -12,8 +12,8 @@ La ventana se organiza en cuatro bloques: **General y Apariencia**, **Lista de P
 
 | Opción | Descripción |
 |---|---|
-| **Idioma de la interfaz** | Español (Spanish) o English |
-| **Tema de la aplicación** | Tarjetas de tema **CyberManager** (predeterminado), **Gris** o **Claro**; se aplica al instante sin reiniciar |
+| **Idioma** | Español (Spanish) o English |
+| **Tema de la aplicación** | Tarjetas **CyberManager**, **Gris — Carbón e Índigo** o **Claro — Pizarra y Azul Real**; se aplica al instante sin reiniciar |
 
 ---
 
@@ -33,7 +33,7 @@ La ventana se organiza en cuatro bloques: **General y Apariencia**, **Lista de P
 
 | Opción | Descripción |
 |---|---|
-| **Frecuencia de actualización** | **Rápido (500 ms)**, **Normal (800 ms — predeterminado)** o **Lento (2000 ms)**. Controla la cuadrícula de procesos, los minigráficos y las métricas del sistema |
+| **Frecuencia de actualización** | **Rápido (500 ms)**, **Normal (800 ms — Predeterminado)** o **Lento (2000 ms)**. Controla la cuadrícula de procesos, los minigráficos y las métricas del sistema |
 
 La monitorización de disco mantiene su propio intervalo fijo de 500 ms y no sigue este ajuste.
 

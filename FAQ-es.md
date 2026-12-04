@@ -28,10 +28,10 @@ CyberManager usa virtualización de interfaz (solo dibuja las filas visibles) y 
 Selecciona un proceso y pulsa **Supr**, o haz clic derecho → Finalizar tarea.
 
 ### ¿Cómo finalizo varios procesos a la vez?
-Selecciónalos con Ctrl+clic, Shift+clic o arrastrando sobre las filas y pulsa **Supr** o usa el botón **Finalizar seleccionados** de la barra de acciones. Una única confirmación indica cuántas instancias se van a finalizar. Si seleccionas el padre de un grupo se incluyen todas las instancias de esa aplicación.
+Selecciónalos con Ctrl+clic, Shift+clic o arrastrando sobre las filas y pulsa **Supr** o usa el botón de finalizar de la barra de acciones. Una única confirmación indica cuántas instancias se van a finalizar. Si seleccionas el padre de un grupo se incluyen todas las instancias de esa aplicación.
 
 ### ¿Por qué hay acciones atenuadas cuando selecciono varios procesos?
-Acciones como Propiedades, reiniciar, suspender, reanudar, prioridad, copiar ruta, abrir carpeta y buscar en internet solo se aplican a un proceso. Se desactivan mientras hay un lote seleccionado, en lugar de actuar en silencio sobre una sola fila.
+Acciones como Propiedades, reiniciar, suspender, reanudar, prioridad, copiar ruta, abrir carpeta y buscar en línea solo se aplican a un proceso. Se desactivan mientras hay un lote seleccionado, en lugar de actuar en silencio sobre una sola fila.
 
 ### ¿Puedo reiniciar un proceso?
 Sí. Haz clic derecho en un proceso → **Reiniciar**, o usa el botón de reinicio de la barra. Primero se inicia el reemplazo y el original solo se termina si el relanzamiento tiene éxito. Las aplicaciones empaquetadas (UWP / Microsoft Store) no se pueden reiniciar así y se rechazan con un mensaje explicativo.
@@ -46,7 +46,7 @@ Sí. Windows resuelve los nombres de ejecutable simples mediante sus ubicaciones
 Congela la instantánea de la lista de procesos mientras el resto de la interfaz sigue viva: la lista se queda como está, pero el muestreo de CPU y RAM continúa para que los indicadores, totales y minigráficos sigan actualizándose. Se alterna con `Ctrl+P` o con el botón de la barra.
 
 ### ¿Cómo oculto los procesos del sistema de Windows?
-Activa **Ocultar procesos del sistema** en el pie o en Configuración → Lista de procesos. Se filtran las tareas de kernel, las imágenes de controladores y todo lo que se ejecuta desde el directorio de Windows, mientras el shell del escritorio sigue visible.
+Activa **Ocultar procesos del sistema** en el pie o en Configuración → Lista de Procesos. Se filtran las tareas de kernel, las imágenes de controladores y todo lo que se ejecuta desde el directorio de Windows, mientras el shell del escritorio sigue visible.
 
 ### ¿Cómo elijo qué columnas se muestran?
 Haz clic derecho en cualquier cabecera de columna, o en la franja vacía tras la última, y usa la lista de selección. Las columnas ocultas se recuerdan entre reinicios y la última columna visible no se puede ocultar.
@@ -77,7 +77,7 @@ Haz clic en el cuadro de búsqueda o pulsa `Ctrl+F` y escribe para filtrar por n
 Sí. Escribe el número de PID en el cuadro de búsqueda para encontrar un proceso concreto.
 
 ### ¿Cómo agrupo los procesos por aplicación?
-Activa **Agrupar procesos** en Configuración → Pantalla. Los procesos se agrupan bajo su aplicación principal.
+Activa **Agrupar procesos por aplicación** en Configuración → Lista de Procesos. Los procesos se agrupan bajo su aplicación principal.
 
 ---
 
@@ -99,16 +99,16 @@ La vista Rendimiento integrada tiene cinco pestañas: Resumen, CPU, Memoria, Act
 El verde indica lecturas, el rojo escrituras y el ámbar ambas durante la última muestra de 500 ms. Haz clic en un LED en cualquiera de los dos diseños de ventana o en el widget flotante, o pulsa `Ctrl+4`, para abrir Discos. Elige métricas combinadas o un disco físico en su selector.
 
 ### ¿Puedo cambiar el tema?
-Sí. Ve a Configuración → General → Tema. Elige entre CyberManager, Gris o Claro.
+Sí. Ve a Configuración → General y Apariencia → Tema de la aplicación. Elige entre CyberManager, Gris o Claro.
 
 ### ¿Cómo minimizo a la bandeja?
-Minimizar y cerrar se configuran por separado en Configuración → General. **Enviar a la bandeja al minimizar** está desactivado por defecto, así que al minimizar se conserva el botón en la barra de tareas, mientras que **Enviar a la bandeja al cerrar** está activado por defecto.
+Minimizar y cerrar se configuran por separado en Configuración → General y Apariencia. **Enviar a la bandeja al minimizar** está desactivado por defecto, así que al minimizar se conserva el botón en la barra de tareas, mientras que **Enviar a la bandeja al cerrar** está activado por defecto.
 
 ### ¿Por qué al cerrar la ventana me hace una pregunta?
 Al cerrar se pregunta si quieres minimizar al área de notificaciones o salir por completo. Ambas opciones pueden recordar tu elección, y una elección recordada omite el diálogo en cierres posteriores. Pulsa `Intro` para minimizar a la bandeja, `Espacio` para salir o `Escape` para cancelar.
 
 ### ¿Cuál es el atajo global?
-Por defecto es `Alt+Shift+M`. Personalízalo en Configuración → General.
+Por defecto es `Alt+Shift+M`. Personalízalo en Configuración → General y Apariencia.
 
 ---
 
@@ -121,7 +121,7 @@ Más de 3000 procesos a 144 fps sin tirones, gracias a la virtualización de la 
 No. CyberManager usa cálculos basados en deltas y recopilación asíncrona para reducir la sobrecarga al mínimo.
 
 ### ¿Puedo ajustar la frecuencia de actualización?
-Sí. Ve a Configuración → Pantalla → Intervalo de actualización (por defecto: 800 ms).
+Sí. Ve a Configuración → Rendimiento y Motor → Frecuencia de actualización (por defecto: 800 ms).
 
 ---
 
@@ -137,12 +137,12 @@ Es normal en las versiones nuevas hasta que Windows les dé reputación suficien
 
 ### El atajo global no funciona
 - Comprueba si hay conflictos con otras aplicaciones
-- Verifica el atajo en Configuración → General
+- Verifica el atajo en Configuración → General y Apariencia
 - Prueba otra combinación de teclas
 
 ### No aparecen los procesos
 - Comprueba si hay filtros activos en la búsqueda
-- Verifica la opción «Mostrar suspendidos»
+- Revisa el filtro por categoría y el interruptor **Ocultar procesos del sistema**
 - Prueba a actualizar (F5)
 
 ### No puedo finalizar un proceso del sistema
