@@ -48,4 +48,6 @@
 
 ---
 
-[Changelog](https://github.com/CyberGems/CyberManager/releases) · [Donate](https://github.com/CyberGems/CyberManager#%EF%B8%8F-donate) · [GitHub](https://github.com/CyberGems/CyberManager)
+<a href="https://cybergems.org/donate"><img src="https://img.shields.io/badge/Donate_%C2%B7_Donar-EA4AAA?style=for-the-badge" alt="Donate / Donar" /></a>
+
+[Changelog](https://github.com/CyberGems/CyberManager/releases) · [Donate](https://cybergems.org/donate) · [GitHub](https://github.com/CyberGems/CyberManager)
