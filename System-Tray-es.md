@@ -28,7 +28,7 @@ La información emergente del icono sigue el formato del suite: muestra `CyberMa
 | **Mostrar** / **Ocultar** | Alterna la ventana principal. Junto al elemento se muestra el atajo global. |
 | **Información del sistema...** | Abre la pestaña Información del sistema. Atajo: `Ctrl+I`. |
 | **Actualizar procesos** | Recarga la lista de procesos al momento. Atajo: `F5`. |
-| **Widget flotante** | Fila marcable que muestra u oculta el widget flotante de métricas. Junto a ella se muestra el atajo del widget. |
+| **Widget flotante** | Fila con interruptor que muestra u oculta el widget flotante de métricas. Junto a ella se muestra el atajo del widget. |
 | **Configuración...** | Abre la configuración. |
 | **Ayuda** | Abre el submenú de ayuda descrito abajo. |
 | **Más aplicaciones de CyberGems** | Enumera las demás apps del suite con sus iconos. Se oculta cuando las recomendaciones del suite están desactivadas. |

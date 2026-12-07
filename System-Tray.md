@@ -28,7 +28,7 @@ The icon tooltip follows the suite format: it shows `CyberManager · Alt+Shift+M
 | **Show** / **Hide** | Toggles the main window. The global hotkey is shown next to it. |
 | **System Information...** | Opens the System Information tab. Shortcut: `Ctrl+I`. |
 | **Refresh Processes** | Reloads the process list immediately. Shortcut: `F5`. |
-| **Floating Widget** | Checkable row that shows or hides the floating metrics widget. The widget hotkey is shown next to it. |
+| **Floating Widget** | Row with an on/off switch that shows or hides the floating metrics widget. The widget hotkey is shown next to it. |
 | **Settings...** | Opens settings. |
 | **Help** | Opens the help submenu described below. |
 | **More apps from CyberGems** | Lists the other suite apps with their icons. Hidden when suite recommendations are turned off. |
