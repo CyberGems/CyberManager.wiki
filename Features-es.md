@@ -81,6 +81,7 @@ El modo compacto ofrece un monitor de procesos denso y en vivo para vigilar el c
 Mantén CPU y RAM visibles en una ventana aparte mientras la lista principal está minimizada o detrás de otras aplicaciones.
 
 - Abre o cierra el widget con el atajo global **Alt+Shift+F1** o con el control de widget flotante de la barra principal
+- El mismo interruptor aparece en el menú de la bandeja y en los menús de las tarjetas CPU y RAM, así el estado del widget se lee igual en todos los sitios donde se cambia
 - Arrástralo por su cuerpo para colocarlo o activa **Siempre visible** para mantenerlo sobre las demás ventanas
 - Muestra lecturas en vivo de CPU y RAM con gráficos de historial; el historial de CPU separa tiempo de usuario y de kernel
 - Su LED de disco muestra lecturas en verde, escrituras en rojo y ambas en ámbar. Haz clic en él o pulsa `Ctrl+4` para restaurar la ventana principal y abrir el rendimiento de disco
@@ -227,6 +228,8 @@ Mantén CyberManager visible sobre las demás ventanas:
 - Actívalo en Configuración → General y Apariencia
 - Útil para vigilar los recursos mientras trabajas
 - Desactívalo para volver al comportamiento normal
+
+El widget flotante tiene su propio pin. Mientras está fijado, el widget vuelve al frente si una ventana siempre visible de otra aplicación lo tapa durante más de unos segundos. Las superposiciones breves (notificaciones, menús de bandeja, herramientas de captura) siguen apareciendo encima, y los diálogos propios de CyberManager nunca quedan detrás.
 
 ---
 

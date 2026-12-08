@@ -81,6 +81,7 @@ Compact mode provides a dense live process monitor for keeping an eye on resourc
 Keep CPU and RAM visible in a separate window while the main process list is minimized or behind other applications.
 
 - Open or close the widget with the global **Alt+Shift+F1** shortcut or the floating-widget control in the main toolbar
+- The same on/off switch appears in the tray menu and in the CPU and RAM card menus, so the widget state reads the same everywhere it is toggled
 - Drag it by its body to position it, or enable **Always on top** to keep it above other windows
 - The widget shows live CPU and RAM readings with history graphs; CPU history separates user and kernel time
 - Its disk LED shows reads in green, writes in red, and both in amber. Click it or press `Ctrl+4` to restore the main window and open disk performance
@@ -227,6 +228,8 @@ Keep CyberManager visible above other windows:
 - Toggle in Settings → General & Appearance
 - Useful for monitoring while working
 - Toggle off for normal window behavior
+
+The floating widget keeps its own pin. While it is pinned, the widget returns to the front if another application's always-on-top window covers it for more than a few seconds. Short-lived overlays (notifications, tray menus, capture tools) still appear on top, and CyberManager's own dialogs are never pushed behind.
 
 ---
 
