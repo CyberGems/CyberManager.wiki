@@ -85,7 +85,7 @@ Keep CPU and RAM visible in a separate window while the main process list is min
 - Drag it by its body to position it, or enable **Always on top** to keep it above other windows
 - The widget shows live CPU and RAM readings with history graphs; CPU history separates user and kernel time
 - The **More** button in the widget header opens the same menu as a right click on the widget, so every action is one click away
-- **Compact mode** swaps the elongated sparklines for one usage ring per metric, keeping the values visible in a smaller footprint. Toggle it from the More menu and the choice is remembered
+- **Compact mode** swaps the elongated sparklines for one usage ring per metric, keeping the values visible in a smaller footprint. Toggle it from the More menu or with a double click on the widget, and each display remembers its own choice
 - Its disk LED shows reads in green, writes in red, and both in amber. Click it or press `Ctrl+4` to restore the main window and open disk performance
 - Hover over a metric for details: CPU model and user/kernel percentages, or RAM in-use, available, and total values
 - The window position is remembered and kept within an available monitor after display changes
