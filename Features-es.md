@@ -84,6 +84,8 @@ Mantén CPU y RAM visibles en una ventana aparte mientras la lista principal est
 - El mismo interruptor aparece en el menú de la bandeja y en los menús de las tarjetas CPU y RAM, así el estado del widget se lee igual en todos los sitios donde se cambia
 - Arrástralo por su cuerpo para colocarlo o activa **Siempre visible** para mantenerlo sobre las demás ventanas
 - Muestra lecturas en vivo de CPU y RAM con gráficos de historial; el historial de CPU separa tiempo de usuario y de kernel
+- El botón **Más** de la cabecera del widget abre el mismo menú que el clic derecho sobre el widget, así cada acción queda a un clic
+- El **modo compacto** cambia los minigráficos alargados por un anillo de uso por métrica, manteniendo los valores visibles en menos espacio. Se activa desde el menú Más y la elección se recuerda
 - Su LED de disco muestra lecturas en verde, escrituras en rojo y ambas en ámbar. Haz clic en él o pulsa `Ctrl+4` para restaurar la ventana principal y abrir el rendimiento de disco
 - Pasa el ratón sobre una métrica para ver detalles: modelo de CPU y porcentajes de usuario/kernel, o RAM en uso, disponible y total
 - Se recuerda la posición de la ventana, que se mantiene dentro de un monitor disponible tras cambios de pantalla
