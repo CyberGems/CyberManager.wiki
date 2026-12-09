@@ -8,7 +8,7 @@ La vista **Rendimiento** tiene cinco pestañas: Resumen, CPU, Memoria, Actividad
 
 ## Apertura
 
-Selecciona **Rendimiento** en la navegación principal o pulsa `Ctrl+2`. El comando Información del sistema (`Ctrl+I`) también abre esta vista.
+Selecciona **Rendimiento** en la navegación principal o pulsa `Ctrl+2`.
 
 Pulsa `Ctrl+4`, o haz clic en un LED de actividad de disco de la ventana principal o del widget flotante, para ir directamente a **Discos**. Al abrirlo desde el widget se restaura la ventana principal y se sale del modo Compacto si hace falta.
 

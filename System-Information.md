@@ -8,7 +8,7 @@ The **Performance** view has five tabs: Summary, CPU, Memory, System Activity, a
 
 ## Opening
 
-Select **Performance** in the main navigation or press `Ctrl+2`. The System Information command (`Ctrl+I`) also opens this view.
+Select **Performance** in the main navigation or press `Ctrl+2`.
 
 Press `Ctrl+4`, or click a disk activity LED in the main window or floating widget, to go directly to **Disks**. Opening it from the widget restores the main window and leaves Compact mode when necessary.
 

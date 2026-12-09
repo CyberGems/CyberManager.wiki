@@ -124,7 +124,7 @@ The main window footer displays **real-time CPU and RAM sparkline graphs** along
 The **Performance** view provides hardware and performance metrics across Summary, CPU, Memory, System Activity, and Disks tabs, with histories that move smoothly between samples.
 
 ### Opening
-Select **Performance** in the main navigation, or use `Ctrl+2`. The System Information command (`Ctrl+I`) also opens this view.
+Select **Performance** in the main navigation, or use `Ctrl+2`.
 
 ### Summary Tab
 - CPU and RAM sparkline graphs (large view)

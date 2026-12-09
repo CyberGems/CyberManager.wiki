@@ -124,7 +124,7 @@ El pie de la ventana principal muestra **minigráficos de CPU y RAM en tiempo re
 La vista **Rendimiento** ofrece métricas de hardware y rendimiento en las pestañas Resumen, CPU, Memoria, Actividad del sistema y Discos, con historiales que se mueven con suavidad entre muestras.
 
 ### Apertura
-Selecciona **Rendimiento** en la navegación principal o usa `Ctrl+2`. El comando Información del sistema (`Ctrl+I`) también abre esta vista.
+Selecciona **Rendimiento** en la navegación principal o usa `Ctrl+2`.
 
 ### Pestaña Resumen
 - Minigráficos de CPU y RAM (vista ampliada)

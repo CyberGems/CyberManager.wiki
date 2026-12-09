@@ -6,7 +6,7 @@ Complete reference for all CyberManager keyboard shortcuts.
 
 ---
 
-**Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for the global hotkeys that work from any app, apart from the ones Windows has always used for that action: inside the window, **Ctrl+Shift+C** copies the selection as text, the same habit as copying a file path.
+**Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for the global hotkeys that work from any app, apart from the chords Windows fixes for an action, such as Ctrl+Shift+S for Save As or Ctrl+Shift+Z for Redo. A local action never takes one of those.
 
 ## Global Shortcuts
 
@@ -53,14 +53,13 @@ The action bar shows the selection count, and **End selected ({n})** terminates 
 | **Delete** | End the selected process, or the whole selection |
 | **Shift+Delete** | End the selected process tree |
 | **Ctrl+C** | Copy the selected process path |
-| **Ctrl+Shift+C** | Copy the selected process information |
+| **Ctrl+I** | Copy the selected process information |
 | **Ctrl+F** / **Ctrl+E** | Focus the search box |
 | **F5** | Refresh the process list |
 | **Ctrl+R** | Restart the selected process |
 | **Ctrl+P** | Pause or resume process detection |
 | **Ctrl+N** | Open Run New Task, including recent commands |
 | **Ctrl+G** | Toggle process grouping |
-| **Ctrl+I** | Go to the Performance tab |
 | **Apps** / **Shift+F10** | Open the context menu |
 | **Escape** | Clear search / focus the grid |
 
@@ -81,8 +80,8 @@ The action bar shows the selection count, and **End selected ({n})** terminates 
 | **Alt+M** | Open More with the first item focused; continue with arrow keys |
 | **Alt+U** | Check for updates or open an available update |
 | **Alt+P** | Toggle always on top |
-| **Win+Down** | Minimize the main window (Windows gesture) |
-| **Win+Up** | Maximize or restore (Windows gesture) |
+| **Win+Down** | Restore a maximized window, or minimize it when it is already restored (Windows gesture) |
+| **Win+Up** | Maximize the window (Windows gesture) |
 | **Alt+F4** | Close the app, even when the X is set to minimize to the tray |
 
 Title-bar controls expose their shortcuts in tooltip badges in both layouts. The Run New Task dialog uses **Enter** to run, **Esc** to cancel, and **Down** from the command field to enter its recent-task list.

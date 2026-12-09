@@ -26,7 +26,7 @@ La información emergente del icono sigue el formato del suite: muestra `CyberMa
 | **Cabecera** | `CyberManager <versión>` con el icono de la app, en el color de acento. Al hacer clic se abre la vista Acerca de. |
 | **Aviso de actualización** | Solo aparece cuando la última comprobación encontró una versión nueva. Usa el color de acento y abre la comprobación de actualizaciones. |
 | **Mostrar** / **Ocultar** | Alterna la ventana principal. Junto al elemento se muestra el atajo global. |
-| **Información del sistema...** | Abre la pestaña Información del sistema. Atajo: `Ctrl+I`. |
+| **Información del sistema...** | Abre la pestaña Información del sistema. |
 | **Actualizar procesos** | Recarga la lista de procesos al momento. Atajo: `F5`. |
 | **Widget flotante** | Fila con interruptor que muestra u oculta el widget flotante de métricas. Junto a ella se muestra el atajo del widget. El menú permanece abierto al cambiar el interruptor, así se ve el estado nuevo y puedes volver a cambiarlo sin reabrir el menú. |
 | **Configuración...** | Abre la configuración. |
@@ -62,4 +62,4 @@ La información emergente del icono sigue el formato del suite: muestra `CyberMa
 
 - [Configuración](Settings-es) para el comportamiento de la bandeja, los atajos y las opciones de inicio.
 - [Funciones](Features-es) para el comportamiento de la ventana.
-- [Atajos de teclado](Keyboard-Shortcuts-es) para `Ctrl+I`, `F5` y el atajo global.
+- [Atajos de teclado](Keyboard-Shortcuts-es) para los atajos de procesos, `F5` y el atajo global.

@@ -6,7 +6,7 @@ Referencia completa de todos los atajos de teclado de CyberManager.
 
 ---
 
-**Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos globales que funcionan desde cualquier aplicación, salvo las que Windows usa desde siempre para esa acción: dentro de la ventana, **Ctrl+Mayús+C** copia la selección como texto, la misma costumbre que copiar una ruta de archivo.
+**Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos globales que funcionan desde cualquier aplicación, salvo las que Windows fija para una acción, como Ctrl+Mayús+S para Guardar como o Ctrl+Mayús+Z para Rehacer. Una acción local nunca adopta una de ellas.
 
 ## Atajos globales
 
@@ -53,14 +53,13 @@ La barra de acciones muestra el recuento de la selección y **Finalizar selecci�
 | **Supr** | Finaliza el proceso seleccionado o toda la selección |
 | **Shift+Supr** | Finaliza el árbol del proceso seleccionado |
 | **Ctrl+C** | Copia la ruta del proceso seleccionado |
-| **Ctrl+Shift+C** | Copia la información del proceso seleccionado |
+| **Ctrl+I** | Copia la información del proceso seleccionado |
 | **Ctrl+F** / **Ctrl+E** | Enfoca el cuadro de búsqueda |
 | **F5** | Actualiza la lista de procesos |
 | **Ctrl+R** | Reinicia el proceso seleccionado |
 | **Ctrl+P** | Pausa o reanuda la detección de procesos |
 | **Ctrl+N** | Abre Ejecutar nueva tarea, con los comandos recientes |
 | **Ctrl+G** | Activa o desactiva la agrupación de procesos |
-| **Ctrl+I** | Va a la pestaña Rendimiento |
 | **Apps** / **Shift+F10** | Abre el menú contextual |
 | **Escape** | Borra la búsqueda / enfoca la cuadrícula |
 
@@ -81,8 +80,8 @@ La barra de acciones muestra el recuento de la selección y **Finalizar selecci�
 | **Alt+M** | Abre Más con el primer elemento enfocado; sigue con las flechas |
 | **Alt+U** | Busca actualizaciones o abre una disponible |
 | **Alt+P** | Activa o desactiva «Siempre visible» |
-| **Win+Abajo** | Minimiza la ventana principal (gesto de Windows) |
-| **Win+Arriba** | Maximiza o restaura (gesto de Windows) |
+| **Win+Abajo** | Restaura una ventana maximizada o la minimiza si ya está restaurada (gesto de Windows) |
+| **Win+Arriba** | Maximiza la ventana (gesto de Windows) |
 | **Alt+F4** | Cierra la app, incluso si la X está configurada para minimizar a la bandeja |
 
 Los controles de la barra de título muestran sus atajos en insignias de información emergente en ambos diseños. El diálogo Ejecutar nueva tarea usa **Intro** para ejecutar, **Esc** para cancelar y **Abajo** desde el campo de comando para entrar en su lista de tareas recientes.
