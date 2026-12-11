@@ -23,7 +23,7 @@ La información emergente del icono sigue el formato del suite: muestra `CyberMa
 
 | Elemento | Acción |
 |---|---|
-| **Cabecera** | `CyberManager <versión>` con el icono de la app, en el color de acento. Al hacer clic se abre la vista Acerca de. |
+| **Cabecera** | `CyberManager <versión>` con el icono de la app, en el color de acento. Al hacer clic se abre el diálogo Acerca de. |
 | **Aviso de actualización** | Solo aparece cuando la última comprobación encontró una versión nueva. Usa el color de acento y abre la comprobación de actualizaciones. |
 | **Mostrar** / **Ocultar** | Alterna la ventana principal. Junto al elemento se muestra el atajo global. |
 | **Información del sistema...** | Abre la pestaña Información del sistema. |
@@ -43,7 +43,7 @@ La información emergente del icono sigue el formato del suite: muestra `CyberMa
 | **Historial de cambios** | Abre la lista de versiones. |
 | **Sitio web** | Abre cybergems.org. |
 | **Donar** | Abre la sección de donaciones del repositorio. |
-| **Acerca de CyberManager...** | Abre la vista Acerca de (es una pestaña, no un diálogo). |
+| **Acerca de CyberManager...** | Abre el diálogo Acerca de (un diálogo modal compacto). |
 | **Buscar actualizaciones** | Busca una versión nueva a petición. |
 
 ---

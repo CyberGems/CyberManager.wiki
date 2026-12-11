@@ -23,7 +23,7 @@ The icon tooltip follows the suite format: it shows `CyberManager · Alt+Shift+M
 
 | Item | Action |
 |---|---|
-| **Header** | `CyberManager <version>` with the app icon, in the accent colour. Clicking it opens the About view. |
+| **Header** | `CyberManager <version>` with the app icon, in the accent colour. Clicking it opens the About dialog. |
 | **Update notice** | Only appears when the last completed check found a newer release. It uses the accent colour and opens the update check. |
 | **Show** / **Hide** | Toggles the main window. The global hotkey is shown next to it. |
 | **System Information...** | Opens the System Information tab. |
@@ -43,7 +43,7 @@ The icon tooltip follows the suite format: it shows `CyberManager · Alt+Shift+M
 | **Changelog** | Opens the release list. |
 | **Website** | Opens cybergems.org. |
 | **Donate** | Opens the donation section of the repository. |
-| **About CyberManager...** | Opens the About view (it is a tab, not a dialog). |
+| **About CyberManager...** | Opens the About dialog (a compact modal dialog). |
 | **Check for Update...** | Looks for a new release on demand. |
 
 ---
