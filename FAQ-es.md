@@ -12,7 +12,7 @@ Preguntas generales sobre las funciones, la configuración y la resolución de p
 CyberManager es un administrador de tareas virtualizado, ligero y de gran capacidad. Gracias a su motor nativo NT, ofrece búsqueda instantánea y un modo compacto. La alternativa definitiva al Administrador de tareas de Windows.
 
 ### ¿CyberManager es gratuito?
-Sí. CyberManager es gratuito y de código abierto bajo la licencia GPLv3. Puedes ayudar a que siga siendo gratuito [aquí](https://github.com/CyberGems/CyberManager#%EF%B8%8F-donate).
+Sí. CyberManager es gratuito y de código abierto bajo la licencia GPL-3.0-only. Puedes ayudar a que siga siendo gratuito [aquí](https://github.com/CyberGems/CyberManager#%EF%B8%8F-donate).
 
 ### ¿Sustituye al Administrador de tareas de Windows?
 No. CyberManager funciona junto al Administrador de tareas. Pulsa `Ctrl+Shift+Esc` para el Administrador de tareas y `Alt+Shift+M` para CyberManager.
