@@ -28,6 +28,8 @@ Here you can learn about the functions and detailed usage of CyberManager.
 | **Keyboard Navigation** | Title-bar shortcuts, shortcut badges, and arrow-key navigation in More |
 | **Persistent Update Notices** | Available updates stay visible from the title bar or tray |
 | **System Information** | Detailed hardware topology, memory, and I/O metrics |
+| **Windows Services** | Local services with search, state filters, process links, and confirmed control actions |
+| **GPU Summary** | GPU model and dedicated VRAM sampled only while the Performance view is visible |
 | **Process Control** | End, end tree, restart, suspend, resume, set priority |
 | **Batch Control** | Multi-select and end several processes at once |
 | **Pause Detection** | Freeze the process list while gauges keep updating |
@@ -59,6 +61,7 @@ The full per-app statement, including the list of automatic connections and how 
 ### Core Features
 - [Process Management](Process-Management) — Grid, search, grouping, NT-native engine
 - [Run New Task](Run-New-Task): Open programs and resources, reuse recent commands
+- [Windows Services](Services) — Search, filters, details, and confirmed control actions
 - [Features](Features) — Heatmap, sparklines, themes, tray, hotkey
 - [System Information](System-Information) — Hardware topology, memory, I/O metrics
 - [Settings](Settings) — All configurable options

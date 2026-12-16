@@ -128,11 +128,14 @@ Selecciona **Rendimiento** en la navegación principal o usa `Ctrl+2`.
 
 ### Pestaña Resumen
 - Minigráficos de CPU y RAM (vista ampliada)
+- Tarjeta GPU con modelo, VRAM dedicada, porcentaje de uso y barra del motor
+- Resumen de hardware compartido junto a las pestañas secundarias, con modelo de CPU y capacidad de RAM
 - Totales del sistema: handles, hilos y recuento de procesos
 - Desglose de CPU: total, kernel, usuario
 - Memoria: en uso, disponible, total (GB)
 - Topología de hardware: núcleos, zócalos, procesadores lógicos
-- Subtítulo con el modelo de CPU y la capacidad de RAM
+
+La tarjeta GPU lee identidades DXGI en caché y solo muestrea mientras la pestaña Resumen está visible. Las columnas GPU opcionales se activan en Configuración y se guardan con el resto de preferencias de la lista.
 
 ### Pestaña CPU
 - Minigráfico de historial de CPU a ancho completo

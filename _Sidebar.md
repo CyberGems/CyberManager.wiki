@@ -12,6 +12,7 @@
 # Funciones principales
 - [Gestión de procesos](Process-Management-es)
 - [Ejecutar nueva tarea](Run-New-Task-es)
+- [Servicios de Windows](Services-es)
 - [Funciones](Features-es)
 - [Información del sistema](System-Information-es)
 
@@ -34,6 +35,7 @@
 # Core Features
 - [Process Management](Process-Management)
 - [Run New Task](Run-New-Task)
+- [Windows Services](Services)
 - [Features](Features)
 - [System Information](System-Information)
 

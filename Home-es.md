@@ -28,6 +28,8 @@ Aquí puedes consultar las funciones y el uso detallado de CyberManager.
 | **Navegación con teclado** | Atajos en la barra de título, insignias de atajo y navegación con flechas en Más |
 | **Avisos de actualización persistentes** | Las actualizaciones disponibles siguen visibles desde la barra de título o la bandeja |
 | **Información del sistema** | Topología de hardware, memoria y métricas de E/S detalladas |
+| **Servicios de Windows** | Servicios locales con búsqueda, filtros de estado, vínculos a procesos y acciones confirmadas |
+| **Resumen GPU** | Modelo GPU y VRAM dedicada muestreados solo mientras la vista Rendimiento está visible |
 | **Control de procesos** | Finalizar, finalizar árbol, reiniciar, suspender, reanudar, establecer prioridad |
 | **Control por lotes** | Selección múltiple y finalización de varios procesos a la vez |
 | **Pausa de detección** | Congela la lista de procesos mientras los indicadores siguen actualizándose |
@@ -59,6 +61,7 @@ La declaración completa de la app, con la lista de conexiones automáticas y c�
 ### Funciones principales
 - [Gestión de procesos](Process-Management-es) — Cuadrícula, búsqueda, agrupación y motor nativo NT
 - [Ejecutar nueva tarea](Run-New-Task-es): abre programas y recursos y reutiliza comandos recientes
+- [Servicios de Windows](Services-es) — Búsqueda, filtros, detalles y acciones confirmadas
 - [Funciones](Features-es) — Mapa de calor, minigráficos, temas, bandeja y atajo global
 - [Información del sistema](System-Information-es) — Topología de hardware, memoria y métricas de E/S
 - [Configuración](Settings-es) — Todas las opciones configurables

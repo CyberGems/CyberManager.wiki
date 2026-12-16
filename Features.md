@@ -128,11 +128,14 @@ Select **Performance** in the main navigation, or use `Ctrl+2`.
 
 ### Summary Tab
 - CPU and RAM sparkline graphs (large view)
+- GPU card with model, dedicated VRAM, usage percentage and an engine bar
+- Shared hardware overview beside the sub-tabs, with CPU model and RAM capacity
 - System totals: handles, threads, process count
 - CPU breakdown: total, kernel, user
 - Memory: in-use, available, total (GB)
 - Hardware topology: cores, sockets, logical processors
-- CPU model name and RAM capacity subtitle
+
+The GPU card reads cached DXGI identities and samples only while the Summary tab is visible. Optional GPU columns can be enabled in Settings and are saved with the other list preferences.
 
 ### CPU Tab
 - Full-width CPU history sparkline
