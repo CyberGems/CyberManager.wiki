@@ -8,6 +8,14 @@ La ventana se organiza en cuatro bloques: **General y Apariencia**, **Lista de P
 
 ---
 
+## Buscar ajustes
+
+- El campo de búsqueda de la parte superior sigue visible mientras el contenido se desplaza. Filtra todos los bloques a la vez, incluidos los atajos, las confirmaciones y el restablecimiento de fábrica.
+- La coincidencia ignora los acentos y las mayúsculas y combina las palabras en cualquier orden. Escribe `agrupar aplicacion` para encontrar **Agrupar procesos por aplicación**. La búsqueda lee nombres, descripciones, títulos de sección y etiquetas de opción, nunca valores actuales ni rutas privadas.
+- Mientras hay una consulta activa, solo quedan las filas y tarjetas coincidentes, con un recuento de resultados bajo el campo. Si nada coincide, la vista muestra un mensaje sin resultados y mantiene el campo editable.
+- **Ctrl+F** o **Ctrl+E** enfoca y selecciona el campo de búsqueda. **Esc** borra primero una consulta no vacía y devuelve el foco al campo; con la consulta vacía, **Esc** sale de Configuración y vuelve a la pestaña de origen.
+- Usa el botón de limpiar para recuperar la vista completa. Mientras un campo de atajo está grabando, es dueño de **Ctrl+F**, **Ctrl+E** y **Esc**.
+
 ## General y Apariencia
 
 | Opción | Descripción |

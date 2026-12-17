@@ -100,6 +100,17 @@ Los controles de la barra de título muestran sus atajos en insignias de informa
 
 ---
 
+## Configuración
+
+| Atajo | Acción |
+|---|---|
+| **Ctrl+F** / **Ctrl+E** | Enfoca y selecciona el campo de búsqueda de ajustes salvo que un campo de atajo esté grabando |
+| **Escape** | Borra primero una consulta de búsqueda no vacía o sale de Configuración cuando la consulta está vacía |
+
+- La búsqueda de ajustes filtra todos los bloques en el sitio y sigue el idioma activo de la interfaz. Mientras un campo de atajo está grabando, es dueño de **Ctrl+F**, **Ctrl+E** y **Escape**.
+
+---
+
 ## Personalizar el atajo global
 
 ### Requisitos

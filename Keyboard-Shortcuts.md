@@ -100,6 +100,17 @@ Title-bar controls expose their shortcuts in tooltip badges in both layouts. The
 
 ---
 
+## Settings
+
+| Shortcut | Action |
+|---|---|
+| **Ctrl+F** / **Ctrl+E** | Focus and select the settings search field unless a hotkey recorder owns the keyboard |
+| **Escape** | Clear a non-empty settings search query first, or leave Settings when the query is empty |
+
+- The settings search filters every block in place and follows the active interface language. While a hotkey field is recording, it owns **Ctrl+F**, **Ctrl+E** and **Escape**.
+
+---
+
 ## Customizing the Global Hotkey
 
 ### Requirements

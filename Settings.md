@@ -8,6 +8,14 @@ The window is organized into four blocks: **General & Appearance**, **Process Li
 
 ---
 
+## Searching settings
+
+- The search field at the top stays visible while the content scrolls. It filters every block at once, including hotkeys, confirmations and factory reset.
+- Matching ignores accents and letter case and combines words in any order. Type `group app` to find **Group processes by application**. Search reads names, descriptions, section titles and option labels, never current values or private paths.
+- While a query is active, only matching rows and cards remain, with a result count under the field. When nothing matches, the view shows a no-results message and keeps the field editable.
+- **Ctrl+F** or **Ctrl+E** focuses and selects the search field. **Esc** clears a non-empty query and returns focus to the field; with an empty query, **Esc** leaves Settings for the tab you came from.
+- Use the clear button to return to the complete view. While a hotkey field is recording, it owns **Ctrl+F**, **Ctrl+E** and **Esc**.
+
 ## General & Appearance
 
 | Setting | Description |
