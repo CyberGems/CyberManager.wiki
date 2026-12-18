@@ -10,13 +10,13 @@ This guide covers installing CyberManager, building from source, and running the
 
 | Requirement | Minimum |
 |---|---|
-| **OS** | Windows 10 (64-bit) or later |
-| **Architecture** | x64 or ARM64 |
-| **Runtime** | .NET 10 (included in installer) |
+| **Operating system** | Windows 10 (64-bit) or later |
+| **Architecture** | x64 |
+| **Processor** | Dual-core 2 GHz or equivalent |
+| **Memory** | 2 GB |
 | **Disk space** | ~100 MB |
-| **RAM** | 2 GB |
-
----
+| **Runtime** | .NET 10 Desktop Runtime included |
+| **Privileges** | Standard user after install (installer may request Administrator) |
 
 ## Installation Methods
 

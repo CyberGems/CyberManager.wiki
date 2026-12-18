@@ -10,12 +10,13 @@ Esta guía explica cómo instalar CyberManager, compilarlo desde el código fuen
 
 | Requisito | Mínimo |
 |---|---|
-| **Sistema operativo** | Windows 10 (64 bits) o posterior |
-| **Arquitectura** | x64 o ARM64 |
-| **Runtime** | .NET 10 (incluido en el instalador) |
+| **Sistema operativo** | Windows 10 de 64 bits o posterior |
+| **Arquitectura** | x64 |
+| **Procesador** | Doble núcleo a 2 GHz o equivalente |
+| **Memoria** | 2 GB |
 | **Espacio en disco** | ~100 MB |
-| **RAM** | 2 GB |
-
+| **Entorno de ejecución** | Runtime de escritorio .NET 10 incluido |
+| **Privilegios** | Usuario estándar tras la instalación (el instalador puede pedir Administrador) |
 ---
 
 ## Métodos de instalación
