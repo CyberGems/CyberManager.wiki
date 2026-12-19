@@ -4,6 +4,8 @@
 
 Complete reference for all CyberManager keyboard shortcuts.
 
+Press **Ctrl+/** or choose **Help > Keyboard shortcuts** in the More menu or the tray menu to open the built-in reference sheet. It groups the fixed shortcuts, resolves your current global hotkeys, and includes a search field; **Esc** clears the query first and closes the sheet on the next press.
+
 ---
 
 **Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for the global hotkeys that work from any app, apart from the chords Windows fixes for an action, such as Ctrl+Shift+S for Save As or Ctrl+Shift+Z for Redo. A local action never takes one of those.
@@ -83,6 +85,7 @@ The action bar shows the selection count, and **End selected ({n})** terminates 
 | **Win+Down** | Restore a maximized window, or minimize it when it is already restored (Windows gesture) |
 | **Win+Up** | Maximize the window (Windows gesture) |
 | **Alt+F4** | Close the app, even when the X is set to minimize to the tray |
+| **Ctrl+/** | Open the keyboard shortcuts sheet |
 
 Title-bar controls expose their shortcuts in tooltip badges in both layouts. The Run New Task dialog uses **Enter** to run, **Esc** to cancel, and **Down** from the command field to enter its recent-task list.
 

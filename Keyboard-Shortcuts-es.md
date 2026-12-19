@@ -4,6 +4,8 @@
 
 Referencia completa de todos los atajos de teclado de CyberManager.
 
+Pulsa **Ctrl+/** o elige **Ayuda > Atajos de teclado** en el menú Más o en el menú de la bandeja para abrir la hoja de referencia integrada. Agrupa los atajos fijos, resuelve tus atajos globales actuales e incluye un buscador; **Esc** borra primero la consulta y cierra la hoja en la siguiente pulsación.
+
 ---
 
 **Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos globales que funcionan desde cualquier aplicación, salvo las que Windows fija para una acción, como Ctrl+Mayús+S para Guardar como o Ctrl+Mayús+Z para Rehacer. Una acción local nunca adopta una de ellas.
@@ -83,6 +85,7 @@ La barra de acciones muestra el recuento de la selección y **Finalizar selecci�
 | **Win+Abajo** | Restaura una ventana maximizada o la minimiza si ya está restaurada (gesto de Windows) |
 | **Win+Arriba** | Maximiza la ventana (gesto de Windows) |
 | **Alt+F4** | Cierra la app, incluso si la X está configurada para minimizar a la bandeja |
+| **Ctrl+/** | Abre la hoja de atajos de teclado |
 
 Los controles de la barra de título muestran sus atajos en insignias de información emergente en ambos diseños. El diálogo Ejecutar nueva tarea usa **Intro** para ejecutar, **Esc** para cancelar y **Abajo** desde el campo de comando para entrar en su lista de tareas recientes.
 
