@@ -72,6 +72,7 @@ Compact mode provides a dense live process monitor for keeping an eye on resourc
 - Includes CPU/RAM tooltips and resource heatmaps
 - Supports pinning, context actions, search, recent-search history, and column resizing
 - Includes the pause detection control, the More menu, and the column visibility menu
+- Includes the row text size zoom slider in the footer, shared with Full mode
 - Shares the heavy-process filter, batch selection, and remembered sorting with Full mode
 
 ---

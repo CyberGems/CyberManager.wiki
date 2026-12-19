@@ -41,6 +41,12 @@ Newly spawned processes appear with a soft animated emerald fade highlight, whil
 - The Process column sorts by the friendly name shown, case-insensitively
 - The sorted column and direction are remembered across restarts
 
+### Row Text Size
+- The magnifier slider in the footer scales process row text from 11px to 17px
+- Full and compact modes share the same size, and the fixed-width numeric columns scale with it so values never clip
+- In compact mode the slider sits in the footer beside the status text; the right-click hint hides when the window is too narrow for both
+- The chosen size is remembered across restarts
+
 ### Real-Time Refresh
 - Configurable refresh interval (default: 800ms)
 - Delta-based CPU calculation

@@ -72,6 +72,7 @@ El modo compacto ofrece un monitor de procesos denso y en vivo para vigilar el c
 - Incluye información emergente de CPU/RAM y mapas de calor de recursos
 - Admite fijar, acciones contextuales, búsqueda, historial de búsquedas recientes y ajuste del ancho de columnas
 - Incluye el control de pausa de detección, el menú Más y el menú de visibilidad de columnas
+- Incluye el deslizador de zoom del texto de filas en el pie, compartido con el modo Completo
 - Comparte con el modo Completo el filtro de procesos pesados, la selección por lotes y el orden recordado
 
 ---

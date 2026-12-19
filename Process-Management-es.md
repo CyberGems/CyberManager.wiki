@@ -41,6 +41,12 @@ Los procesos recién creados aparecen con un suave fundido esmeralda animado, mi
 - La columna Proceso ordena por el nombre descriptivo mostrado, sin distinguir mayúsculas
 - Se recuerdan la columna ordenada y la dirección entre reinicios
 
+### Tamaño del texto de filas
+- El deslizador con lupa del pie ajusta el texto de las filas entre 11px y 17px
+- Los modos Completo y Compacto comparten el mismo tamaño, y las columnas numéricas de ancho fijo escalan con él para que los valores no se recorten
+- En modo Compacto el deslizador queda en el pie junto al estado; la ayuda de clic derecho se oculta cuando la ventana es demasiado estrecha para ambos
+- El tamaño elegido se recuerda entre reinicios
+
 ### Actualización en tiempo real
 - Intervalo de actualización configurable (por defecto: 800 ms)
 - Cálculo de CPU basado en deltas
