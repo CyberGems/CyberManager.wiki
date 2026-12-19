@@ -32,7 +32,7 @@ Aquí puedes consultar las funciones y el uso detallado de CyberManager.
 | **Resumen GPU** | Modelo GPU y VRAM dedicada muestreados solo mientras la vista Rendimiento está visible |
 | **Control de procesos** | Finalizar, finalizar árbol, reiniciar, suspender, reanudar, establecer prioridad |
 | **Control por lotes** | Selección múltiple y finalización de varios procesos a la vez |
-| **Pausa de detección** | Congela la lista de procesos mientras los indicadores siguen actualizándose |
+| **Pausar monitoreo** | Pausa la lista de procesos mientras los indicadores siguen actualizándose |
 | **Menú de columnas** | Muestra u oculta columnas; se recuerdan el orden y la disposición |
 | **Mapa de calor de recursos** | Tinte térmico adaptable de CPU/RAM |
 | **Instancia única** | Al abrirlo de nuevo se restaura la ventana existente en la misma sesión |

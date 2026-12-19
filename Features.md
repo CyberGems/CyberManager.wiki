@@ -43,13 +43,13 @@ Restarting relaunches a process from its executable path:
 
 ---
 
-## Pause Detection
+## Pause Monitoring
 
-Pause detection freezes the process list snapshot while keeping the rest of the interface live:
+Pause monitoring holds the process list snapshot while keeping the rest of the interface live:
 
 - The list keeps its last snapshot, so you can inspect rows that would otherwise disappear or reorder
 - CPU and RAM sampling continues, so the gauges, totals, and sparklines keep updating
-- The toolbar button shows a play icon and an accent highlight while paused, and the footer reports that detection is paused
+- The toolbar button shows a play icon and an accent highlight while paused, and the footer reports that monitoring is paused
 - Toggle it with `Ctrl+P`
 
 ---

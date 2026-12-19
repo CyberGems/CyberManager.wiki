@@ -33,7 +33,7 @@ The window is organized into four blocks: **General & Appearance**, **Process Li
 | **Group processes by application** | Groups multiple instances under an expandable header; on by default |
 | **Dim suspended processes** | Draws suspended or power-throttled processes with lower opacity; on by default |
 | **Highlight new processes** | Briefly flashes processes that enter the system; on by default |
-| **Hide system processes** | Hides Windows kernel tasks, drivers and images inside the Windows folder, leaving your own applications; off by default. The main-window footer toggle controls the same preference |
+| **Hide system processes** | Hides Windows kernel tasks, drivers and images inside the Windows folder, leaving your own applications; off by default. The main-window action bar toggle (or `Ctrl+H`) controls the same preference |
 
 ---
 

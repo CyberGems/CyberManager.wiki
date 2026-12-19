@@ -59,9 +59,10 @@ The action bar shows the selection count, and **End selected ({n})** terminates 
 | **Ctrl+F** / **Ctrl+E** | Focus the search box |
 | **F5** | Refresh the process list |
 | **Ctrl+R** | Restart the selected process |
-| **Ctrl+P** | Pause or resume process detection |
+| **Ctrl+P** | Pause or resume process monitoring |
 | **Ctrl+N** | Open Run New Task, including recent commands |
 | **Ctrl+G** | Toggle process grouping |
+| **Ctrl+H** | Toggle hiding system processes |
 | **Apps** / **Shift+F10** | Open the context menu |
 | **Escape** | Clear search / focus the grid |
 

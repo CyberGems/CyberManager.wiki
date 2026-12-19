@@ -32,7 +32,7 @@ Here you can learn about the functions and detailed usage of CyberManager.
 | **GPU Summary** | GPU model and dedicated VRAM sampled only while the Performance view is visible |
 | **Process Control** | End, end tree, restart, suspend, resume, set priority |
 | **Batch Control** | Multi-select and end several processes at once |
-| **Pause Detection** | Freeze the process list while gauges keep updating |
+| **Pause Monitoring** | Pause the process list while gauges keep updating |
 | **Column Menu** | Show or hide columns; sorting and layout are remembered |
 | **Resource Heatmap** | Adaptive CPU/RAM thermal tinting |
 | **Single Instance** | Launching again restores the existing window in the same session |

@@ -114,7 +114,7 @@ Una herramienta falla, pero prefieres reiniciarla a cerrarla y volver a buscar s
 2. CyberManager abre primero una copia nueva y después cierra la antigua.
 3. Si es una aplicación de la Store, verás un mensaje claro en lugar de un error de acceso críptico.
 
-Consejo: usa la pausa de detección (`Ctrl+P`) si necesitas examinar una fila que no deja de reordenarse.
+Consejo: usa la pausa del monitoreo (`Ctrl+P`) si necesitas examinar una fila que no deja de reordenarse.
 
 Más información: [Gestión de procesos](Process-Management-es)
 

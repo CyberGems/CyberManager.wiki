@@ -43,13 +43,13 @@ Reiniciar vuelve a lanzar un proceso desde la ruta de su ejecutable:
 
 ---
 
-## Pausa de detección
+## Pausar monitoreo
 
-La pausa de detección congela la instantánea de la lista de procesos mientras el resto de la interfaz sigue viva:
+Pausar el monitoreo detiene la instantánea de la lista de procesos mientras el resto de la interfaz sigue viva:
 
 - La lista conserva su última instantánea, para que puedas examinar filas que de otro modo desaparecerían o cambiarían de orden
 - El muestreo de CPU y RAM continúa, así que los indicadores, totales y minigráficos siguen actualizándose
-- El botón de la barra muestra un icono de reproducción y un acento mientras está en pausa, y el pie indica que la detección está pausada
+- El botón de la barra muestra un icono de reproducción y un acento mientras está en pausa, y el pie indica que el monitoreo está en pausa
 - Se alterna con `Ctrl+P`
 
 ---

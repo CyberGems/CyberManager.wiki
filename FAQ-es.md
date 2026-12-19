@@ -42,11 +42,11 @@ Sí. Haz clic en el botón + junto a las acciones de proceso o pulsa `Ctrl+N`. E
 ### ¿Funciona escribir solo explorer.exe?
 Sí. Windows resuelve los nombres de ejecutable simples mediante sus ubicaciones de búsqueda de ejecutables y las App Paths registradas. Los programas fuera de esas ubicaciones necesitan la ruta completa o Examinar. Entrecomilla las rutas con espacios.
 
-### ¿Qué hace la «pausa de detección»?
-Congela la instantánea de la lista de procesos mientras el resto de la interfaz sigue viva: la lista se queda como está, pero el muestreo de CPU y RAM continúa para que los indicadores, totales y minigráficos sigan actualizándose. Se alterna con `Ctrl+P` o con el botón de la barra.
+### ¿Qué hace «pausar monitoreo de procesos»?
+Detiene la instantánea de la lista de procesos mientras el resto de la interfaz sigue viva: la lista se queda como está, pero el muestreo de CPU y RAM continúa para que los indicadores, totales y minigráficos sigan actualizándose. Se alterna con `Ctrl+P` o con el botón de la barra.
 
 ### ¿Cómo oculto los procesos del sistema de Windows?
-Activa **Ocultar procesos del sistema** en el pie o en Configuración → Lista de Procesos. Se filtran las tareas de kernel, las imágenes de controladores y todo lo que se ejecuta desde el directorio de Windows, mientras el shell del escritorio sigue visible.
+Activa **Ocultar procesos del sistema** en la barra de acciones (o pulsa `Ctrl+H`) o en Configuración → Lista de Procesos. Se filtran las tareas de kernel, las imágenes de controladores y todo lo que se ejecuta desde el directorio de Windows, mientras el shell del escritorio sigue visible.
 
 ### ¿Cómo elijo qué columnas se muestran?
 Haz clic derecho en cualquier cabecera de columna, o en la franja vacía tras la última, y usa la lista de selección. Las columnas ocultas se recuerdan entre reinicios y la última columna visible no se puede ocultar.

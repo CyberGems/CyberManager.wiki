@@ -33,7 +33,7 @@ La ventana se organiza en cuatro bloques: **General y Apariencia**, **Lista de P
 | **Agrupar procesos por aplicación** | Agrupa varias instancias bajo un encabezado expandible; activado por defecto |
 | **Atenuar procesos suspendidos** | Dibuja con menor opacidad los procesos suspendidos o en ahorro de energía; activado por defecto |
 | **Resaltar procesos nuevos** | Destella brevemente los procesos que entran al sistema; activado por defecto |
-| **Ocultar procesos del sistema** | Oculta tareas del kernel, controladores e imágenes dentro de la carpeta Windows y deja tus aplicaciones; desactivado por defecto. El interruptor del pie de la ventana principal controla la misma preferencia |
+| **Ocultar procesos del sistema** | Oculta tareas del kernel, controladores e imágenes dentro de la carpeta Windows y deja tus aplicaciones; desactivado por defecto. El interruptor de la barra de acciones de la ventana principal (o `Ctrl+H`) controla la misma preferencia |
 
 ---
 

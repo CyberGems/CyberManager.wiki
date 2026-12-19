@@ -45,7 +45,7 @@ Newly spawned processes appear with a soft animated emerald fade highlight, whil
 - Configurable refresh interval (default: 800ms)
 - Delta-based CPU calculation
 - Differential snapshots for instant updates
-- **Pause detection** (`Ctrl+P`) freezes the process list snapshot while system gauges, totals, and sparklines keep updating
+- **Pause monitoring** (`Ctrl+P`) holds the process list snapshot while system gauges, totals, and sparklines keep updating
 
 ---
 
@@ -80,7 +80,7 @@ Available via chip buttons in Full mode and through a dedicated dropdown in Comp
 - Respects process grouping and updates as live metrics change
 
 ### Hide System Processes
-- A toggle in the footer and in Settings filters out Windows system processes
+- A toggle in the action bar (or `Ctrl+H`) and in Settings filters out Windows system processes
 - System processes are kernel tasks, driver images with no executable path, and anything running from the Windows directory
 - The desktop shell (`explorer.exe`) stays visible, because it is also a usable window
 - Disabled by default

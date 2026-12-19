@@ -45,7 +45,7 @@ Los procesos recién creados aparecen con un suave fundido esmeralda animado, mi
 - Intervalo de actualización configurable (por defecto: 800 ms)
 - Cálculo de CPU basado en deltas
 - Instantáneas diferenciales para actualizaciones instantáneas
-- **Pausa de detección** (`Ctrl+P`) congela la instantánea de la lista de procesos mientras los indicadores del sistema, totales y minigráficos siguen actualizándose
+- **Pausar monitoreo** (`Ctrl+P`) detiene la instantánea de la lista de procesos mientras los indicadores del sistema, totales y minigráficos siguen actualizándose
 
 ---
 
@@ -80,7 +80,7 @@ Disponible con botones de chip en modo Completo y mediante un desplegable espec�
 - Respeta la agrupación de procesos y se actualiza con las métricas en vivo
 
 ### Ocultar procesos del sistema
-- Un interruptor en el pie y en Configuración filtra los procesos del sistema de Windows
+- Un interruptor en la barra de acciones (o `Ctrl+H`) y en Configuración filtra los procesos del sistema de Windows
 - Se consideran procesos del sistema las tareas de kernel, las imágenes de controladores sin ruta ejecutable y todo lo que se ejecuta desde el directorio de Windows
 - El shell del escritorio (`explorer.exe`) sigue visible, porque también es una ventana utilizable
 - Desactivado por defecto

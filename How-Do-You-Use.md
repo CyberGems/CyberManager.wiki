@@ -114,7 +114,7 @@ A tool is misbehaving but you would rather restart it than close it and hunt for
 2. CyberManager launches a fresh copy first, then closes the old one.
 3. If the app is a Store app, you get a clear message instead of a cryptic access error.
 
-Tip: use pause detection (`Ctrl+P`) if you need to inspect a row that keeps reordering while you look at it.
+Tip: use pause monitoring (`Ctrl+P`) if you need to inspect a row that keeps reordering while you look at it.
 
 Learn more: [Process Management](Process-Management)
 

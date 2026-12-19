@@ -59,9 +59,10 @@ La barra de acciones muestra el recuento de la selección y **Finalizar selecci�
 | **Ctrl+F** / **Ctrl+E** | Enfoca el cuadro de búsqueda |
 | **F5** | Actualiza la lista de procesos |
 | **Ctrl+R** | Reinicia el proceso seleccionado |
-| **Ctrl+P** | Pausa o reanuda la detección de procesos |
+| **Ctrl+P** | Pausa o reanuda el monitoreo de procesos |
 | **Ctrl+N** | Abre Ejecutar nueva tarea, con los comandos recientes |
 | **Ctrl+G** | Activa o desactiva la agrupación de procesos |
+| **Ctrl+H** | Activa o desactiva la ocultación de procesos del sistema |
 | **Apps** / **Shift+F10** | Abre el menú contextual |
 | **Escape** | Borra la búsqueda / enfoca la cuadrícula |
 

@@ -42,11 +42,11 @@ Yes. Click the plus button beside the process actions or press `Ctrl+N`. The dia
 ### Does typing only explorer.exe work?
 Yes. Windows resolves simple executable names through its executable search locations and registered App Paths. Programs outside those locations need their full path or Browse. Quote paths containing spaces.
 
-### What does "pause detection" do?
-It freezes the process list snapshot while keeping the rest of the interface live: the list stays as it is, but CPU and RAM sampling continues so the gauges, totals, and sparklines keep updating. Toggle it with `Ctrl+P` or the toolbar button.
+### What does "pause process monitoring" do?
+It holds the process list snapshot while keeping the rest of the interface live: the list stays as it is, but CPU and RAM sampling continues so the gauges, totals, and sparklines keep updating. Toggle it with `Ctrl+P` or the toolbar button.
 
 ### How do I hide Windows system processes?
-Enable **Hide system processes** in the footer or in Settings → Process List. Kernel tasks, driver images, and anything running from the Windows directory are filtered out, while the desktop shell stays visible.
+Enable **Hide system processes** from the action bar (or press `Ctrl+H`) or in Settings → Process List. Kernel tasks, driver images, and anything running from the Windows directory are filtered out, while the desktop shell stays visible.
 
 ### How do I choose which columns are shown?
 Right-click any column header, or the empty strip after the last header, and use the checklist. Hidden columns are remembered across restarts, and the last visible column cannot be hidden.
