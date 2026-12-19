@@ -85,6 +85,8 @@ iscc CyberManager.iss
 
 CyberManager puede abrirse automáticamente al iniciar sesión:
 
+El instalador ofrece **Ejecutar CyberManager al iniciar Windows**, desmarcada por defecto en instalaciones nuevas; las actualizaciones conservan tu elección anterior. Las instalaciones silenciosas no abren la aplicación.
+
 ### Activar o desactivar
 - **Configuración** → General y Apariencia → **Iniciar con Windows**
 - La tarea programada se llama **CyberManager** en el Programador de tareas de Windows y usa los privilegios más altos disponibles

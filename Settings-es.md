@@ -51,7 +51,7 @@ La monitorización de disco mantiene su propio intervalo fijo de 500 ms y no sig
 
 | Opción | Descripción |
 |---|---|
-| **Iniciar con Windows** | Ejecuta CyberManager al iniciar sesión; activado por defecto |
+| **Iniciar con Windows** | Ejecuta CyberManager al iniciar sesión; refleja el registro de inicio real de Windows y está desactivado por defecto en instalaciones nuevas |
 | **Enviar a la bandeja al minimizar** | Al minimizar, oculta la ventana de la barra de tareas y la deja en la bandeja; desactivado por defecto |
 | **Enviar a la bandeja al cerrar** | Al cerrar, la aplicación sigue activa en la bandeja; activado por defecto |
 | **Siempre visible** | Mantiene la ventana de CyberManager sobre otras aplicaciones; desactivado por defecto |

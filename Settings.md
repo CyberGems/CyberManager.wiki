@@ -51,7 +51,7 @@ Disk monitoring keeps its own fixed 500 ms interval and does not follow this set
 
 | Setting | Description |
 |---|---|
-| **Start with Windows** | Launch CyberManager when you sign in; on by default |
+| **Start with Windows** | Launch CyberManager when you sign in; mirrors the actual Windows startup registration and is off by default on fresh installs |
 | **Send to notification area when minimizing** | Minimizing hides the window from the taskbar and leaves it in the tray; off by default |
 | **Send to notification area when closing** | Closing keeps the application running in the tray; on by default |
 | **Always on top** | Keeps the CyberManager window above other applications; off by default |

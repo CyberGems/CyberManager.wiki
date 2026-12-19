@@ -84,6 +84,8 @@ iscc CyberManager.iss
 
 CyberManager can launch automatically when you sign in:
 
+The installer offers **Run CyberManager when Windows starts**, unchecked by default for fresh installs; updates preserve your previous choice. Silent installs do not launch the app.
+
 ### Enable/Disable
 - **Settings** → General & Appearance → **Start with Windows**
 - The scheduled task is named **CyberManager** in Windows Task Scheduler; it uses the highest available privileges
