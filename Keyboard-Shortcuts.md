@@ -6,6 +6,8 @@ Complete reference for all CyberManager keyboard shortcuts.
 
 Press **Ctrl+/** or choose **Help > Keyboard shortcuts** in the More menu or the tray menu to open the built-in reference sheet. It groups the fixed shortcuts, resolves your current global hotkeys, and includes a search field; **Esc** clears the query first and closes the sheet on the next press.
 
+![Keyboard shortcuts sheet with grouped shortcuts, global hotkeys and a search field](images/wiki-shortcuts-modal-en.png)
+
 ---
 
 **Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for the global hotkeys that work from any app, apart from the chords Windows fixes for an action, such as Ctrl+Shift+S for Save As or Ctrl+Shift+Z for Redo. A local action never takes one of those.

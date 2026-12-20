@@ -6,6 +6,8 @@ Referencia completa de todos los atajos de teclado de CyberManager.
 
 Pulsa **Ctrl+/** o elige **Ayuda > Atajos de teclado** en el menú Más o en el menú de la bandeja para abrir la hoja de referencia integrada. Agrupa los atajos fijos, resuelve tus atajos globales actuales e incluye un buscador; **Esc** borra primero la consulta y cierra la hoja en la siguiente pulsación.
 
+![Hoja de atajos de teclado con atajos agrupados, atajos globales y buscador](images/wiki-shortcuts-modal-es.png)
+
 ---
 
 **Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos globales que funcionan desde cualquier aplicación, salvo las que Windows fija para una acción, como Ctrl+Mayús+S para Guardar como o Ctrl+Mayús+Z para Rehacer. Una acción local nunca adopta una de ellas.
