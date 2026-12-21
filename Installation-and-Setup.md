@@ -48,6 +48,18 @@ To continue:
 
 ---
 
+## First run
+
+On the first launch, CyberManager opens a three-step welcome guide:
+
+1. **Welcome**: choose the interface language, one of the three themes and an accent tint
+2. **Behavior**: choose the refresh rate (Fast 500 ms, Normal 800 ms or Slow 2000 ms), keep monitoring in the notification area when closing and group processes by application
+3. **Ready**: quick tips for the global shortcut (`Alt+Shift+M`), compact mode (`Ctrl+M`), the floating widget (`Alt+Shift+F1`) and the tray controls
+
+Use **Skip** or `Esc` to finish early; existing profiles skip the guide automatically. Every choice can be changed later in Settings. To reopen the guide, use **Settings → General & Appearance → Welcome guide → Show welcome guide**.
+
+---
+
 ## Building from Source
 
 ### Prerequisites
