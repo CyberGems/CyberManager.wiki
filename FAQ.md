@@ -99,7 +99,7 @@ The integrated Performance view has five tabs: Summary, CPU, Memory, System Acti
 Green indicates reads, red indicates writes, and amber indicates both during the latest 500 ms sample. Click an LED in either window layout or the floating widget, or press `Ctrl+4`, to open Disks. Choose combined metrics or one physical disk in its selector.
 
 ### Can I change the theme?
-Yes. Go to Settings → General & Appearance → Application Theme. Choose from CyberManager, Gray, or Light.
+Yes. Open Settings → General & Appearance → Interface Theme to choose CyberManager, Gray or Light, then pick any of the ten accent tints right below. Both apply instantly without restarting.
 
 ### How do I minimize to tray?
 Minimizing and closing are configured separately in Settings → General & Appearance. **Send to notification area when minimizing** is off by default, so minimizing keeps a taskbar button, while **Send to notification area when closing** is on by default.

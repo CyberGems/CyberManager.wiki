@@ -82,7 +82,7 @@ Más información: [Funciones](Features-es), [Configuración](Settings-es)
 
 Acabas de instalarlo y lo quieres más discreto o más legible.
 
-1. Prueba los temas disponibles hasta dar con uno que encaje con tu escritorio.
+1. Prueba los tres temas y los diez tintes de acento hasta dar con uno que encaje con tu escritorio.
 2. Activa o desactiva el mapa de calor según te gusten las pistas de color.
 3. Ajusta el intervalo de actualización: más rápido para cazar procesos en vivo, más lento para una vigilancia tranquila.
 

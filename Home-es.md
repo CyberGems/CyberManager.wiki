@@ -35,6 +35,7 @@ Aquí puedes consultar las funciones y el uso detallado de CyberManager.
 | **Pausar monitoreo** | Pausa la lista de procesos mientras los indicadores siguen actualizándose |
 | **Menú de columnas** | Muestra u oculta columnas; se recuerdan el orden y la disposición |
 | **Mapa de calor de recursos** | Tinte térmico adaptable de CPU/RAM |
+| **Apariencia** | 3 temas y 10 tintes de acento en una tarjeta Apariencia con vistas previas en vivo |
 | **Instancia única** | Al abrirlo de nuevo se restaura la ventana existente en la misma sesión |
 | **Idiomas** | Interfaz en inglés, español, alemán, francés, italiano y portugués (Brasil) |
 

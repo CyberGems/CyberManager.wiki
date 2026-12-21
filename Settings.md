@@ -20,8 +20,10 @@ The window is organized into four blocks: **General & Appearance**, **Process Li
 
 | Setting | Description |
 |---|---|
-| **Language** | Español (Spanish) or English |
-| **Application Theme** | **CyberManager — Obsidian & Neon Cyan**, **Gray — Charcoal & Indigo** or **Light — Slate & Royal Blue** theme cards; applied instantly without restarting |
+| **Language** | English, Español, Deutsch, Français, Italiano or Português (Brasil); switches the interface immediately without restarting |
+| **Interface Theme** | One **Appearance** card holds the **CyberManager — Obsidian & Neon Cyan**, **Gray** and **Light — Slate & Cyan** theme previews, which follow the active accent tint; applied instantly without restarting |
+| **Theme accent color** | Ten accent tints: Cyan (default), Blue, Violet, Pink, Rose, Red, Coral, Amber, Green or Silver; recolors highlights, pills and controls across all three themes. Silver gives a neutral gray accent |
+| **Welcome guide** | **Show welcome guide** replays the three-step first-run setup for language and appearance, refresh rate, tray behavior and process grouping |
 
 ---
 
@@ -72,6 +74,7 @@ These values have no control in Settings, but they are saved so the grid returns
 | **Search history** | The 10 most recent non-empty searches |
 | **Task history** | The last 20 successful open requests, removable one by one or all at once from Run New Task |
 | **Suppressed confirmations** | Choices you asked the app to remember, such as the close action |
+| **Row text size** | The 11 to 17 px row text size shared by Full and Compact modes, adjusted from their footer sliders |
 
 ---
 
@@ -95,6 +98,6 @@ Closing the window (the X button, `Alt+F4` or the compact close button) asks whe
 
 ## Reset settings
 
-**Restore factory settings** at the bottom of the window restores the language, theme, refresh rate, process-list toggles, sorting, search and task histories, suppressed confirmations, tray behaviour, window geometry and both global shortcuts. Saved hidden columns are left untouched.
+**Restore factory settings** at the bottom of the window restores the language, theme, accent tint, row text size, refresh rate, process-list toggles, sorting, search and task histories, suppressed confirmations, tray behaviour, window geometry and both global shortcuts. Saved hidden columns are left untouched.
 
 > ⚠️ This clears the configurable preferences. Export first if you need them.

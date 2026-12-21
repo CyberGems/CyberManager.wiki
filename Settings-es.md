@@ -20,8 +20,10 @@ La ventana se organiza en cuatro bloques: **General y Apariencia**, **Lista de P
 
 | Opción | Descripción |
 |---|---|
-| **Idioma** | Español (Spanish) o English |
-| **Tema de la aplicación** | Tarjetas **CyberManager**, **Gris — Carbón e Índigo** o **Claro — Pizarra y Azul Real**; se aplica al instante sin reiniciar |
+| **Idioma** | English, Español, Deutsch, Français, Italiano o Português (Brasil); cambia la interfaz al instante sin reiniciar |
+| **Tema de la interfaz** | Una tarjeta **Apariencia** reúne las vistas previas **CyberManager — Obsidiana y Cyan Neón**, **Gris** y **Claro — Pizarra y cian**, que siguen el tinte de acento activo; se aplica al instante sin reiniciar |
+| **Color de acento del tema** | Diez tintes de acento: Cian (predeterminado), Azul, Violeta, Fucsia, Rosa, Rojo, Coral, Ámbar, Verde o Plata; recolorea resaltados, píldoras y controles en los tres temas. Plata ofrece un acento gris neutro |
+| **Guía de bienvenida** | **Mostrar guía de bienvenida** repite la configuración inicial de tres pasos para idioma y apariencia, frecuencia de actualización, comportamiento de la bandeja y agrupación de procesos |
 
 ---
 
@@ -72,6 +74,7 @@ Estos valores no tienen control en Configuración, pero se guardan para que la c
 | **Historial de búsqueda** | Las 10 búsquedas no vacías más recientes |
 | **Historial de tareas** | Las últimas 20 peticiones de apertura correctas, eliminables una a una o todas desde Ejecutar nueva tarea |
 | **Confirmaciones suprimidas** | Decisiones que pediste recordar, como la acción al cerrar |
+| **Tamaño del texto de filas** | El tamaño de 11 a 17 px compartido por los modos Completo y Compacto, ajustado desde los deslizadores de sus pies |
 
 ---
 
@@ -95,6 +98,6 @@ Al cerrar la ventana (botón X, `Alt+F4` o el botón de cierre compacto) se preg
 
 ## Restablecer la configuración
 
-**Restaurar ajustes de fábrica**, al pie de la ventana, recupera el idioma, el tema, la frecuencia de actualización, los interruptores de la lista de procesos, la ordenación, los historiales de búsqueda y tareas, las confirmaciones suprimidas, el comportamiento de la bandeja, la geometría de las ventanas y ambos atajos globales. Las columnas ocultas guardadas no se tocan.
+**Restaurar ajustes de fábrica**, al pie de la ventana, recupera el idioma, el tema, el tinte de acento, el tamaño del texto de filas, la frecuencia de actualización, los interruptores de la lista de procesos, la ordenación, los historiales de búsqueda y tareas, las confirmaciones suprimidas, el comportamiento de la bandeja, la geometría de las ventanas y ambos atajos globales. Las columnas ocultas guardadas no se tocan.
 
 > ⚠️ Esto borra las preferencias configurables. Exporta antes si las necesitas.

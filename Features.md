@@ -190,16 +190,17 @@ Adaptive thermal tinting shows resource usage at a glance:
 ### Available Themes
 | Theme | Description |
 |---|---|
-| **CyberManager** | Obsidian & Neon Cyan (default) |
-| **Gray** | Charcoal & Indigo |
-| **Light** | Slate & Royal Blue |
+| **CyberManager** | Obsidian dark face with a neon cyan signature (default) |
+| **Gray** | Neutral charcoal face |
+| **Light** | Cyan-tinted slate, never pure white |
 
 ### Theme Features
-- Dynamic resource theming
-- Custom accent colors
+- One **Appearance** card in Settings holds the three theme previews and ten accent tint swatches
+- Accent tints: Cyan (default), Blue, Violet, Pink, Rose, Red, Coral, Amber, Green and Silver
+- Theme previews follow the selected accent tint; Silver gives a neutral gray accent and Red uses a deep fill with a white label
+- Dynamic resource theming with instant switching, no restart
 - Animated toggle switches
-- Frameless window with DWM rounded corners
-- Mica/Acrylic background effects
+- Opaque frameless window with DWM rounded corners and acrylic context menus and popups
 
 ---
 

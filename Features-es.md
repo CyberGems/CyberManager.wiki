@@ -190,16 +190,17 @@ Un tinte térmico adaptable muestra el consumo de recursos de un vistazo:
 ### Temas disponibles
 | Tema | Descripción |
 |---|---|
-| **CyberManager** | Obsidiana y Cyan Neón (predeterminado) |
-| **Gris** | Carbón e índigo |
-| **Claro** | Pizarra y azul real |
+| **CyberManager** | Superficie oscura obsidiana con sello cian neón (predeterminado) |
+| **Gris** | Superficie de carbón neutro |
+| **Claro** | Pizarra clara con tinte cian, nunca blanco puro |
 
 ### Funciones de los temas
-- Tematización dinámica de recursos
-- Colores de acento personalizados
+- Una tarjeta **Apariencia** en Configuración reúne las tres vistas previas de tema y diez muestras de tinte de acento
+- Tintes de acento: Cian (predeterminado), Azul, Violeta, Fucsia, Rosa, Rojo, Coral, Ámbar, Verde y Plata
+- Las vistas previas de tema siguen el tinte de acento seleccionado; Plata ofrece un acento gris neutro y Rojo usa un relleno profundo con etiqueta blanca
+- Tematización dinámica de recursos con cambio instantáneo, sin reiniciar
 - Interruptores animados
-- Ventana sin marco con esquinas redondeadas DWM
-- Efectos de fondo Mica/Acrylic
+- Ventana opaca sin marco con esquinas redondeadas DWM y menús contextuales y popups acrílicos
 
 ---
 

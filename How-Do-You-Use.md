@@ -82,7 +82,7 @@ Learn more: [Features](Features), [Settings](Settings)
 
 You just installed it and want it calmer or more readable.
 
-1. Try the available themes until one fits your desktop.
+1. Try the three themes and ten accent tints until one fits your desktop.
 2. Toggle the heatmap on or off depending on whether you like color cues.
 3. Adjust the refresh interval: faster for live hunting, slower for quiet monitoring.
 

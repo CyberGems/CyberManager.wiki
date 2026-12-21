@@ -6,13 +6,15 @@ CyberManager can display its interface in several languages. This page explains 
 
 The suite target is English, Spanish, German, French, Italian and Portuguese (Brazil). English is the reference locale and the fallback. Every app with a language catalog ships all six.
 
+German, French, Italian and Brazilian Portuguese have no native reviewer on record yet, so their wording is unverified by a native speaker.
+
 ---
 
 ## Change the interface language
 
 1. Open **Settings** in CyberManager.
 2. Select **Language** and choose the language you want.
-3. Apply the change. If the app asks for a restart, accept it.
+3. Keep working: the interface updates immediately without restarting.
 
 The chosen language is stored in the app settings and stays active after the app closes.
 
@@ -24,7 +26,7 @@ The chosen language is stored in the app settings and stays active after the app
 - Tray menu entries and installer text when the installer offers a language selector.
 - Shortcut labels and help text that are part of the interface.
 
-User content is not translated. Article titles, notes, file names and clipboard items keep the language they were created in.
+User content is not translated. Process names, service names, file paths and Windows-provided metadata keep the language Windows or the app recorded them in.
 
 ---
 
