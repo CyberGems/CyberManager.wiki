@@ -23,7 +23,7 @@ The window is organized into four blocks: **General & Appearance**, **Process Li
 | **Language** | English, Español, Deutsch, Français, Italiano or Português (Brasil); switches the interface immediately without restarting |
 | **Interface Theme** | One **Appearance** card holds the **CyberManager — Obsidian & Neon Cyan**, **Gray** and **Light — Slate & Cyan** theme previews, which follow the active accent tint; applied instantly without restarting |
 | **Theme accent color** | Ten accent tints: Cyan (default), Blue, Violet, Pink, Rose, Red, Coral, Amber, Green or Silver; recolors highlights, pills and controls across all three themes. Silver gives a neutral gray accent |
-| **Welcome guide** | **Show welcome guide** replays the three-step first-run setup for language and appearance, refresh rate, tray behavior and process grouping |
+| **Quick setup** | **Show quick setup** replays the three-step first-run setup for language and appearance, refresh rate, tray behavior and process grouping |
 
 ---
 

@@ -23,7 +23,7 @@ La ventana se organiza en cuatro bloques: **General y Apariencia**, **Lista de P
 | **Idioma** | English, Español, Deutsch, Français, Italiano o Português (Brasil); cambia la interfaz al instante sin reiniciar |
 | **Tema de la interfaz** | Una tarjeta **Apariencia** reúne las vistas previas **CyberManager — Obsidiana y Cyan Neón**, **Gris** y **Claro — Pizarra y cian**, que siguen el tinte de acento activo; se aplica al instante sin reiniciar |
 | **Color de acento del tema** | Diez tintes de acento: Cian (predeterminado), Azul, Violeta, Fucsia, Rosa, Rojo, Coral, Ámbar, Verde o Plata; recolorea resaltados, píldoras y controles en los tres temas. Plata ofrece un acento gris neutro |
-| **Guía de bienvenida** | **Mostrar guía de bienvenida** repite la configuración inicial de tres pasos para idioma y apariencia, frecuencia de actualización, comportamiento de la bandeja y agrupación de procesos |
+| **Configuración rápida** | **Mostrar configuración rápida** repite la configuración inicial de tres pasos para idioma y apariencia, frecuencia de actualización, comportamiento de la bandeja y agrupación de procesos |
 
 ---
 

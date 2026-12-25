@@ -51,13 +51,13 @@ Para continuar:
 
 ## Primer arranque
 
-En el primer inicio, CyberManager abre una guía de bienvenida de tres pasos:
+En el primer inicio, CyberManager abre la configuración rápida de tres pasos:
 
 1. **Bienvenida**: elige el idioma de la interfaz, uno de los tres temas y un tinte de acento
 2. **Comportamiento**: elige la frecuencia de actualización (Rápida 500 ms, Normal 800 ms o Lenta 2000 ms), si al cerrar se mantiene la monitorización en la bandeja del sistema y si se agrupan los procesos por aplicación
 3. **Listo**: consejos rápidos para el atajo global (`Alt+Shift+M`), el modo compacto (`Ctrl+M`), el widget flotante (`Alt+Shift+F1`) y los controles de la bandeja
 
-Usa **Omitir** o `Esc` para terminar antes; los perfiles existentes omiten la guía automáticamente. Todas las opciones se pueden cambiar más adelante en Configuración. Para volver a abrirla, usa **Configuración → General y Apariencia → Guía de bienvenida → Mostrar guía de bienvenida**.
+Usa **Omitir** o `Esc` para terminar antes; los perfiles existentes omiten la configuración rápida automáticamente. Todas las opciones se pueden cambiar más adelante en Configuración. Para volver a abrirla, usa **Configuración → General y Apariencia → Configuración rápida → Mostrar configuración rápida**.
 
 ---
 
